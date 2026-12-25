@@ -2,415 +2,546 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tanishka Yella's personal portfolio showcasing entrepreneurship, business, leadership, marketing, and innovation.">
-  <title>Tanishka Yella | Personal Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    :root {
-      --bg: #f8f7f3;
-      --surface: #efede7;
-      --text: #292922;
-      --muted: #77736b;
-      --accent: #a17d5c;
-      --border: #e4e0d7;
-    }
+<title>Tanishka Yella | Portfolio</title>
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta name="description" content="The personal portfolio of Tanishka Yella, showcasing entrepreneurship, business, marketing, leadership, and innovation.">
 
-    html {
-      scroll-behavior: smooth;
-    }
+<style>
+:root {
+  --background: #f8f6f1;
+  --surface: #eeebe3;
+  --dark: #292820;
+  --muted: #777267;
+  --accent: #987553;
+  --border: #e2ddd2;
+  --white: #fffefa;
+}
 
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    a {
-      color: inherit;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
 
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 22px 8%;
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      background: rgba(248,247,243,.96);
-      backdrop-filter: blur(10px);
-      z-index: 10;
-    }
+body {
+  background: var(--background);
+  color: var(--dark);
+  font-family: Arial, sans-serif;
+  line-height: 1.75;
+}
 
-    .logo {
-      font-family: Georgia, serif;
-      font-size: 24px;
-      font-weight: bold;
-      text-decoration: none;
-    }
+a {
+  color: inherit;
+}
 
-    .nav-links {
-      display: flex;
-      gap: 25px;
-    }
+img {
+  max-width: 100%;
+  display: block;
+}
 
-    .nav-links a {
-      font-size: 12px;
-      text-decoration: none;
-      color: var(--muted);
-      transition: color .2s;
-    }
+.container {
+  width: 82%;
+  max-width: 1200px;
+  margin: auto;
+}
 
-    .nav-links a:hover,
-    .text-link:hover {
-      color: var(--accent);
-    }
+/* NAVIGATION */
 
-    .hero {
-      padding: 95px 10%;
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      align-items: center;
-      gap: 65px;
-      min-height: 650px;
-    }
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(248,246,241,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
 
-    .eyebrow, .section-label, .tag {
-      color: var(--accent);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-    }
+.nav-inner {
+  width: 86%;
+  margin: auto;
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-    .hero h1 {
-      font-family: Georgia, serif;
-      font-size: clamp(52px, 7vw, 88px);
-      font-weight: normal;
-      line-height: 1.08;
-      margin: 25px 0;
-    }
+.logo {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+  text-decoration: none;
+}
 
-    .hero h1 span {
-      font-style: italic;
-      color: var(--accent);
-    }
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
 
-    .hero-description {
-      color: var(--muted);
-      max-width: 510px;
-      font-size: 16px;
-    }
+.nav-links a {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: var(--muted);
+  transition: color .2s;
+}
 
-    .hero-image {
-      width: 100%;
-      height: 490px;
-      object-fit: cover;
-      object-position: center 30%;
-      border-radius: 180px 180px 5px 5px;
-    }
+.nav-links a:hover {
+  color: var(--accent);
+}
 
-    .button {
-      display: inline-block;
-      background: var(--text);
-      color: white;
-      padding: 13px 24px;
-      margin-top: 28px;
-      font-size: 12px;
-      text-decoration: none;
-      transition: background .2s;
-    }
+/* HERO */
 
-    .button:hover {
-      background: var(--accent);
-    }
+.hero {
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 65px;
+  padding: 90px 9%;
+}
 
-    .text-link {
-      display: inline-block;
-      color: var(--accent);
-      font-size: 13px;
-      text-decoration: none;
-      margin-top: 18px;
-    }
+.eyebrow,
+.section-label,
+.tag {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 10px;
+}
 
-    section {
-      padding: 95px 12%;
-      border-top: 1px solid var(--border);
-      scroll-margin-top: 75px;
-    }
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 7vw, 94px);
+  font-weight: normal;
+  line-height: 1.08;
+  margin: 25px 0;
+}
 
-    .section-label {
-      margin-bottom: 15px;
-    }
+.hero h1 em {
+  color: var(--accent);
+  font-weight: normal;
+}
 
-    h2 {
-      font-family: Georgia, serif;
-      font-size: clamp(34px, 5vw, 49px);
-      font-weight: normal;
-      margin-bottom: 25px;
-      line-height: 1.2;
-    }
+.hero-description {
+  color: var(--muted);
+  max-width: 520px;
+  font-size: 15px;
+}
 
-    .section-intro {
-      max-width: 690px;
-      color: var(--muted);
-      margin-bottom: 40px;
-    }
+.hero-image {
+  width: 100%;
+  height: 510px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 200px 200px 4px 4px;
+}
 
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 55px;
-      align-items: center;
-    }
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
 
-    .about-image {
-      width: 100%;
-      height: 440px;
-      object-fit: cover;
-    }
+.button {
+  display: inline-block;
+  padding: 13px 22px;
+  background: var(--dark);
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: .25s;
+}
 
-    .about-copy p {
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
+.button:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
 
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 15px;
-      margin-top: 35px;
-    }
+.button-outline {
+  background: transparent;
+  color: var(--dark);
+  border: 1px solid var(--dark);
+}
 
-    .stat {
-      border-top: 1px solid var(--border);
-      padding-top: 15px;
-    }
+.button-outline:hover {
+  color: white;
+}
 
-    .stat strong {
-      display: block;
-      font-family: Georgia, serif;
-      font-size: 27px;
-      font-weight: normal;
-    }
+/* GENERAL SECTIONS */
 
-    .stat span {
-      color: var(--muted);
-      font-size: 11px;
-    }
+section {
+  padding: 95px 0;
+  border-top: 1px solid var(--border);
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      margin-top: 35px;
-    }
+.section-label {
+  margin-bottom: 15px;
+}
 
-    .card {
-      background: var(--surface);
-      padding: 30px;
-      border: 1px solid var(--border);
-      transition: transform .25s, box-shadow .25s;
-    }
+h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: normal;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
 
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 25px rgba(0,0,0,.05);
-    }
+.section-intro {
+  max-width: 690px;
+  color: var(--muted);
+  margin-bottom: 40px;
+  font-size: 14px;
+}
 
-    .card h3 {
-      font-family: Georgia, serif;
-      font-size: 24px;
-      font-weight: normal;
-      margin: 12px 0;
-    }
+/* ABOUT */
 
-    .card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
+.about-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+}
 
-    .card .date {
-      display: block;
-      color: var(--muted);
-      font-size: 11px;
-      margin-top: 15px;
-    }
+.about-image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
 
-    .card-link {
-      display: inline-block;
-      margin-top: 17px;
-      color: var(--accent);
-      font-size: 12px;
-      text-decoration: none;
-      border-bottom: 1px solid var(--accent);
-    }
+.about-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 17px;
+}
 
-    .full-card {
-      grid-column: 1 / -1;
-    }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
 
-    .project-card {
-      min-height: 225px;
-    }
+.stat {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
 
-    .project-card h3 {
-      font-size: 29px;
-    }
+.stat strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+}
 
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
-    }
+.stat span {
+  color: var(--muted);
+  font-size: 10px;
+}
 
-    .skill {
-      padding: 10px 17px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-size: 12px;
-      color: #625d54;
-    }
+/* CARDS */
 
-    .award {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 20px;
-    }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
 
-    .award-place {
-      font-family: Georgia, serif;
-      font-size: 25px;
-      color: var(--accent);
-      white-space: nowrap;
-    }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 30px;
+  transition: transform .25s, box-shadow .25s;
+}
 
-    .photo-banner {
-      min-height: 390px;
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 50px 20px;
-      background:
-        linear-gradient(rgba(30,30,20,.35), rgba(30,30,20,.35)),
-        url("beach.webp") center 55% / cover;
-      color: white;
-    }
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.05);
+}
 
-    .photo-banner h2 {
-      font-size: clamp(38px, 6vw, 62px);
-    }
+.card h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin: 12px 0;
+  line-height: 1.3;
+}
 
-    .photo-banner p {
-      max-width: 520px;
-      margin: auto;
-      font-size: 14px;
-    }
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+}
 
-    .contact {
-      text-align: center;
-    }
+.card-date {
+  display: block;
+  margin-top: 15px;
+  font-size: 10px;
+  color: var(--muted);
+}
 
-    .contact p {
-      max-width: 500px;
-      margin: 0 auto;
-      color: var(--muted);
-    }
+.card-link {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 11px;
+  text-decoration: none;
+  margin-top: 18px;
+  border-bottom: 1px solid var(--accent);
+}
 
-    .contact-links {
-      display: flex;
-      justify-content: center;
-      gap: 25px;
-      flex-wrap: wrap;
-      margin-top: 25px;
-    }
+.wide {
+  grid-column: 1 / -1;
+}
 
-    .contact-links a {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 13px;
-    }
+/* PROJECT CASE STUDIES */
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 11px;
-    }
+.project {
+  margin-top: 30px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 40px;
+}
 
-    @media (max-width: 750px) {
-      nav {
-        flex-direction: column;
-        gap: 12px;
-      }
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 25px;
+}
 
-      .nav-links {
-        gap: 13px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
+.project h3 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+}
 
-      .hero {
-        grid-template-columns: 1fr;
-        padding: 65px 8%;
-        gap: 35px;
-      }
+.project-description {
+  max-width: 750px;
+  color: var(--muted);
+  font-size: 14px;
+}
 
-      .hero-image {
-        height: 420px;
-        max-width: 380px;
-        margin: auto;
-      }
+.project-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid var(--border);
+}
 
-      section {
-        padding: 70px 8%;
-      }
+.project-details h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
 
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
+.project-details p {
+  font-size: 12px;
+  color: var(--muted);
+}
 
-      .about-image {
-        height: 400px;
-      }
+/* AWARDS */
 
-      .grid {
-        grid-template-columns: 1fr;
-      }
+.award {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
 
-      .full-card {
-        grid-column: auto;
-      }
+.award-place {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: var(--accent);
+  white-space: nowrap;
+}
 
-      .stats {
-        gap: 10px;
-      }
+/* CERTIFICATIONS AND SKILLS */
 
-      .award {
-        flex-direction: column;
-      }
-    }
-  </style>
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.skill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 10px 16px;
+  font-size: 11px;
+  color: #625d54;
+}
+
+/* PHOTO BANNER */
+
+.photo-banner {
+  min-height: 430px;
+  background:
+    linear-gradient(rgba(35,30,20,.40),rgba(35,30,20,.40)),
+    url("beach.webp") center 55% / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 45px 20px;
+  color: white;
+}
+
+.photo-banner h2 {
+  font-size: clamp(42px,6vw,68px);
+}
+
+.photo-banner p {
+  max-width: 550px;
+  margin: auto;
+  font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  max-width: 550px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  color: var(--accent);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  .fade-in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+  .container {
+    width: 88%;
+  }
+
+  .nav-inner {
+    flex-direction: column;
+    padding: 15px 0;
+    gap: 12px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 8%;
+    gap: 40px;
+  }
+
+  .hero-image {
+    height: 430px;
+    max-width: 380px;
+    margin: auto;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-image {
+    height: 430px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wide {
+    grid-column: auto;
+  }
+
+  .project-details {
+    grid-template-columns: 1fr;
+  }
+
+  .project {
+    padding: 25px;
+  }
+
+  .project-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+</style>
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
-  <nav>
+<!-- NAVIGATION -->
+
+<nav>
+  <div class="nav-inner">
     <a href="#" class="logo">TY.</a>
 
     <div class="nav-links">
@@ -420,453 +551,685 @@
       <a href="#awards">AWARDS</a>
       <a href="#contact">CONTACT</a>
     </div>
-  </nav>
+  </div>
+</nav>
 
-  <!-- HOMEPAGE -->
-  <header class="hero">
-    <div>
-      <div class="eyebrow">Entrepreneurship · Business · Innovation</div>
+<!-- HOMEPAGE -->
 
-      <h1>Ideas into <span>action.</span></h1>
-
-      <p class="hero-description">
-        Hi, I'm Tanishka Yella. I'm a student, entrepreneur,
-        and aspiring business leader passionate about exploring
-        new ideas, building meaningful projects, and creating
-        opportunities through innovation.
-      </p>
-
-      <a href="#about" class="button">GET TO KNOW ME ↗</a>
+<header class="hero">
+  <div class="fade-in">
+    <div class="eyebrow">
+      BUSINESS · ENTREPRENEURSHIP · INNOVATION
     </div>
 
-    <img
-      src="profile.webp"
-      alt="Tanishka Yella"
-      class="hero-image"
-    >
-  </header>
+    <h1>
+      Ideas into<br>
+      <em>action.</em>
+    </h1>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="section-label">01 / ABOUT ME</div>
-
-    <div class="about-grid">
-      <div>
-        <img
-          src="beach.webp"
-          alt="A personal photograph at the beach"
-          class="about-image"
-        >
-      </div>
-
-      <div class="about-copy">
-        <h2>Curiosity drives everything I do.</h2>
-
-        <p>
-          I'm a high school student at North Creek High School
-          with a strong interest in entrepreneurship, marketing,
-          business strategy, and innovation.
-        </p>
-
-        <p>
-          My experiences in startups, business consulting,
-          leadership, and community involvement have allowed
-          me to explore how ideas develop into real-world
-          opportunities.
-        </p>
-
-        <p>
-          I enjoy collaborating with others, understanding
-          consumer behavior, solving problems, and using
-          creativity to approach business challenges.
-        </p>
-
-        <p>
-          Beyond business, I enjoy tennis, music, volunteering,
-          and continuously learning new things.
-        </p>
-
-        <a
-          href="https://www.linkedin.com/in/tanishka-yella/"
-          class="text-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          CONNECT ON LINKEDIN ↗
-        </a>
-
-        <div class="stats">
-          <div class="stat">
-            <strong>2029</strong>
-            <span>Graduation</span>
-          </div>
-
-          <div class="stat">
-            <strong>2+</strong>
-            <span>Startup awards</span>
-          </div>
-
-          <div class="stat">
-            <strong>5+</strong>
-            <span>Certifications</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="section-label">02 / EXPERIENCE & LEADERSHIP</div>
-    <h2>Learning by doing.</h2>
-
-    <p class="section-intro">
-      Every experience has helped me develop new perspectives
-      on business, leadership, collaboration, and problem-solving.
+    <p class="hero-description">
+      Hi, I'm Tanishka Yella. I'm a student, entrepreneur,
+      and aspiring business leader passionate about exploring
+      new ideas, developing meaningful projects, and creating
+      opportunities through innovation.
     </p>
 
-    <div class="grid">
+    <div class="buttons">
+      <a href="#about" class="button">EXPLORE MY PORTFOLIO ↗</a>
 
-      <div class="card full-card">
-        <div class="tag">Project Management Director · January 2026 – Present</div>
-        <h3>I-Start Valley Youth Executive Committee</h3>
-        <p>
-          Manage the youth entrepreneurship internship by
-          coordinating schedules, competitions, intern engagement,
-          program activities, and internship curriculum.
-          Previously participated in the I-Start Valley internship,
-          where I developed UNFILTRD through entrepreneurship,
-          innovation, and design thinking.
-        </p>
-        <a
-          href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-          class="card-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          VIEW MY OFFICIAL DIRECTOR PROFILE ↗
-        </a>
-      </div>
-
-      <div class="card">
-        <div class="tag">Business Research Intern</div>
-        <h3>STIMULUS Business Consulting</h3>
-        <p>
-          Selected for a four-week consulting internship
-          evaluating the feasibility of launching an international
-          consumer product in the U.S. market. Conducted market
-          research, analyzed competitors, and developed
-          recommendations using segmentation and SWOT analysis.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="tag">Startup Founder · June 2025 – Present</div>
-        <h3>UNFILTRD</h3>
-        <p>
-          Co-developed a Gen Z-focused fashion technology
-          platform designed to improve confidence through
-          personalized styling. Presented the startup to
-          investors and judges in competitive competitions.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="tag">Treasurer & Social Media Manager</div>
-        <h3>Youth for Innocence</h3>
-        <p>
-          Support the North Creek High School chapter of a
-          student-led wrongful-conviction advocacy organization.
-          Contribute to chapter operations, social media,
-          and efforts to support case research and review.
-        </p>
-        <a
-          href="https://www.instagram.com/youthforinnocence.nchs/"
-          class="card-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          VISIT CHAPTER INSTAGRAM ↗
-        </a>
-      </div>
-
-      <div class="card">
-        <div class="tag">Executive Board Member</div>
-        <h3>Indian Student Association</h3>
-        <p>
-          Help organize cultural events, encourage community
-          engagement, and foster an inclusive school environment.
-          Collaborate with student leaders to celebrate Indian
-          culture, traditions, and heritage.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="tag">Participant · 2026 – Present</div>
-        <h3>Y Combinator Startup School</h3>
-        <p>
-          Learning startup fundamentals, including product-market
-          fit, growth strategy, and fundraising.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="tag">Athletics · March – April 2026</div>
-        <h3>North Creek JV Tennis</h3>
-        <p>
-          Served as team captain and ranked as the number one
-          singles player. Competed in weekly interregional
-          matches against other schools.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="tag">Business Competitions</div>
-        <h3>DECA, FBLA & TSA</h3>
-        <p>
-          Participate in business, entrepreneurship, technology,
-          and presentation-focused activities while developing
-          analytical, communication, and teamwork skills.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-label">03 / PROJECTS & INITIATIVES</div>
-    <h2>Turning ideas into impact.</h2>
-
-    <p class="section-intro">
-      I enjoy developing projects that address real-world
-      challenges and explore opportunities for innovation.
-    </p>
-
-    <div class="grid">
-
-      <div class="card project-card">
-        <div class="tag">Fashion Technology · Entrepreneurship</div>
-        <h3>UNFILTRD</h3>
-        <p>
-          A Gen Z-focused AI fashion styling concept that
-          combines personalized outfit recommendations,
-          inclusive design, and authentic self-expression.
-        </p>
-      </div>
-
-      <div class="card project-card">
-        <div class="tag">Financial Literacy · June 2025 – Present</div>
-        <h3>Money Made Simple for Teens</h3>
-        <p>
-          Created a financial literacy blog that simplifies
-          budgeting, saving, money management, and healthy
-          financial habits for the next generation.
-        </p>
-      </div>
-
-      <div class="card project-card">
-        <div class="tag">FBLA · Business Development</div>
-        <h3>SmartBudget</h3>
-        <p>
-          Developed a teen financial literacy concept exploring
-          budgeting tools and more thoughtful spending habits
-          through a business plan project.
-        </p>
-      </div>
-
-      <div class="card project-card">
-        <div class="tag">Business Research · Strategy</div>
-        <h3>Market Research</h3>
-        <p>
-          Explored consumer demand, industry trends, pricing,
-          competitive positioning, and market-entry feasibility
-          through business consulting experience.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- AWARDS -->
-  <section id="awards">
-    <div class="section-label">04 / AWARDS & RECOGNITION</div>
-    <h2>Milestones along the way.</h2>
-
-    <div class="grid">
-
-      <div class="card">
-        <div class="award">
-          <div>
-            <div class="tag">Global Startup Competition</div>
-            <h3>UNFILTRD</h3>
-            <p>
-              Pitched UNFILTRD to investor judges and earned
-              first place in a global startup competition
-              hosted by I-Start Valley.
-            </p>
-          </div>
-          <div class="award-place">1st</div>
-        </div>
-        <span class="date">Award: $1,000</span>
-      </div>
-
-      <div class="card">
-        <div class="award">
-          <div>
-            <div class="tag">I-Start Valley Internship Competition</div>
-            <h3>UNFILTRD Startup Concept</h3>
-            <p>
-              Developed and pitched UNFILTRD within the
-              entrepreneurship internship, earning second
-              place and advancing to a global-level competition.
-            </p>
-          </div>
-          <div class="award-place">2nd</div>
-        </div>
-        <span class="date">Award: $300</span>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section id="certifications">
-    <div class="section-label">05 / CERTIFICATIONS</div>
-    <h2>Always learning.</h2>
-
-    <p class="section-intro">
-      Continuing to expand my knowledge in project management,
-      artificial intelligence, business intelligence, and
-      creative problem-solving.
-    </p>
-
-    <div class="grid">
-
-      <div class="card">
-        <h3>Google Project Management Certificate</h3>
-        <p>Scheduling, risk management, and agile project management.</p>
-      </div>
-
-      <div class="card">
-        <h3>Google Prompting Essentials Specialization</h3>
-        <p>AI prompting, creativity, accuracy, and problem-solving.</p>
-      </div>
-
-      <div class="card">
-        <h3>IBM Generative AI: Elevate Your Business Intelligence Career</h3>
-        <p>Generative AI applications throughout the business intelligence lifecycle.</p>
-      </div>
-
-      <div class="card">
-        <h3>Google AI Professional Certificate</h3>
-        <p>AI workflows, market research, data synthesis, and business applications.</p>
-      </div>
-
-      <div class="card">
-        <h3>Google AI for Content Creation</h3>
-        <p>AI-assisted content creation, brainstorming, and media optimization.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-label">06 / SKILLS & INTERESTS</div>
-    <h2>What I bring to the table.</h2>
-
-    <div class="skills">
-      <span class="skill">Entrepreneurship</span>
-      <span class="skill">Startup Development</span>
-      <span class="skill">Project Management</span>
-      <span class="skill">Market Research</span>
-      <span class="skill">Branding & Marketing</span>
-      <span class="skill">Generative AI</span>
-      <span class="skill">Prompt Engineering</span>
-      <span class="skill">Public Speaking</span>
-      <span class="skill">Business Strategy</span>
-      <span class="skill">SWOT Analysis</span>
-      <span class="skill">Consumer Research</span>
-      <span class="skill">Presentation & Pitching</span>
-      <span class="skill">Collaboration</span>
-    </div>
-  </section>
-
-  <!-- COMMUNITY -->
-  <section>
-    <div class="section-label">07 / COMMUNITY INVOLVEMENT</div>
-    <h2>Making a difference beyond the classroom.</h2>
-
-    <div class="grid">
-
-      <div class="card">
-        <h3>Canyon Creek Elementary School</h3>
-        <p>
-          Volunteered in classrooms, supported teachers,
-          assisted more than 30 students, and organized
-          over 100 books by reading level.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Hindu Temple and Cultural Center</h3>
-        <p>
-          Supported food drives for low-income families
-          in the Northshore School District and assisted
-          with community cultural events.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PERSONAL PHOTO -->
-  <div class="photo-banner">
-    <div>
-      <h2>Always exploring.<br>Always growing.</h2>
-      <p>
-        Every experience is an opportunity to learn something
-        new, meet new people, and turn curiosity into action.
-      </p>
+      <a href="Tanishka-Yella-Resume.pdf"
+         class="button button-outline"
+         target="_blank"
+         rel="noopener noreferrer">
+        VIEW MY RESUME ↗
+      </a>
     </div>
   </div>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="section-label">08 / LET'S CONNECT</div>
-    <h2>Let's create something meaningful.</h2>
+  <img src="profile.webp"
+       alt="Tanishka Yella"
+       class="hero-image">
+</header>
 
-    <p>
-      I'm always interested in learning, collaborating,
-      exploring new opportunities, and connecting with
-      people who share a passion for innovation.
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+  <div class="section-label">01 / ABOUT ME</div>
+
+  <div class="about-grid">
+
+    <img src="beach.webp"
+         alt="A personal beach photograph"
+         class="about-image">
+
+    <div class="about-copy">
+      <h2>Curiosity drives everything I do.</h2>
+
+      <p>
+        I'm a student at North Creek High School with a strong
+        interest in business, entrepreneurship, marketing,
+        and innovation.
+      </p>
+
+      <p>
+        Through internships, startup development, leadership
+        experiences, and independent projects, I've explored
+        how ideas can become meaningful solutions.
+      </p>
+
+      <p>
+        I enjoy understanding consumer behavior, researching
+        business opportunities, collaborating with others,
+        and finding creative approaches to challenges.
+      </p>
+
+      <p>
+        Outside of academics and entrepreneurship, I enjoy
+        tennis, music, volunteering, and continuously learning.
+      </p>
+
+      <a href="https://www.linkedin.com/in/tanishka-yella/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
+        CONNECT ON LINKEDIN ↗
+      </a>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>2029</strong>
+          <span>Expected graduation</span>
+        </div>
+
+        <div class="stat">
+          <strong>2</strong>
+          <span>Startup competition awards</span>
+        </div>
+
+        <div class="stat">
+          <strong>5</strong>
+          <span>Professional certificates</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+<div class="container">
+
+  <div class="section-label">02 / EDUCATION</div>
+  <h2>Building my foundation.</h2>
+
+  <div class="card">
+    <div class="tag">High School</div>
+    <h3>North Creek High School</h3>
+    <p>Bothell, Washington</p>
+    <p>Expected Graduation: June 2029</p>
+    <p>GPA: 3.8 / 4.0</p>
+    <p>Activities: DECA, FBLA, TSA</p>
+  </div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+<div class="container">
+
+  <div class="section-label">03 / EXPERIENCE & LEADERSHIP</div>
+  <h2>Learning by doing.</h2>
+
+  <p class="section-intro">
+    My experiences have allowed me to develop skills in
+    entrepreneurship, research, leadership, project management,
+    and collaboration.
+  </p>
+
+  <div class="grid">
+
+    <div class="card wide">
+      <div class="tag">
+        PROJECT MANAGEMENT DIRECTOR · JANUARY 2026 – PRESENT
+      </div>
+
+      <h3>I-Start Valley Youth Executive Committee</h3>
+
+      <p>
+        Manage the youth entrepreneurship internship by
+        coordinating schedules, competitions, intern engagement,
+        program activities, and the curriculum taught throughout
+        the internship.
+      </p>
+
+      <p>
+        Previously participated in the I-Start Valley internship,
+        where I explored entrepreneurship, design thinking,
+        innovation, and startup development.
+      </p>
+
+      <a href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
+        VIEW MY OFFICIAL DIRECTOR PROFILE ↗
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="tag">BUSINESS RESEARCH INTERN</div>
+      <h3>STIMULUS Business Consulting</h3>
+      <p>
+        Selected for a four-week business consulting internship
+        evaluating the feasibility of launching an international
+        consumer product in the U.S. market.
+      </p>
+      <p>
+        Conducted market research, analyzed industry trends,
+        pricing, customer demand, and competitor positioning.
+        Used market segmentation and SWOT analysis to develop
+        strategic recommendations.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="tag">STARTUP · JUNE 2025 – PRESENT</div>
+      <h3>UNFILTRD</h3>
+      <p>
+        Co-developed a Gen Z-focused fashion technology
+        platform designed to improve confidence through
+        personalized styling.
+      </p>
+      <p>
+        Presented the startup to investors and judges,
+        earning recognition in competitive startup events.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="tag">TREASURER & SOCIAL MEDIA MANAGER</div>
+      <h3>Youth for Innocence</h3>
+      <p>
+        Support the North Creek High School chapter of a
+        student-led wrongful-conviction advocacy organization.
+        Contribute to chapter operations and social media,
+        while supporting case research initiatives.
+      </p>
+      <a href="https://www.instagram.com/youthforinnocence.nchs/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
+        VISIT CHAPTER INSTAGRAM ↗
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="tag">EXECUTIVE BOARD MEMBER</div>
+      <h3>Indian Student Association</h3>
+      <p>
+        Help organize cultural events, promote community
+        engagement, and foster an inclusive school environment.
+        Collaborate with student leaders to celebrate Indian
+        culture, traditions, and heritage.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="tag">PARTICIPANT · 2026 – PRESENT</div>
+      <h3>Y Combinator Startup School</h3>
+      <p>
+        Learning startup fundamentals, including product-market
+        fit, growth strategy, and fundraising.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="tag">ATHLETICS · MARCH – APRIL 2026</div>
+      <h3>North Creek JV Tennis</h3>
+      <p>
+        Served as team captain and ranked as the number one
+        singles player. Competed in weekly interregional
+        matches against other schools.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="tag">BUSINESS & TECHNOLOGY</div>
+      <h3>DECA, FBLA & TSA</h3>
+      <p>
+        Participate in business, entrepreneurship, technology,
+        and presentation-focused activities while developing
+        analytical, communication, and teamwork skills.
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+
+  <div class="section-label">04 / SELECTED PROJECTS</div>
+  <h2>Ideas into action.</h2>
+
+  <p class="section-intro">
+    I enjoy developing ideas that address real-world challenges
+    and exploring opportunities for innovation.
+  </p>
+
+  <!-- UNFILTRD CASE STUDY -->
+
+  <article class="project fade-in">
+
+    <div class="project-header">
+      <div>
+        <div class="tag">ENTREPRENEURSHIP · FASHION TECHNOLOGY</div>
+        <h3>UNFILTRD</h3>
+      </div>
+      <div class="award-place">01</div>
+    </div>
+
+    <p class="project-description">
+      UNFILTRD is a Gen Z-focused AI fashion styling concept
+      designed to make personalized fashion recommendations
+      more accessible, inclusive, and relevant to individual
+      preferences.
     </p>
 
-    <div class="contact-links">
-      <a
-        href="https://www.linkedin.com/in/tanishka-yella/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >LINKEDIN ↗</a>
+    <div class="project-details">
 
-      <a
-        href="https://github.com/tanishkayella"
-        target="_blank"
-        rel="noopener noreferrer"
-      >GITHUB ↗</a>
+      <div>
+        <h4>The Concept</h4>
+        <p>
+          A personalized fashion platform that explores outfit
+          recommendations based on preferences, occasions,
+          moods, and individual style.
+        </p>
+      </div>
 
-      <a
-        href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-        target="_blank"
-        rel="noopener noreferrer"
-      >I-START VALLEY ↗</a>
+      <div>
+        <h4>My Contributions</h4>
+        <p>
+          Co-developed the startup concept, contributing to
+          branding, marketing strategy, user experience,
+          research, and business development.
+        </p>
+      </div>
+
+      <div>
+        <h4>Recognition</h4>
+        <p>
+          Earned first place in a global startup competition
+          and second place in an I-Start Valley internship
+          competition.
+        </p>
+      </div>
+
     </div>
-  </section>
+  </article>
 
-  <footer>
-    © 2026 Tanishka Yella · Personal Portfolio
-  </footer>
+  <!-- MONEY MADE SIMPLE CASE STUDY -->
+
+  <article class="project fade-in">
+
+    <div class="project-header">
+      <div>
+        <div class="tag">FINANCIAL LITERACY · EDUCATION</div>
+        <h3>Money Made Simple</h3>
+      </div>
+      <div class="award-place">02</div>
+    </div>
+
+    <p class="project-description">
+      Money Made Simple for Teens is a financial literacy
+      blog created to make money management more approachable
+      for young people.
+    </p>
+
+    <div class="project-details">
+
+      <div>
+        <h4>The Problem</h4>
+        <p>
+          Financial topics such as budgeting, saving,
+          and responsible spending can feel complicated
+          and inaccessible to teenagers.
+        </p>
+      </div>
+
+      <div>
+        <h4>My Contributions</h4>
+        <p>
+          Created the blog and developed its focus on
+          simplifying financial concepts and encouraging
+          healthy financial habits.
+        </p>
+      </div>
+
+      <div>
+        <h4>Vision</h4>
+        <p>
+          Expand financial education through accessible
+          resources, educational content, and opportunities
+          to learn about money management.
+        </p>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- SMARTBUDGET -->
+
+  <article class="project fade-in">
+
+    <div class="project-header">
+      <div>
+        <div class="tag">FBLA · BUSINESS DEVELOPMENT</div>
+        <h3>SmartBudget</h3>
+      </div>
+      <div class="award-place">03</div>
+    </div>
+
+    <p class="project-description">
+      A teen financial literacy concept developed through
+      a business plan project, exploring budgeting tools
+      and more thoughtful spending habits.
+    </p>
+
+    <div class="project-details">
+
+      <div>
+        <h4>Focus</h4>
+        <p>Financial literacy and budgeting for teenagers.</p>
+      </div>
+
+      <div>
+        <h4>Business Development</h4>
+        <p>
+          Explored the business concept through planning,
+          research, and strategic analysis.
+        </p>
+      </div>
+
+      <div>
+        <h4>Purpose</h4>
+        <p>
+          Encourage informed financial decisions and
+          greater awareness of spending habits.
+        </p>
+      </div>
+
+    </div>
+  </article>
+
+</div>
+</section>
+
+<!-- AWARDS -->
+
+<section id="awards">
+<div class="container">
+
+  <div class="section-label">05 / AWARDS & RECOGNITION</div>
+  <h2>Milestones along the way.</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="award">
+        <div>
+          <div class="tag">GLOBAL STARTUP COMPETITION</div>
+          <h3>UNFILTRD</h3>
+          <p>
+            Pitched UNFILTRD to investor judges and earned
+            first place in a global startup competition
+            hosted by I-Start Valley.
+          </p>
+          <span class="card-date">Prize: $1,000</span>
+        </div>
+        <div class="award-place">1st</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="award">
+        <div>
+          <div class="tag">I-START VALLEY INTERNSHIP COMPETITION</div>
+          <h3>UNFILTRD Startup Concept</h3>
+          <p>
+            Developed and pitched UNFILTRD within the
+            entrepreneurship internship, earning second
+            place and advancing to a global-level competition.
+          </p>
+          <span class="card-date">Prize: $300</span>
+        </div>
+        <div class="award-place">2nd</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+<div class="container">
+
+  <div class="section-label">06 / CERTIFICATIONS</div>
+  <h2>Always learning.</h2>
+
+  <p class="section-intro">
+    Continuing to expand my knowledge in project management,
+    artificial intelligence, business intelligence,
+    and creative problem-solving.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Google Project Management Certificate</h3>
+      <p>
+        Scheduling, risk management, and agile project
+        management methodologies.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Google Prompting Essentials Specialization</h3>
+      <p>
+        Optimizing AI outputs for creativity, accuracy,
+        and real-world problem-solving.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>IBM Generative AI: Business Intelligence</h3>
+      <p>
+        Generative AI applications throughout the
+        business intelligence lifecycle.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Google AI Professional Certificate</h3>
+      <p>
+        AI workflows, market research, data synthesis,
+        and business applications.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Google AI for Content Creation</h3>
+      <p>
+        AI-assisted content creation, brainstorming,
+        drafting, and media optimization.
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<div class="container">
+
+  <div class="section-label">07 / SKILLS & INTERESTS</div>
+  <h2>What I bring to the table.</h2>
+
+  <div class="skills">
+    <span class="skill">Entrepreneurship</span>
+    <span class="skill">Startup Development</span>
+    <span class="skill">Project Management</span>
+    <span class="skill">Market Research</span>
+    <span class="skill">Branding & Marketing</span>
+    <span class="skill">Generative AI</span>
+    <span class="skill">Prompt Engineering</span>
+    <span class="skill">Public Speaking</span>
+    <span class="skill">Business Strategy</span>
+    <span class="skill">SWOT Analysis</span>
+    <span class="skill">Consumer Research</span>
+    <span class="skill">Pitching</span>
+    <span class="skill">Collaboration</span>
+  </div>
+
+</div>
+</section>
+
+<!-- COMMUNITY -->
+
+<section id="community">
+<div class="container">
+
+  <div class="section-label">08 / COMMUNITY INVOLVEMENT</div>
+  <h2>Beyond the classroom.</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Canyon Creek Elementary School</h3>
+      <p>
+        Volunteered in classrooms, supported teachers,
+        assisted more than 30 students, including students
+        with special learning needs, and organized over
+        100 books by reading level.
+      </p>
+      <span class="card-date">September 2023 – April 2025</span>
+    </div>
+
+    <div class="card">
+      <h3>Hindu Temple and Cultural Center</h3>
+      <p>
+        Supported food drives for low-income families
+        in the Northshore School District and assisted
+        with cultural events.
+      </p>
+      <span class="card-date">June 2024 – April 2025</span>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- PERSONAL BANNER -->
+
+<div class="photo-banner">
+  <div>
+    <div class="eyebrow" style="color:white">
+      A PERSONAL PERSPECTIVE
+    </div>
+
+    <h2>Always exploring.<br>Always growing.</h2>
+
+    <p>
+      Every experience is an opportunity to learn something
+      new, meet new people, and turn curiosity into action.
+    </p>
+  </div>
+</div>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container contact">
+
+  <div class="section-label">09 / LET'S CONNECT</div>
+
+  <h2>Let's create something meaningful.</h2>
+
+  <p>
+    I'm always interested in learning, collaborating,
+    exploring new opportunities, and connecting with
+    people who share a passion for innovation.
+  </p>
+
+  <div class="contact-links">
+
+    <a href="https://www.linkedin.com/in/tanishka-yella/"
+       target="_blank"
+       rel="noopener noreferrer">
+      LINKEDIN ↗
+    </a>
+
+    <a href="https://github.com/tanishkayella"
+       target="_blank"
+       rel="noopener noreferrer">
+      GITHUB ↗
+    </a>
+
+    <a href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
+       target="_blank"
+       rel="noopener noreferrer">
+      I-START VALLEY ↗
+    </a>
+
+  </div>
+
+  <a href="Tanishka-Yella-Resume.pdf"
+     class="button"
+     target="_blank"
+     rel="noopener noreferrer">
+    VIEW MY RESUME ↗
+  </a>
+
+</div>
+</section>
+
+<footer>
+  © 2026 Tanishka Yella · Personal Portfolio
+</footer>
+
+<!-- SCROLL ANIMATIONS -->
+
+<script>
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  document.querySelectorAll(".fade-in").forEach(element => {
+    observer.observe(element);
+  });
+</script>
 
 </body>
 </html>
