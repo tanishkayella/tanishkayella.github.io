@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -603,18 +604,88 @@ footer {
   line-height: 1.6;
 }
 
+/* TIMELINE PREVIEW AND PROJECT ADDITIONS */
 
-/* Timeline preview and project additions */
-.nav-links { flex-wrap:wrap; justify-content:flex-end; gap:14px; }
-.journey-preview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:38px 0 25px}
-.journey-mini{background:var(--surface);border:1px solid var(--border);padding:24px;position:relative}
-.journey-mini .tag{letter-spacing:1.5px}.journey-mini h3{font:normal 24px Georgia,serif;line-height:1.25;margin:12px 0 8px}
-.journey-mini p{font-size:14px;color:var(--muted)}
-.project-photo{width:100%;max-height:390px;object-fit:contain;background:var(--surface);margin:23px 0 12px;border:1px solid var(--border)}
-.project-action{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-@media(max-width:800px){.nav-links{justify-content:center;gap:9px}.nav-links a{font-size:10px}.journey-preview{grid-template-columns:1fr 1fr}.journey-mini{padding:18px}}
-@media(max-width:480px){.journey-preview{grid-template-columns:1fr}}
+.nav-links {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.journey-preview {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 18px;
+  margin: 38px 0 25px;
+}
+
+.journey-mini {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 24px;
+  position: relative;
+}
+
+.journey-mini .tag {
+  letter-spacing: 1.5px;
+}
+
+.journey-mini h3 {
+  font: normal 24px Georgia,serif;
+  line-height: 1.25;
+  margin: 12px 0 8px;
+}
+
+.journey-mini p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.project-photo {
+  width: 100%;
+  max-height: 390px;
+  object-fit: contain;
+  background: var(--surface);
+  margin: 23px 0 12px;
+  border: 1px solid var(--border);
+}
+
+.project-action {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media(max-width:800px) {
+  .nav-links {
+    justify-content: center;
+    gap: 9px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .journey-preview {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .journey-mini {
+    padding: 18px;
+  }
+}
+
+@media(max-width:480px) {
+  .journey-preview {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 
@@ -633,7 +704,7 @@ footer {
       <a href="#projects">PROJECTS</a>
       <a href="#awards">AWARDS</a>
       <a href="#certifications">CERTIFICATIONS</a>
-      <a href="#journey">TIMELINE</a>
+      <a href="timeline.html">TIMELINE</a>
       <a href="timeline.html#beyond">BEYOND</a>
       <a href="#contact">CONTACT</a>
     </div>
@@ -661,7 +732,9 @@ footer {
     </p>
 
     <div class="buttons">
-      <a href="#about" class="button">EXPLORE MY PORTFOLIO ↗</a>
+      <a href="#about" class="button">
+        EXPLORE MY PORTFOLIO ↗
+      </a>
 
       <a href="Tanishka-Yella-Resume.pdf"
          class="button button-outline"
@@ -913,7 +986,7 @@ footer {
     and exploring opportunities for innovation.
   </p>
 
-  <!-- UNFILTRD CASE STUDY -->
+  <!-- UNFILTRD -->
 
   <article class="project fade-in">
 
@@ -962,16 +1035,50 @@ footer {
       </div>
 
     </div>
-  <div class="project-action"><a class="button" href="timeline.html#unfiltrd-finals">VIEW PROJECT HIGHLIGHTS ↗</a></div>
+
+    <div class="project-action">
+      <a class="button" href="timeline.html#unfiltrd-finals">
+        VIEW PROJECT HIGHLIGHTS ↗
+      </a>
+    </div>
+
   </article>
 
+  <!-- ABLEBUDDY -->
+
   <article class="project fade-in" id="ablebuddy">
-    <div class="project-header"><div><div class="tag">ACCESSIBILITY · ENTREPRENEURSHIP</div><h3>AbleBuddy</h3></div><div class="award-place">In development</div></div>
-    <p class="project-description">A screen-free smart accessibility companion concept for students with additional learning needs. I created a physical demonstration model for DECA and designed proposed communication, calming prompts, and teacher alerts.</p>
-    <img class="project-photo" src="assets/images/ablebuddy-prototype.webp" alt="AbleBuddy teddy bear demonstration model and annotated design boards" loading="lazy" width="2048" height="1536">
-    <div class="project-action"><a class="button" href="timeline.html#ablebuddy">EXPLORE THE PROJECT ↗</a></div>
+
+    <div class="project-header">
+      <div>
+        <div class="tag">ACCESSIBILITY · ENTREPRENEURSHIP</div>
+        <h3>AbleBuddy</h3>
+      </div>
+      <div class="award-place">In development</div>
+    </div>
+
+    <p class="project-description">
+      A screen-free smart accessibility companion concept for
+      students with additional learning needs. I created a
+      physical demonstration model for DECA and designed
+      proposed communication, calming prompts, and teacher alerts.
+    </p>
+
+    <img class="project-photo"
+         src="assets/images/ablebuddy-prototype.webp"
+         alt="AbleBuddy teddy bear demonstration model and annotated design boards"
+         loading="lazy"
+         width="2048"
+         height="1536">
+
+    <div class="project-action">
+      <a class="button" href="timeline.html#ablebuddy">
+        EXPLORE THE PROJECT ↗
+      </a>
+    </div>
+
   </article>
-  <!-- MONEY MADE SIMPLE CASE STUDY -->
+
+  <!-- MONEY MADE SIMPLE -->
 
   <article class="project fade-in">
 
@@ -1019,7 +1126,16 @@ footer {
       </div>
 
     </div>
-  <div class="project-action"><a class="button" href="https://tanishkayella.substack.com/" target="_blank" rel="noopener noreferrer">VISIT THE BLOG ↗</a></div>
+
+    <div class="project-action">
+      <a class="button"
+         href="https://tanishkayella.substack.com/"
+         target="_blank"
+         rel="noopener noreferrer">
+        VISIT THE BLOG ↗
+      </a>
+    </div>
+
   </article>
 
   <!-- SMARTBUDGET -->
@@ -1120,8 +1236,10 @@ footer {
         on three or more AP examinations.
       </p>
       <span class="card-date">June 27, 2026</span>
-      <a href="Awards.pdf" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+      <a href="Awards.pdf"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW AWARD CERTIFICATE ↗
       </a>
     </div>
@@ -1146,7 +1264,10 @@ footer {
 
   <div class="grid">
 
+    <!-- GOOGLE PROJECT MANAGEMENT -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1154,17 +1275,30 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · PROFESSIONAL CERTIFICATE</div>
       </div>
+
       <h3>Google Project Management Professional Certificate</h3>
-      <p>Project planning, risk management, scheduling, and agile methodologies.</p>
-      <a href="https://www.credly.com/badges/86b231fc-64ee-44c3-b80a-fe15b1aa5857/print" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <p>
+        Project planning, risk management, scheduling,
+        and agile methodologies.
+      </p>
+
+      <a href="https://www.credly.com/badges/86b231fc-64ee-44c3-b80a-fe15b1aa5857/print"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- GOOGLE AI PROFESSIONAL CERTIFICATE -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1172,18 +1306,32 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · UDEMY</div>
       </div>
+
       <h3>Google AI Professional Certificate</h3>
-      <p>Practical AI applications, productivity, research, content creation, and app building.</p>
+
+      <p>
+        Practical AI applications, productivity, research,
+        content creation, and app building.
+      </p>
+
       <span class="card-date">June 2026</span>
-      <a href="https://www.udemy.com/certificate/UC-f8099451-b694-4879-a632-57fcaf947586/" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.udemy.com/certificate/UC-f8099451-b694-4879-a632-57fcaf947586/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- GOOGLE PROMPTING ESSENTIALS -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1191,17 +1339,30 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · COURSERA</div>
       </div>
+
       <h3>Google Prompting Essentials</h3>
-      <p>Developing effective AI prompts for professional, creative, and analytical tasks.</p>
-      <a href="https://www.coursera.org/account/accomplishments/specialization/LW52H7W2NAJ3" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <p>
+        Developing effective AI prompts for professional,
+        creative, and analytical tasks.
+      </p>
+
+      <a href="https://www.coursera.org/account/accomplishments/specialization/LW52H7W2NAJ3"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- IBM PROMPT ENGINEERING -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/28tKIzmup5jFZhtjTb3Qzp/5fe71e58f8c9b6263908b999d46f93cb/ibm_logo2.svg"
              alt="IBM logo"
@@ -1209,18 +1370,32 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">IBM · COURSERA</div>
       </div>
+
       <h3>Prompt Engineering for Generative AI: Build Better AI Prompts</h3>
-      <p>Prompt engineering techniques and strategies for building effective AI prompts.</p>
+
+      <p>
+        Prompt engineering techniques and strategies
+        for building effective AI prompts.
+      </p>
+
       <span class="card-date">July 2026</span>
-      <a href="https://www.coursera.org/account/accomplishments/verify/1BERGEVXMY95" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.coursera.org/account/accomplishments/verify/1BERGEVXMY95"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- SKILLUP BUSINESS INTELLIGENCE -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/76/d1d1d11d24421cbdf919d276978e10/SkillUp-Logo-200X48.png?auto=format%2Ccompress&amp;dpr=1&amp;h=45"
              alt="SkillUp logo"
@@ -1228,18 +1403,32 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">SKILLUP · COURSERA</div>
       </div>
+
       <h3>Generative AI: Elevate your Business Intelligence Career</h3>
-      <p>Applying generative AI to business intelligence, data analysis, visualization, and reporting.</p>
+
+      <p>
+        Applying generative AI to business intelligence,
+        data analysis, visualization, and reporting.
+      </p>
+
       <span class="card-date">July 2026</span>
-      <a href="https://www.coursera.org/account/accomplishments/verify/9TYG8UIPU9TY" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.coursera.org/account/accomplishments/verify/9TYG8UIPU9TY"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- AI FOR CONTENT CREATION -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1247,18 +1436,32 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · UDEMY</div>
       </div>
+
       <h3>AI for Content Creation</h3>
-      <p>Using artificial intelligence to brainstorm, develop, and refine creative content.</p>
+
+      <p>
+        Using artificial intelligence to brainstorm, develop,
+        and refine creative content.
+      </p>
+
       <span class="card-date">June 2026</span>
-      <a href="https://www.udemy.com/certificate/UC-611754c7-22ff-4ae9-bc81-9f3a71b98305/" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.udemy.com/certificate/UC-611754c7-22ff-4ae9-bc81-9f3a71b98305/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- AI FOR RESEARCH AND INSIGHTS -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1266,18 +1469,32 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · UDEMY</div>
       </div>
+
       <h3>AI for Research and Insights</h3>
-      <p>Using AI to conduct research, synthesize information, and generate meaningful insights.</p>
+
+      <p>
+        Using AI to conduct research, synthesize information,
+        and generate meaningful insights.
+      </p>
+
       <span class="card-date">June 2026</span>
-      <a href="https://www.udemy.com/certificate/UC-fbf35a4f-5c5e-4eac-b154-541b34a21eda/" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.udemy.com/certificate/UC-fbf35a4f-5c5e-4eac-b154-541b34a21eda/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
+    <!-- AI FOR WRITING AND COMMUNICATING -->
+
     <div class="card">
+
       <div class="credential-brand">
         <img src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
              alt="Google logo"
@@ -1285,15 +1502,26 @@ footer {
              width="110"
              height="52"
              loading="lazy">
+
         <div class="tag">GOOGLE · UDEMY</div>
       </div>
+
       <h3>AI for Writing and Communicating</h3>
-      <p>Enhancing written communication, drafting, and editing through AI-powered tools.</p>
+
+      <p>
+        Enhancing written communication, drafting,
+        and editing through AI-powered tools.
+      </p>
+
       <span class="card-date">June 2026</span>
-      <a href="https://www.udemy.com/certificate/UC-8f0eb151-6978-44bc-8ec9-35a278b728d1/" class="card-link"
-         target="_blank" rel="noopener noreferrer">
+
+      <a href="https://www.udemy.com/certificate/UC-8f0eb151-6978-44bc-8ec9-35a278b728d1/"
+         class="card-link"
+         target="_blank"
+         rel="noopener noreferrer">
         VIEW CREDENTIAL ↗
       </a>
+
     </div>
 
   </div>
@@ -1379,7 +1607,76 @@ footer {
   </div>
 </div>
 
-<section id="journey"><div class="container"><div class="section-label">MY JOURNEY</div><h2>From curiosity to impact.</h2><p class="section-intro">A few milestones from my journey through academics, athletics, service and entrepreneurship.</p><div class="journey-preview"><article class="journey-mini"><div class="tag">2019–2020</div><h3>First-degree black belt</h3><p>Earned my taekwondo black belt in third grade.</p></article><article class="journey-mini"><div class="tag">2025</div><h3>UNFILTRD begins</h3><p>Co-developed an AI fashion discovery startup.</p></article><article class="journey-mini"><div class="tag">November 2025</div><h3>Gold service award</h3><p>Recognized for community volunteering.</p></article><article class="journey-mini"><div class="tag">February 2026</div><h3>Global startup winner</h3><p>First place with UNFILTRD; $1,000 team prize.</p></article><article class="journey-mini"><div class="tag">August 2026</div><h3>Tennis champion</h3><p>North Creek Open Tier 2 Girls’ Singles.</p></article><article class="journey-mini"><div class="tag">2026–present</div><h3>Leading with purpose</h3><p>Building AbleBuddy and growing as a student leader.</p></article></div><div class="buttons"><a class="button" href="timeline.html">VIEW MY FULL JOURNEY ↗</a><a class="button button-outline" href="timeline.html#travel">EXPLORE MY WORLD MAP ↗</a></div></div></section>
+<!-- TIMELINE PREVIEW -->
+
+<section id="journey">
+
+  <div class="container">
+
+    <div class="section-label">MY JOURNEY</div>
+
+    <h2>From curiosity to impact.</h2>
+
+    <p class="section-intro">
+      A few milestones from my journey through academics,
+      athletics, service and entrepreneurship.
+    </p>
+
+    <div class="journey-preview">
+
+      <article class="journey-mini">
+        <div class="tag">2019–2020</div>
+        <h3>First-degree black belt</h3>
+        <p>Earned my taekwondo black belt in third grade.</p>
+      </article>
+
+      <article class="journey-mini">
+        <div class="tag">2025</div>
+        <h3>UNFILTRD begins</h3>
+        <p>Co-developed an AI fashion discovery startup.</p>
+      </article>
+
+      <article class="journey-mini">
+        <div class="tag">November 2025</div>
+        <h3>Gold service award</h3>
+        <p>Recognized for community volunteering.</p>
+      </article>
+
+      <article class="journey-mini">
+        <div class="tag">February 2026</div>
+        <h3>Global startup winner</h3>
+        <p>First place with UNFILTRD; $1,000 team prize.</p>
+      </article>
+
+      <article class="journey-mini">
+        <div class="tag">August 2026</div>
+        <h3>Tennis champion</h3>
+        <p>North Creek Open Tier 2 Girls’ Singles.</p>
+      </article>
+
+      <article class="journey-mini">
+        <div class="tag">2026–present</div>
+        <h3>Leading with purpose</h3>
+        <p>Building AbleBuddy and growing as a student leader.</p>
+      </article>
+
+    </div>
+
+    <div class="buttons">
+
+      <a class="button" href="timeline.html">
+        VIEW MY FULL JOURNEY ↗
+      </a>
+
+      <a class="button button-outline" href="timeline.html#travel">
+        EXPLORE MY WORLD MAP ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
 
 <!-- CONTACT -->
 
@@ -1397,7 +1694,12 @@ footer {
   </p>
 
   <div class="contact-links">
-    <a href="https://www.instagram.com/tanishkayella/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+
+    <a href="https://www.instagram.com/tanishkayella/"
+       target="_blank"
+       rel="noopener noreferrer">
+      INSTAGRAM ↗
+    </a>
 
     <a href="https://www.linkedin.com/in/tanishka-yella/"
        target="_blank"
