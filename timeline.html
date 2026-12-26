@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="no-referrer">
@@ -20,1025 +22,254 @@ form-action 'none';">
 
 <style>
 
-:root {
-    --paper: #f8f6f1;
-    --surface: #eeebe3;
-    --ink: #292820;
-    --muted: #6d685d;
-    --accent: #987553;
-    --gold: #b18a52;
-    --line: #ded8ca;
-    --white: #fffefa;
-    --nav-height: 100px;
+:root{
+  --paper:#f8f6f1;
+  --surface:#eeebe3;
+  --ink:#292820;
+  --muted:#6d685d;
+  --accent:#987553;
+  --gold:#b18a52;
+  --line:#ded8ca;
+  --white:#fffefa;
+  --nav-height:100px;
 }
 
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: var(--nav-height);
-}
-
-body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font: 15px/1.65 Arial, sans-serif;
-}
-
-[hidden] {
-    display: none !important;
-}
-
-a {
-    color: inherit;
-}
-
-button {
-    font: inherit;
-    cursor: pointer;
-}
-
-button:focus-visible,
-a:focus-visible,
-canvas:focus-visible {
-    outline: 3px solid var(--gold);
-    outline-offset: 4px;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-h1, h2, h3 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    line-height: 1.2;
-    margin: 0;
-}
-
-h1 {
-    font-size: clamp(48px, 7vw, 94px);
-}
-
-h2 {
-    font-size: clamp(32px, 4vw, 52px);
-}
-
-h3 {
-    font-size: 25px;
-}
-
-p {
-    margin: 0 0 16px;
-}
-
-.wrap {
-    width: min(1120px, 88%);
-    margin: auto;
-}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-height)}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Arial,sans-serif}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2;margin:0}
+h1{font-size:clamp(48px,7vw,94px)}
+h2{font-size:clamp(32px,4vw,52px)}
+h3{font-size:25px}
+p{margin:0 0 16px}
+.wrap{width:min(1120px,88%);margin:auto}
 
 /* NAVIGATION */
 
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(248, 246, 241, .98);
-    border-bottom: 1px solid var(--line);
-}
-
-nav .wrap {
-    min-height: 76px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.brand {
-    font: bold 28px Georgia, serif;
-    text-decoration: none;
-}
-
-.navlinks {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-}
-
-.navlinks a {
-    font-size: 11px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    text-decoration: none;
-}
-
-.navlinks a:hover {
-    color: var(--accent);
-}
+nav{position:sticky;top:0;z-index:100;background:rgba(248,246,241,.98);border-bottom:1px solid var(--line)}
+nav .wrap{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font:bold 28px Georgia,serif;text-decoration:none}
+.navlinks{display:flex;flex-wrap:wrap;gap:24px}
+.navlinks a{font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+.navlinks a:hover{color:var(--accent)}
 
 /* BUTTONS */
 
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--ink);
-    color: white;
-    text-decoration: none;
-    padding: 12px 18px;
-    border: 1px solid var(--ink);
-    border-radius: 4px;
-    font-size: 11px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    transition: .2s;
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;text-decoration:none;padding:12px 18px;border:1px solid var(--ink);border-radius:4px;font-size:11px;letter-spacing:1px;text-transform:uppercase;transition:.2s}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn.outline{background:transparent;color:var(--ink)}
+.btn.outline:hover{background:var(--surface)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.eyebrow{font-size:10px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#795c3c;margin-bottom:12px}
+.section-intro{color:var(--muted);max-width:700px;margin:18px 0 28px}
+
+/* HERO */
+
+.intro{padding:75px 0 60px;border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}
+.intro h1{margin:16px 0 25px}
+.intro h1 em{color:var(--accent);font-weight:normal}
+.intro p{color:var(--muted);max-width:550px}
+
+.intro-image{
+  width:100%;
+  height:510px;
+  object-fit:cover;
+  object-position:center 58%;
+  border-radius:4px;
 }
 
-.btn:hover {
-    background: var(--accent);
-    border-color: var(--accent);
-}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:45px}
+.stat{padding:23px;background:var(--surface);border:1px solid var(--line)}
+.stat strong{font:36px Georgia,serif;display:block;margin-bottom:6px}
+.stat small{color:var(--muted)}
 
-.btn.outline {
-    background: transparent;
-    color: var(--ink);
-}
+/* TIMELINE */
 
-.btn.outline:hover {
-    background: var(--surface);
-}
+#milestones,#beyond,#travel{padding:70px 0}
+#beyond,#travel{border-top:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0 10px}
+.filter{padding:9px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px;font-size:12px}
+.filter[aria-pressed="true"]{background:var(--ink);color:white}
+.count{color:var(--muted);font-size:13px}
+.chapter{margin-bottom:65px}
+.chapter-head{text-align:center;margin:45px auto 35px}
+.chapter-head span{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:11px}
+.chapter-head h2{margin-top:12px;font-size:34px}
+.track{position:relative}
+.track::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.milestone{position:relative;width:50%;padding:0 30px 20px 0}
+.milestone.right{margin-left:50%;padding:0 0 20px 30px}
+.dot{position:absolute;top:28px;right:-6px;width:12px;height:12px;border:2px solid var(--paper);background:var(--gold);border-radius:50%}
+.milestone.right .dot{left:-6px;right:auto}
+.milestone-card{background:var(--white);border:1px solid var(--line);padding:24px;border-radius:8px;transition:box-shadow .2s,transform .2s}
+.milestone-card:hover{box-shadow:0 10px 25px #29282012;transform:translateY(-2px)}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:11px;margin-bottom:13px}
+.category{text-transform:uppercase;letter-spacing:1px;color:#795c3c;font-weight:bold}
+.when{color:var(--muted)}
+.milestone-card h3{margin-bottom:12px}
+.milestone-card p{font-size:14px;color:var(--muted)}
+.credential-logo{height:32px;max-width:120px;object-fit:contain;object-position:left;margin:14px 0}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+summary{color:var(--accent);cursor:pointer;font-size:13px;font-weight:bold}
+details p{margin-top:12px}
+.photo{width:100%;background:transparent;border:0;padding:0;margin:10px 0;text-align:left}
+.photo img{width:100%;max-height:420px;object-fit:contain;background:var(--surface);border-radius:6px}
+.photo span{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+.card-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.reveal{animation:appear .65s ease both}
 
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 24px;
-}
-
-.eyebrow {
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #795c3c;
-    margin-bottom: 12px;
-}
-
-.section-intro {
-    color: var(--muted);
-    max-width: 700px;
-    margin: 18px 0 28px;
-}
-
-/* HERO SECTION */
-
-.intro {
-    padding: 75px 0 60px;
-    border-bottom: 1px solid var(--line);
-}
-
-.intro-grid {
-    display: grid;
-    grid-template-columns: 1.15fr .85fr;
-    gap: 65px;
-    align-items: center;
-}
-
-.intro h1 {
-    margin: 16px 0 25px;
-}
-
-.intro h1 em {
-    color: var(--accent);
-    font-weight: normal;
-}
-
-.intro p {
-    color: var(--muted);
-    max-width: 550px;
-}
-
-.intro-image {
-    width: 100%;
-    height: 510px;
-    object-fit: cover;
-    object-position: center 58%;
-    border-radius: 4px;
-}
-
-.stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-    margin-top: 45px;
-}
-
-.stat {
-    padding: 23px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-}
-
-.stat strong {
-    font: 36px Georgia, serif;
-    display: block;
-    margin-bottom: 6px;
-}
-
-.stat small {
-    color: var(--muted);
-}
-
-/* TIMELINE SECTION */
-
-#milestones,
-#beyond,
-#travel {
-    padding: 70px 0;
-}
-
-#beyond,
-#travel {
-    border-top: 1px solid var(--line);
-}
-
-.filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 25px 0 10px;
-}
-
-.filter {
-    padding: 9px 14px;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    color: var(--ink);
-    border-radius: 4px;
-    font-size: 12px;
-}
-
-.filter[aria-pressed="true"] {
-    background: var(--ink);
-    color: white;
-}
-
-.count {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.chapter {
-    margin-bottom: 65px;
-}
-
-.chapter-head {
-    text-align: center;
-    margin: 45px auto 35px;
-}
-
-.chapter-head span {
-    color: var(--accent);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-size: 11px;
-}
-
-.chapter-head h2 {
-    margin-top: 12px;
-    font-size: 34px;
-}
-
-.track {
-    position: relative;
-}
-
-.track::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: var(--line);
-}
-
-.milestone {
-    position: relative;
-    width: 50%;
-    padding: 0 30px 20px 0;
-}
-
-.milestone.right {
-    margin-left: 50%;
-    padding: 0 0 20px 30px;
-}
-
-.dot {
-    position: absolute;
-    top: 28px;
-    right: -6px;
-    width: 12px;
-    height: 12px;
-    border: 2px solid var(--paper);
-    background: var(--gold);
-    border-radius: 50%;
-}
-
-.milestone.right .dot {
-    left: -6px;
-    right: auto;
-}
-
-.milestone-card {
-    background: var(--white);
-    border: 1px solid var(--line);
-    padding: 24px;
-    border-radius: 8px;
-    transition: box-shadow .2s, transform .2s;
-}
-
-.milestone-card:hover {
-    box-shadow: 0 10px 25px #29282012;
-    transform: translateY(-2px);
-}
-
-.meta {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-    font-size: 11px;
-    margin-bottom: 13px;
-}
-
-.category {
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #795c3c;
-    font-weight: bold;
-}
-
-.when {
-    color: var(--muted);
-}
-
-.milestone-card h3 {
-    margin-bottom: 12px;
-}
-
-.milestone-card p {
-    font-size: 14px;
-    color: var(--muted);
-}
-
-.credential-logo {
-    height: 32px;
-    max-width: 120px;
-    object-fit: contain;
-    object-position: left;
-    margin: 14px 0;
-}
-
-details {
-    border-top: 1px solid var(--line);
-    padding-top: 12px;
-    margin-top: 16px;
-}
-
-summary {
-    color: var(--accent);
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-details p {
-    margin-top: 12px;
-}
-
-.photo {
-    width: 100%;
-    background: transparent;
-    border: 0;
-    padding: 0;
-    margin: 10px 0;
-    text-align: left;
-}
-
-.photo img {
-    width: 100%;
-    max-height: 420px;
-    object-fit: contain;
-    background: var(--surface);
-    border-radius: 6px;
-}
-
-.photo span {
-    display: block;
-    color: var(--muted);
-    font-size: 11px;
-    margin-top: 6px;
-}
-
-.card-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 12px;
-}
-
-.reveal {
-    animation: appear .65s ease both;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(15px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+@keyframes appear{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1;transform:translateY(0)}
 }
 
 /* PERSONAL INTERESTS */
 
-.hobbies {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 20px 0 28px;
+.hobbies{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px}
+.hobby{background:var(--surface);border:1px solid var(--line);padding:10px 17px;border-radius:4px;font-size:13px}
+
+/* INTERACTIVE GLOBE */
+
+.atlas{display:grid;grid-template-columns:1.65fr 1fr;align-items:stretch;gap:22px;margin-top:30px}
+.globe-shell{min-width:0;background:#101e2b;border:1px solid #314758;color:#eef4f7;border-radius:18px;overflow:hidden;box-shadow:0 12px 35px #14233520}
+.globe-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:14px 17px;background:#122435}
+.globe-toolbar strong{font-size:13px;letter-spacing:.5px}
+.globe-controls{display:flex;align-items:center;gap:6px}
+.globe-controls button{height:36px;min-width:36px;color:white;background:#283e50;border:1px solid #496173;border-radius:8px;font-size:18px}
+.globe-controls button:hover{background:#496173}
+#zoom-status{font-size:11px;min-width:38px;text-align:center}
+.globe-viewport{position:relative;height:clamp(340px,43vw,480px);overflow:hidden;background:#091522;isolation:isolate}
+#map-canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#map-canvas:active{cursor:grabbing}
+#pin-layer{position:absolute;inset:0;pointer-events:none}
+
+.atlas-pin{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  width:28px;
+  height:28px;
+  border:2px solid white;
+  background:#d15b55;
+  color:white;
+  border-radius:50%;
+  box-shadow:0 0 0 4px #d15b5544;
+  pointer-events:auto;
+  font-size:14px;
+  padding:0;
+  display:grid;
+  place-items:center;
 }
 
-.hobby {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    padding: 10px 17px;
-    border-radius: 4px;
-    font-size: 13px;
-}
-
-/* INTERACTIVE WORLD GLOBE */
-
-.atlas {
-    display: grid;
-    grid-template-columns: 1.65fr 1fr;
-    align-items: stretch;
-    gap: 22px;
-    margin-top: 30px;
-}
-
-.globe-shell {
-    min-width: 0;
-    background: #101e2b;
-    border: 1px solid #314758;
-    color: #eef4f7;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 12px 35px #14233520;
-}
-
-.globe-toolbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 14px 17px;
-    background: #122435;
-}
-
-.globe-toolbar strong {
-    font-size: 13px;
-    letter-spacing: .5px;
-}
-
-.globe-controls {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.globe-controls button {
-    height: 36px;
-    min-width: 36px;
-    color: white;
-    background: #283e50;
-    border: 1px solid #496173;
-    border-radius: 8px;
-    font-size: 18px;
-}
-
-.globe-controls button:hover {
-    background: #496173;
-}
-
-#zoom-status {
-    font-size: 11px;
-    min-width: 38px;
-    text-align: center;
-}
-
-.globe-viewport {
-    position: relative;
-    height: clamp(340px, 43vw, 480px);
-    overflow: hidden;
-    background: #091522;
-    isolation: isolate;
-}
-
-#map-canvas {
-    width: 100%;
-    height: 100%;
-    display: block;
-    cursor: grab;
-    touch-action: none;
-}
-
-#map-canvas:active {
-    cursor: grabbing;
-}
-
-#pin-layer {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-}
-
-.atlas-pin {
-    position: absolute;
-    transform: translate(-50%, -50%);
-    width: 28px;
-    height: 28px;
-    border: 2px solid white;
-    background: #d15b55;
-    color: white;
-    border-radius: 50%;
-    box-shadow: 0 0 0 4px #d15b5544;
-    pointer-events: auto;
-    font-size: 14px;
-    padding: 0;
-    display: grid;
-    place-items: center;
-}
-
-.atlas-pin.favorite {
-    background: #f2cc87;
-    color: #29333b;
-    box-shadow: 0 0 0 4px #f2cc8744;
-}
-
-.atlas-pin[aria-pressed="true"] {
-    box-shadow: 0 0 0 7px #ffffff44;
-    z-index: 5;
-}
-
-.globe-caption {
-    padding: 15px;
-    background: #122435;
-    font-size: 12px;
-    color: #c6d2d9;
-}
-
-.globe-caption p {
-    margin: 8px 0 0;
-}
-
-.legend {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.legend i {
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    background: #d15b55;
-    border-radius: 50%;
-    margin-right: 5px;
-}
-
-.legend .gold {
-    background: #f2cc87;
-}
+.atlas-pin.favorite{background:#f2cc87;color:#29333b;box-shadow:0 0 0 4px #f2cc8744}
+.atlas-pin[aria-pressed="true"]{box-shadow:0 0 0 7px #ffffff44;z-index:5}
+.globe-caption{padding:15px;background:#122435;font-size:12px;color:#c6d2d9}
+.globe-caption p{margin:8px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:15px}
+.legend i{display:inline-block;width:10px;height:10px;background:#d15b55;border-radius:50%;margin-right:5px}
+.legend .gold{background:#f2cc87}
 
 /* FEATURED DESTINATION */
 
-.atlas-feature {
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 10px 30px #2928200b;
-}
-
-.atlas-feature img {
-    width: 100%;
-    aspect-ratio: 4/3;
-    object-fit: cover;
-    background: var(--surface);
-}
-
-.feature-body {
-    padding: 24px;
-    flex: 1;
-}
-
-.feature-body h3 {
-    font-size: 30px;
-    margin: 13px 0;
-}
-
-.feature-body p {
-    color: var(--muted);
-}
-
-.atlas-status {
-    display: inline-block;
-    background: #e5eee3;
-    color: #426653;
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    padding: 5px 10px;
-    border-radius: 20px;
-    text-transform: uppercase;
-}
-
-.atlas-status.visited {
-    background: #efe8da;
-    color: #74593b;
-}
-
-.atlas-credit {
-    color: var(--muted);
-    font-size: 10px;
-    display: block;
-    text-decoration: none;
-    margin-top: 10px;
-}
-
-.atlas-credit:hover {
-    text-decoration: underline;
-}
+.atlas-feature{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px #2928200b}
+.atlas-feature img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--surface)}
+.feature-body{padding:24px;flex:1}
+.feature-body h3{font-size:30px;margin:13px 0}
+.feature-body p{color:var(--muted)}
+.atlas-status{display:inline-block;background:#e5eee3;color:#426653;font-size:10px;font-weight:bold;letter-spacing:1px;padding:5px 10px;border-radius:20px;text-transform:uppercase}
+.atlas-status.visited{background:#efe8da;color:#74593b}
+.atlas-credit{color:var(--muted);font-size:10px;display:block;text-decoration:none;margin-top:10px}
+.atlas-credit:hover{text-decoration:underline}
 
 /* TRAVEL GALLERY */
 
-.travel-gallery-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 35px 0 20px;
-}
+.travel-gallery-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin:35px 0 20px}
+.atlas-filters{display:flex;gap:8px}
+.atlas-filter{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:12px}
+.atlas-filter[aria-pressed="true"]{background:var(--ink);color:white}
+.travel-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.travel-card{background:var(--white);border:1px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.travel-card:hover{transform:translateY(-4px);box-shadow:0 10px 26px #29282015}
+.travel-card:has(button[aria-pressed="true"]){border-color:var(--accent);box-shadow:0 0 0 2px #98755344}
+.travel-card button{padding:0;border:0;background:transparent;color:var(--ink);text-align:left;width:100%;display:flex;flex-direction:column;flex:1}
+.card-picture{position:relative;aspect-ratio:16/10;width:100%;overflow:hidden;background:#d7ded8}
+.card-picture img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.travel-card:hover img{transform:scale(1.04)}
+.card-favorite{position:absolute;top:12px;left:12px;padding:4px 9px;color:#58472b;background:#f7e5bc;border-radius:20px;font-size:11px;font-weight:bold}
+.travel-card-body{padding:16px 16px 10px;flex:1;display:flex;flex-direction:column}
+.travel-card-title{font:23px Georgia,serif;margin-bottom:8px}
+.travel-card-description{color:var(--muted);font-size:13px;margin-bottom:12px}
+.card-map-link{margin-top:auto;color:#795c3c;font-size:11px;font-weight:bold}
+.travel-card .atlas-credit{padding:0 16px 14px}
+.atlas-footer{color:var(--muted);font-size:11px;margin-top:18px}
 
-.atlas-filters {
-    display: flex;
-    gap: 8px;
-}
+/* FULLSCREEN */
 
-.atlas-filter {
-    background: transparent;
-    color: var(--ink);
-    border: 1px solid var(--line);
-    border-radius: 30px;
-    padding: 8px 14px;
-    font-size: 12px;
-}
-
-.atlas-filter[aria-pressed="true"] {
-    background: var(--ink);
-    color: white;
-}
-
-.travel-cards {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.travel-card {
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: 15px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform .2s, box-shadow .2s;
-}
-
-.travel-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 26px #29282015;
-}
-
-.travel-card:has(button[aria-pressed="true"]) {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 2px #98755344;
-}
-
-.travel-card button {
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--ink);
-    text-align: left;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
-
-.card-picture {
-    position: relative;
-    aspect-ratio: 16/10;
-    width: 100%;
-    overflow: hidden;
-    background: #d7ded8;
-}
-
-.card-picture img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .3s;
-}
-
-.travel-card:hover img {
-    transform: scale(1.04);
-}
-
-.card-favorite {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    padding: 4px 9px;
-    color: #58472b;
-    background: #f7e5bc;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: bold;
-}
-
-.travel-card-body {
-    padding: 16px 16px 10px;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.travel-card-title {
-    font: 23px Georgia, serif;
-    margin-bottom: 8px;
-}
-
-.travel-card-description {
-    color: var(--muted);
-    font-size: 13px;
-    margin-bottom: 12px;
-}
-
-.card-map-link {
-    margin-top: auto;
-    color: #795c3c;
-    font-size: 11px;
-    font-weight: bold;
-}
-
-.travel-card .atlas-credit {
-    padding: 0 16px 14px;
-}
-
-.atlas-footer {
-    color: var(--muted);
-    font-size: 11px;
-    margin-top: 18px;
-}
-
-/* FULLSCREEN MAP */
-
-.globe-shell:fullscreen {
-    display: flex;
-    flex-direction: column;
-    background: #091522;
-    border-radius: 0;
-}
-
-.globe-shell:fullscreen .globe-viewport {
-    flex: 1;
-    height: auto;
-}
-
-.globe-shell.expanded .globe-viewport {
-    height: 75vh;
-}
-
-.atlas:has(.globe-shell.expanded) {
-    grid-template-columns: 1fr;
-}
+.globe-shell:fullscreen{display:flex;flex-direction:column;background:#091522;border-radius:0}
+.globe-shell:fullscreen .globe-viewport{flex:1;height:auto}
+.globe-shell.expanded .globe-viewport{height:75vh}
+.atlas:has(.globe-shell.expanded){grid-template-columns:1fr}
 
 /* PHOTO VIEWER */
 
-dialog {
-    padding: 15px;
-    border: 0;
-    border-radius: 8px;
-    background: var(--paper);
-    max-width: 90vw;
-    max-height: 92vh;
-}
+dialog{padding:15px;border:0;border-radius:8px;background:var(--paper);max-width:90vw;max-height:92vh}
+dialog::backdrop{background:#111111dd}
+dialog img{max-height:75vh;width:auto;margin:auto}
+.lightbox-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}
+.close{border:1px solid var(--line);background:var(--white);padding:5px 14px;font-size:22px}
+.instagram-frame iframe{width:100%;height:480px;border:0;margin-top:15px}
 
-dialog::backdrop {
-    background: #111111dd;
-}
-
-dialog img {
-    max-height: 75vh;
-    width: auto;
-    margin: auto;
-}
-
-.lightbox-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 12px;
-}
-
-.close {
-    border: 1px solid var(--line);
-    background: var(--white);
-    padding: 5px 14px;
-    font-size: 22px;
-}
-
-.instagram-frame iframe {
-    width: 100%;
-    height: 480px;
-    border: 0;
-    margin-top: 15px;
-}
-
-footer {
-    padding: 25px 0;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 12px;
-}
-
-footer .wrap {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 12px;
-}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 850px) {
+@media(max-width:850px){
 
-    .intro-grid,
-    .atlas {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
+  .intro-grid,.atlas{grid-template-columns:1fr;gap:25px}
+  .intro-image{height:430px;max-width:390px;margin:auto}
+  .stats{grid-template-columns:1fr 1fr}
+  .travel-cards{grid-template-columns:repeat(2,1fr)}
+  .atlas-feature{display:grid;grid-template-columns:1fr 1fr}
+  .atlas-feature img{height:100%;aspect-ratio:auto}
+  nav .wrap{align-items:flex-start;flex-direction:column;gap:8px;padding:12px 0}
+  .navlinks{gap:12px}
+  .navlinks a{font-size:10px}
+  .track::before{left:7px}
+  .milestone,.milestone.right{width:100%;margin-left:0;padding:0 0 20px 27px}
+  .milestone .dot,.milestone.right .dot{left:2px;right:auto}
 
-    .intro-image {
-        height: 430px;
-        max-width: 390px;
-        margin: auto;
-    }
-
-    .stats {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .travel-cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .atlas-feature {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .atlas-feature img {
-        height: 100%;
-        aspect-ratio: auto;
-    }
-
-    nav .wrap {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 8px;
-        padding: 12px 0;
-    }
-
-    .navlinks {
-        gap: 12px;
-    }
-
-    .navlinks a {
-        font-size: 10px;
-    }
-
-    .track::before {
-        left: 7px;
-    }
-
-    .milestone,
-    .milestone.right {
-        width: 100%;
-        margin-left: 0;
-        padding: 0 0 20px 27px;
-    }
-
-    .milestone .dot,
-    .milestone.right .dot {
-        left: 2px;
-        right: auto;
-    }
 }
 
-@media (max-width: 510px) {
+@media(max-width:510px){
 
-    .wrap {
-        width: 90%;
-    }
+  .wrap{width:90%}
+  .intro{padding-top:40px}
+  .intro-image{height:360px}
+  .stat{padding:14px}
+  .stat strong{font-size:28px}
+  .travel-cards{grid-template-columns:1fr}
+  .atlas-feature{display:flex}
+  .atlas-feature img{height:auto;aspect-ratio:16/10}
+  .globe-viewport{height:330px}
+  .globe-toolbar{padding:11px}
+  .milestone-card{padding:17px}
+  .chapter-head h2{font-size:28px}
 
-    .intro {
-        padding-top: 40px;
-    }
-
-    .intro-image {
-        height: 360px;
-    }
-
-    .stat {
-        padding: 14px;
-    }
-
-    .stat strong {
-        font-size: 28px;
-    }
-
-    .travel-cards {
-        grid-template-columns: 1fr;
-    }
-
-    .atlas-feature {
-        display: flex;
-    }
-
-    .atlas-feature img {
-        height: auto;
-        aspect-ratio: 16/10;
-    }
-
-    .globe-viewport {
-        height: 330px;
-    }
-
-    .globe-toolbar {
-        padding: 11px;
-    }
-
-    .milestone-card {
-        padding: 17px;
-    }
-
-    .chapter-head h2 {
-        font-size: 28px;
-    }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-    }
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
 }
 
 </style>
+
 </head>
 
 <body>
@@ -1046,84 +277,93 @@ footer .wrap {
 <!-- NAVIGATION -->
 
 <nav id="navigation">
-    <div class="wrap">
-        <a href="index.html" class="brand">TY.</a>
 
-        <div class="navlinks">
-            <a href="index.html">Home</a>
-            <a href="#milestones">My Journey</a>
-            <a href="#beyond">Beyond the Résumé</a>
-            <a href="#travel">World Map</a>
-            <a href="index.html#contact">Contact</a>
-        </div>
+  <div class="wrap">
+
+    <a href="index.html" class="brand">TY.</a>
+
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="#milestones">My Journey</a>
+      <a href="#beyond">Beyond the Résumé</a>
+      <a href="#travel">World Map</a>
+      <a href="index.html#contact">Contact</a>
     </div>
+
+  </div>
+
 </nav>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <header class="intro">
-    <div class="wrap">
 
-        <div class="intro-grid">
+  <div class="wrap">
 
-            <div>
-                <div class="eyebrow">My Journey</div>
+    <div class="intro-grid">
 
-                <h1>
-                    From curiosity<br>
-                    to <em>impact.</em>
-                </h1>
+      <div>
 
-                <p>
-                    A journey through learning, leadership,
-                    entrepreneurship, athletics and community service.
-                    Every chapter has shaped the person I am becoming.
-                </p>
+        <div class="eyebrow">My Journey</div>
 
-                <div class="actions">
-                    <a class="btn" href="#milestones">
-                        Explore My Timeline ↓
-                    </a>
+        <h1>From curiosity<br>to <em>impact.</em></h1>
 
-                    <a class="btn outline" href="#travel">
-                        My World Map ↗
-                    </a>
-                </div>
-            </div>
+        <p>
+          A journey through learning, leadership, entrepreneurship,
+          athletics and community service. Every chapter has
+          shaped the person I am becoming.
+        </p>
 
-            <div>
-                <img
-                    class="intro-image"
-                    src="timeline-portrait.webp"
-                    alt="Tanishka Yella outdoors beside the water">
-            </div>
+        <div class="actions">
+
+          <a class="btn" href="#milestones">
+            Explore My Timeline ↓
+          </a>
+
+          <a class="btn outline" href="#travel">
+            My World Map ↗
+          </a>
 
         </div>
 
-        <div class="stats">
+      </div>
 
-            <div class="stat">
-                <strong>900+</strong>
-                <small>Lifetime volunteer hours (reported)</small>
-            </div>
+      <div>
 
-            <div class="stat">
-                <strong>8</strong>
-                <small>Earned credentials</small>
-            </div>
+        <img class="intro-image"
+             src="timeline-portrait.webp"
+             alt="Tanishka Yella outdoors beside the water">
 
-            <div class="stat">
-                <strong>2</strong>
-                <small>Startup competition awards</small>
-            </div>
+      </div>
 
-            <div class="stat">
-                <strong>Gold</strong>
-                <small>President's Volunteer Service Award</small>
-            </div>
-
-        </div>
     </div>
+
+    <div class="stats">
+
+      <div class="stat">
+        <strong>900+</strong>
+        <small>Lifetime volunteer hours (reported)</small>
+      </div>
+
+      <div class="stat">
+        <strong>8</strong>
+        <small>Earned credentials</small>
+      </div>
+
+      <div class="stat">
+        <strong>2</strong>
+        <small>Startup competition awards</small>
+      </div>
+
+      <div class="stat">
+        <strong>Gold</strong>
+        <small>President's Volunteer Service Award</small>
+      </div>
+
+    </div>
+
+  </div>
+
 </header>
 
 <main>
@@ -1131,261 +371,264 @@ footer .wrap {
 <!-- TIMELINE -->
 
 <section id="milestones">
-    <div class="wrap">
 
-        <div class="eyebrow">Milestones</div>
+  <div class="wrap">
 
-        <h2>Every chapter counts.</h2>
+    <div class="eyebrow">Milestones</div>
 
-        <p class="section-intro">
-            Browse my story from kindergarten to the present,
-            or focus on the experiences that interest you.
-        </p>
+    <h2>Every chapter counts.</h2>
 
-        <div class="filters" id="milestone-filters"
-             aria-label="Milestone filters">
-        </div>
+    <p class="section-intro">
+      Browse my story from kindergarten to the present,
+      or focus on the experiences that interest you.
+    </p>
 
-        <p class="count" id="milestone-count"
-           aria-live="polite"></p>
-
-        <div id="timeline-content"></div>
-
-        <noscript>
-            Please enable JavaScript to explore my timeline.
-        </noscript>
-
+    <div class="filters"
+         id="milestone-filters"
+         aria-label="Milestone filters">
     </div>
+
+    <p class="count"
+       id="milestone-count"
+       aria-live="polite">
+    </p>
+
+    <div id="timeline-content"></div>
+
+    <noscript>
+      Please enable JavaScript to explore my timeline.
+    </noscript>
+
+  </div>
+
 </section>
 
-<!-- PERSONAL INTERESTS -->
+<!-- BEYOND THE RESUME -->
 
 <section id="beyond">
-    <div class="wrap">
 
-        <div class="eyebrow">Beyond the Résumé</div>
+  <div class="wrap">
 
-        <h2>More than my accomplishments.</h2>
+    <div class="eyebrow">Beyond the Résumé</div>
 
-        <p class="section-intro">
-            Outside of academics and entrepreneurship,
-            I enjoy staying active, exploring nature,
-            and discovering new places. Tennis, hiking,
-            swimming, volleyball and taekwondo have all
-            been part of my journey.
-        </p>
+    <h2>More than my accomplishments.</h2>
 
-        <div class="hobbies">
-            <span class="hobby">Tennis</span>
-            <span class="hobby">Hiking</span>
-            <span class="hobby">Swimming</span>
-            <span class="hobby">Volleyball</span>
-            <span class="hobby">Taekwondo</span>
-            <span class="hobby">Travel</span>
-        </div>
+    <p class="section-intro">
+      Outside of academics and entrepreneurship, I enjoy
+      staying active, exploring nature, and discovering new places.
+      Tennis, hiking, swimming, volleyball and taekwondo have
+      all been part of my journey.
+    </p>
 
-        <a class="btn"
-           href="https://www.instagram.com/tanishkayella/"
-           target="_blank"
-           rel="noopener noreferrer">
-            Instagram · @tanishkayella ↗
-        </a>
+    <div class="hobbies">
+
+      <span class="hobby">Tennis</span>
+      <span class="hobby">Hiking</span>
+      <span class="hobby">Swimming</span>
+      <span class="hobby">Volleyball</span>
+      <span class="hobby">Taekwondo</span>
+      <span class="hobby">Travel</span>
 
     </div>
+
+    <a class="btn"
+       href="https://www.instagram.com/tanishkayella/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Instagram · @tanishkayella ↗
+    </a>
+
+  </div>
+
 </section>
 
-<!-- INTERACTIVE TRAVEL ATLAS -->
+<!-- INTERACTIVE WORLD MAP -->
 
 <section id="travel">
-    <div class="wrap">
 
-        <div class="eyebrow">The World Through My Eyes</div>
+  <div class="wrap">
 
-        <h2>Curiosity has no borders.</h2>
+    <div class="eyebrow">The World Through My Eyes</div>
 
-        <p class="section-intro">
-            Nature is something I love, especially the memories
-            I made in Banff, Hawaii and Mount Rainier.
-            Explore my travels by rotating the globe or
-            selecting a destination.
-        </p>
+    <h2>Curiosity has no borders.</h2>
 
-        <div class="atlas">
+    <p class="section-intro">
+      Nature is something I love, especially the memories
+      I made in Banff, Hawaii and Mount Rainier.
+      Explore my travels by rotating the globe or selecting
+      a destination.
+    </p>
 
-            <div class="globe-shell" id="globe-shell">
+    <div class="atlas">
 
-                <div class="globe-toolbar">
+      <div class="globe-shell" id="globe-shell">
 
-                    <strong>Explore My World</strong>
+        <div class="globe-toolbar">
 
-                    <div class="globe-controls">
+          <strong>Explore My World</strong>
 
-                        <button id="zoom-out"
-                                aria-label="Zoom out">−</button>
+          <div class="globe-controls">
 
-                        <span id="zoom-status">100%</span>
+            <button id="zoom-out" aria-label="Zoom out">−</button>
 
-                        <button id="zoom-in"
-                                aria-label="Zoom in">+</button>
+            <span id="zoom-status">100%</span>
 
-                        <button id="map-reset"
-                                aria-label="Reset globe"
-                                title="Reset globe">↺</button>
+            <button id="zoom-in" aria-label="Zoom in">+</button>
 
-                        <button id="map-expand"
-                                aria-label="Expand globe"
-                                title="Expand globe">⤢</button>
+            <button id="map-reset"
+                    aria-label="Reset globe"
+                    title="Reset globe">↺</button>
 
-                    </div>
-                </div>
+            <button id="map-expand"
+                    aria-label="Expand globe"
+                    title="Expand globe">⤢</button>
 
-                <div class="globe-viewport" id="map-viewport">
-
-                    <canvas id="map-canvas"
-                            tabindex="0"
-                            aria-label="Interactive world globe. Drag or use arrow keys to rotate.">
-                    </canvas>
-
-                    <div id="pin-layer"></div>
-
-                </div>
-
-                <div class="globe-caption">
-
-                    <div class="legend">
-                        <span>
-                            <i class="gold"></i>
-                            Favorite destination
-                        </span>
-
-                        <span>
-                            <i></i>
-                            Visited destination
-                        </span>
-                    </div>
-
-                    <p>
-                        Drag to rotate · Click a pin ·
-                        Use + and − to zoom
-                    </p>
-
-                    <p>Regional markers are approximate.</p>
-
-                </div>
-            </div>
-
-            <!-- SELECTED DESTINATION -->
-
-            <article class="atlas-feature"
-                     aria-label="Selected destination">
-
-                <img id="dest-photo"
-                     alt="Selected travel destination">
-
-                <div class="feature-body"
-                     aria-live="polite">
-
-                    <span id="dest-label"
-                          class="atlas-status">
-                        Favorite Destination
-                    </span>
-
-                    <h3 id="dest-title">Banff, Canada</h3>
-
-                    <p id="dest-description">
-                        One of my favorite destinations
-                        because I love nature and the
-                        mountain scenery.
-                    </p>
-
-                    <a class="btn outline"
-                       href="https://www.instagram.com/tanishkayella/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        My Instagram ↗
-                    </a>
-
-                    <a id="dest-credit"
-                       class="atlas-credit"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                    </a>
-
-                </div>
-
-            </article>
+          </div>
 
         </div>
 
-        <!-- TRAVEL CARDS -->
+        <div class="globe-viewport" id="map-viewport">
 
-        <div class="travel-gallery-head">
+          <canvas id="map-canvas"
+                  tabindex="0"
+                  aria-label="Interactive world globe. Drag or use arrow keys to rotate.">
+          </canvas>
 
-            <h3>Places I've Explored</h3>
+          <div id="pin-layer"></div>
 
-            <div class="atlas-filters">
-
-                <button id="show-all"
-                        class="atlas-filter"
-                        aria-pressed="true">
-                    All Places
-                </button>
-
-                <button id="show-favorites"
-                        class="atlas-filter"
-                        aria-pressed="false">
-                    ★ My Favorites
-                </button>
-
-            </div>
         </div>
 
-        <div class="travel-cards" id="travel-cards"></div>
+        <div class="globe-caption">
 
-        <p class="atlas-footer">
-            Representative destination photographs from
-            Wikimedia Commons, not my personal travel photographs.
-            Photographs are cropped for display.
-            Source and licensing information is linked
-            on each card. Map data:
-            <a href="https://www.naturalearthdata.com/"
-               target="_blank"
-               rel="noopener noreferrer">Natural Earth</a>.
-        </p>
+          <div class="legend">
 
-        <noscript>
-            Destinations visited: India, Banff, Hawaii,
-            Alaska, New York, Maryland, Washington DC,
-            Texas and Mount Rainier.
-        </noscript>
+            <span><i class="gold"></i> Favorite destination</span>
+
+            <span><i></i> Visited destination</span>
+
+          </div>
+
+          <p>Drag to rotate · Click a pin · Use + and − to zoom</p>
+
+          <p>Regional markers are approximate.</p>
+
+        </div>
+
+      </div>
+
+      <!-- FEATURED DESTINATION -->
+
+      <article class="atlas-feature"
+               aria-label="Selected destination">
+
+        <img id="dest-photo" alt="Selected travel destination">
+
+        <div class="feature-body" aria-live="polite">
+
+          <span id="dest-label" class="atlas-status">
+            Favorite Destination
+          </span>
+
+          <h3 id="dest-title">Banff, Canada</h3>
+
+          <p id="dest-description">
+            One of my favorite destinations because
+            I love nature and the mountain scenery.
+          </p>
+
+          <a class="btn outline"
+             href="https://www.instagram.com/tanishkayella/"
+             target="_blank"
+             rel="noopener noreferrer">
+            My Instagram ↗
+          </a>
+
+          <a id="dest-credit"
+             class="atlas-credit"
+             target="_blank"
+             rel="noopener noreferrer">
+          </a>
+
+        </div>
+
+      </article>
 
     </div>
+
+    <!-- TRAVEL CARDS -->
+
+    <div class="travel-gallery-head">
+
+      <h3>Places I've Explored</h3>
+
+      <div class="atlas-filters">
+
+        <button id="show-all"
+                class="atlas-filter"
+                aria-pressed="true">
+          All Places
+        </button>
+
+        <button id="show-favorites"
+                class="atlas-filter"
+                aria-pressed="false">
+          ★ My Favorites
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="travel-cards" id="travel-cards"></div>
+
+    <p class="atlas-footer">
+      Representative destination photographs from Wikimedia Commons,
+      not my personal travel photographs. Photographs are cropped
+      for display. Source and licensing information is linked
+      on each card. Map data:
+      <a href="https://www.naturalearthdata.com/"
+         target="_blank"
+         rel="noopener noreferrer">Natural Earth</a>.
+    </p>
+
+    <noscript>
+      Destinations visited: India, Banff, Hawaii, Alaska,
+      New York, Maryland, Washington DC, Texas and Mount Rainier.
+    </noscript>
+
+  </div>
+
 </section>
 
 </main>
 
 <footer>
-    <div class="wrap">
-        <span>© 2026 Tanishka Yella · Personal Portfolio</span>
-        <a href="index.html">Back to Homepage ↗</a>
-    </div>
+
+  <div class="wrap">
+
+    <span>© 2026 Tanishka Yella · Personal Portfolio</span>
+
+    <a href="index.html">Back to Homepage ↗</a>
+
+  </div>
+
 </footer>
 
-<!-- PHOTO LIGHTBOX -->
+<!-- PHOTO VIEWER -->
 
 <dialog id="lightbox">
 
-    <div class="lightbox-top">
+  <div class="lightbox-top">
 
-        <span id="photo-caption">Photo</span>
+    <span id="photo-caption">Photo</span>
 
-        <button class="close"
-                id="close-lightbox"
-                aria-label="Close photo">×</button>
+    <button class="close"
+            id="close-lightbox"
+            aria-label="Close photo">×</button>
 
-    </div>
+  </div>
 
-    <img id="lightbox-image" alt="Enlarged photograph">
+  <img id="lightbox-image" alt="Enlarged photograph">
 
 </dialog>
 
@@ -1394,55 +637,57 @@ footer .wrap {
 "use strict";
 
 /* =====================================================
-   SHARED HELPERS
+   SHARED FUNCTIONS
    ===================================================== */
 
 const $ = id => document.getElementById(id);
 
 function element(tag, className, text) {
-    const node = document.createElement(tag);
 
-    if (className) node.className = className;
+  const node = document.createElement(tag);
 
-    if (text !== undefined) {
-        node.textContent = text;
-    }
+  if (className) node.className = className;
 
-    return node;
+  if (text !== undefined) node.textContent = text;
+
+  return node;
 }
 
 function externalLink(label, url, className = "btn outline") {
-    const link = element("a", className, label);
-    link.href = url;
 
-    if (url.startsWith("https://")) {
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-    }
+  const link = element("a", className, label);
 
-    return link;
+  link.href = url;
+
+  if (url.startsWith("https://")) {
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  }
+
+  return link;
 }
 
 const reducedMotion =
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* =====================================================
-   NAVIGATION SCROLL OFFSET
+   NAVIGATION HEIGHT
    ===================================================== */
 
 function syncNavigation() {
-    const height = $("navigation").getBoundingClientRect().height;
 
-    document.documentElement.style.setProperty(
-        "--nav-height",
-        Math.ceil(height + 18) + "px"
-    );
+  const height = $("navigation").getBoundingClientRect().height;
+
+  document.documentElement.style.setProperty(
+    "--nav-height",
+    Math.ceil(height + 18) + "px"
+  );
 }
 
 syncNavigation();
 
 if ("ResizeObserver" in window) {
-    new ResizeObserver(syncNavigation).observe($("navigation"));
+  new ResizeObserver(syncNavigation).observe($("navigation"));
 }
 
 window.addEventListener("resize", syncNavigation);
@@ -1452,1086 +697,1013 @@ window.addEventListener("resize", syncNavigation);
    ===================================================== */
 
 const googleLogo =
-    "https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg";
+  "https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg";
 
 const ibmLogo =
-    "https://images.ctfassets.net/2pudprfttvy6/28tKIzmup5jFZhtjTb3Qzp/5fe71e58f8c9b6263908b999d46f93cb/ibm_logo2.svg";
+  "https://images.ctfassets.net/2pudprfttvy6/28tKIzmup5jFZhtjTb3Qzp/5fe71e58f8c9b6263908b999d46f93cb/ibm_logo2.svg";
 
 const skillupLogo =
-    "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/76/d1d1d11d24421cbdf919d276978e10/SkillUp-Logo-200X48.png?auto=format%2Ccompress&dpr=1&h=45";
+  "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/76/d1d1d11d24421cbdf919d276978e10/SkillUp-Logo-200X48.png?auto=format%2Ccompress&dpr=1&h=45";
 
 const istartProfile =
-    "https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella";
+  "https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella";
 
 /* =====================================================
-   COMPLETE TIMELINE CONTENT
+   COMPLETE TIMELINE DATA
    ===================================================== */
 
 const chapters = [
 
-    {
-        period: "Elementary School · 2016–2022",
-        title: "Discovering My Potential",
+  {
+    period:"Elementary School · 2016–2022",
+    title:"Discovering My Potential",
 
-        items: [
+    items:[
 
-            {
-                category: "Athletics",
-                date: "2016–2017 · Kindergarten",
-                title: "Started Taekwondo",
-                description:
-                    "Began martial arts training, developing discipline and perseverance."
-            },
+      {
+        category:"Athletics",
+        date:"2016–2017 · Kindergarten",
+        title:"Started Taekwondo",
+        description:"Began martial arts training, developing discipline and perseverance."
+      },
 
-            {
-                category: "Academics",
-                date: "2017–2018 · Grade 1",
-                title: "Highly Capable (HiCap) Program",
-                description:
-                    "Entered the Highly Capable program and progressed three years ahead of standard grade-level pace in both math and reading."
-            },
+      {
+        category:"Academics",
+        date:"2017–2018 · Grade 1",
+        title:"Highly Capable (HiCap) Program",
+        description:"Entered the Highly Capable program and progressed three years ahead of standard grade-level pace in both math and reading."
+      },
 
-            {
-                category: "Athletics",
-                date: "2019–2020 · Grade 3",
-                title: "First-Degree Black Belt",
-                description:
-                    "Earned my first-degree taekwondo black belt after beginning training in kindergarten.",
-                details:
-                    "An early milestone in dedication, confidence and persistence.",
-                photos: [
-                    ["assets/images/taekwondo.webp", "Childhood taekwondo training"]
-                ]
-            },
-
-            {
-                category: "Academics",
-                date: "2021–2022 · Grade 5",
-                title: "Second Place — Spelling Bee",
-                description:
-                    "Placed second at the Ruby Bridges Elementary School spelling bee."
-            },
-
-            {
-                category: "Athletics",
-                date: "2021–2022 · Grade 5",
-                title: "My Tennis Journey Begins",
-                description:
-                    "Started learning tennis, a passion that has grown into competitive play and team leadership."
-            }
+      {
+        category:"Athletics",
+        date:"2019–2020 · Grade 3",
+        title:"First-Degree Black Belt",
+        description:"Earned my first-degree taekwondo black belt after beginning training in kindergarten.",
+        details:"An early milestone in dedication, confidence and persistence.",
+        photos:[
+          ["assets/images/taekwondo.webp","Childhood taekwondo training"]
         ]
-    },
+      },
 
-    {
-        period: "Middle School · 2022–2025",
-        title: "Building My Foundation",
+      {
+        category:"Academics",
+        date:"2021–2022 · Grade 5",
+        title:"Second Place — Spelling Bee",
+        description:"Placed second at the Ruby Bridges Elementary School spelling bee."
+      },
 
-        items: [
+      {
+        category:"Athletics",
+        date:"2021–2022 · Grade 5",
+        title:"My Tennis Journey Begins",
+        description:"Started learning tennis, a passion that has grown into competitive play and team leadership."
+      }
 
-            {
-                category: "Academics",
-                date: "2022–2025 · Grades 6–8",
-                title: "National Junior Honor Society",
-                description:
-                    "Participated in NJHS throughout middle school."
-            },
+    ]
+  },
 
-            {
-                category: "Athletics",
-                date: "2022–2025 · Grades 6–8",
-                title: "Skyview Volleyball",
-                description:
-                    "Competed on my middle school volleyball team as a libero for all three years."
-            },
+  {
+    period:"Middle School · 2022–2025",
+    title:"Building My Foundation",
 
-            {
-                category: "Service",
-                date: "2022–2023 · Grade 6",
-                title: "20 Hours of Volunteering",
-                description:
-                    "Contributed to community service in sixth grade."
-            },
+    items:[
 
-            {
-                category: "Service",
-                date: "2023–2024 · Grade 7",
-                title: "40 Hours of Volunteering",
-                description:
-                    "Continued my commitment to community service in seventh grade."
-            },
+      {
+        category:"Academics",
+        date:"2022–2025 · Grades 6–8",
+        title:"National Junior Honor Society",
+        description:"Participated in NJHS throughout middle school."
+      },
 
-            {
-                category: "Athletics",
-                date: "2023–2024 · Grade 7",
-                title: "Skyview Tennis — Doubles No. 4",
-                description:
-                    "Played competitive middle school doubles tennis.",
-                details:
-                    "Developed communication and teamwork through doubles competition.",
-                photos: [
-                    ["assets/images/middle-school-tennis.webp", "Middle school tennis team"]
-                ]
-            },
+      {
+        category:"Athletics",
+        date:"2022–2025 · Grades 6–8",
+        title:"Skyview Volleyball",
+        description:"Competed on my middle school volleyball team as a libero for all three years."
+      },
 
-            {
-                category: "Service",
-                date: "2024–2025 · Grade 8",
-                title: "70+ Hours of Volunteering",
-                description:
-                    "Reported more than 70 hours of volunteer service in eighth grade."
-            },
+      {
+        category:"Service",
+        date:"2022–2023 · Grade 6",
+        title:"20 Hours of Volunteering",
+        description:"Contributed to community service in sixth grade."
+      },
 
-            {
-                category: "Academics",
-                date: "By the End of Grade 8",
-                title: "Advanced Mathematics",
-                description:
-                    "Completed Algebra I, Geometry and Algebra II before entering high school."
-            }
+      {
+        category:"Service",
+        date:"2023–2024 · Grade 7",
+        title:"40 Hours of Volunteering",
+        description:"Continued my commitment to community service in seventh grade."
+      },
+
+      {
+        category:"Athletics",
+        date:"2023–2024 · Grade 7",
+        title:"Skyview Tennis — Doubles No. 4",
+        description:"Played competitive middle school doubles tennis.",
+        details:"Developed communication and teamwork through doubles competition.",
+        photos:[
+          ["assets/images/middle-school-tennis.webp","Middle school tennis team"]
         ]
-    },
+      },
 
-    {
-        period: "Summer 2025",
-        title: "Discovering Entrepreneurship",
+      {
+        category:"Service",
+        date:"2024–2025 · Grade 8",
+        title:"70+ Hours of Volunteering",
+        description:"Reported more than 70 hours of volunteer service in eighth grade."
+      },
 
-        items: [
+      {
+        category:"Academics",
+        date:"By the End of Grade 8",
+        title:"Advanced Mathematics",
+        description:"Completed Algebra I, Geometry and Algebra II before entering high school."
+      }
 
-            {
-                category: "Entrepreneurship",
-                date: "Summer 2025",
-                title: "I-Start Valley Internship",
-                description:
-                    "Explored business strategy, product development and startup pitching.",
-                links: [
-                    ["Official Profile ↗", istartProfile]
-                ]
-            },
+    ]
+  },
 
-            {
-                category: "Entrepreneurship",
-                date: "Summer 2025",
-                title: "Co-Developed UNFILTRD",
-                description:
-                    "Helped develop a Gen Z fashion discovery concept using AI-powered personalized styling.",
-                details:
-                    "My contributions include branding, marketing strategy, user experience, research and business development.",
-                photos: [
-                    ["assets/projects/unfiltrd-onboarding.jpg", "UNFILTRD onboarding concept"]
-                ]
-            },
+  {
+    period:"Summer 2025",
+    title:"Discovering Entrepreneurship",
 
-            {
-                category: "Entrepreneurship",
-                date: "Summer 2025",
-                title: "Second Place — Startup Competition",
-                description:
-                    "Earned second place with UNFILTRD and a $300 team prize at the internship competition."
-            },
+    items:[
 
-            {
-                category: "Certifications",
-                date: "Summer 2025",
-                title: "Google Project Management Professional Certificate",
-                description:
-                    "Developed project planning, scheduling, risk management and agile skills.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.credly.com/badges/86b231fc-64ee-44c3-b80a-fe15b1aa5857/print"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "August 22, 2025",
-                title: "Google Prompting Essentials",
-                description:
-                    "Developed effective prompting skills across creative and analytical tasks.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.coursera.org/account/accomplishments/specialization/LW52H7W2NAJ3"]
-                ]
-            }
+      {
+        category:"Entrepreneurship",
+        date:"Summer 2025",
+        title:"I-Start Valley Internship",
+        description:"Explored business strategy, product development and startup pitching.",
+        links:[
+          ["Official Profile ↗",istartProfile]
         ]
-    },
+      },
 
-    {
-        period: "Freshman Year · 2025–2026",
-        title: "Turning Ideas Into Achievements",
-
-        items: [
-
-            {
-                category: "Academics",
-                date: "September 2025",
-                title: "Started High School",
-                description:
-                    "Entered North Creek High School and took AP World History, AP Environmental Science and AP Computer Science Principles."
-            },
-
-            {
-                category: "Service",
-                date: "November 28, 2025",
-                title: "Gold President's Volunteer Service Award",
-                description:
-                    "Received Gold-level recognition for community service.",
-                details:
-                    "My service includes I-Start Valley, local elementary schools and temple volunteering.",
-                links: [
-                    ["Official Biography ↗", istartProfile]
-                ]
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "December 2025",
-                title: "Money Made Simple for Teens",
-                description:
-                    "Founded a financial literacy blog for teenagers covering budgeting, saving, spending and money habits.",
-                links: [
-                    ["Visit My Substack ↗",
-                     "https://tanishkayella.substack.com/"]
-                ]
-            },
-
-            {
-                category: "Leadership",
-                date: "January 2026",
-                title: "I-Start Valley Project Management Director",
-                description:
-                    "Transitioned from intern to Director, supporting youth entrepreneurship programs, schedules and competitions.",
-                links: [
-                    ["Official Profile ↗", istartProfile]
-                ]
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "February 2026",
-                title: "UNFILTRD — Global Startup Finals",
-                description:
-                    "Won first place with my team, earning a $1,000 team prize.",
-                details:
-                    "Our pitch explored inclusive styling, personalized onboarding and an early virtual try-on concept. Selected material from our deck illustrates our vision; the full product has not been represented as launched.",
-                photos: [
-                    ["assets/projects/unfiltrd-onboarding.jpg", "UNFILTRD onboarding"],
-                    ["assets/projects/unfiltrd-concept.png", "UNFILTRD concept"]
-                ],
-                links: [
-                    ["Official Profile ↗", istartProfile]
-                ]
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "Freshman Year",
-                title: "DECA — Buying and Merchandising Team Event",
-                description:
-                    "Developed business analysis, marketing, teamwork and presentation skills."
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "Freshman Year",
-                title: "FBLA — SmartBudget",
-                description:
-                    "Developed a startup business plan focused on financial literacy and budgeting for teenagers."
-            },
-
-            {
-                category: "Athletics",
-                date: "Freshman Year",
-                title: "A New Tennis Racket",
-                description:
-                    "A personal memory from my continuing tennis journey.",
-                photos: [
-                    ["assets/images/tennis-racket.webp", "My new tennis racket"]
-                ]
-            },
-
-            {
-                category: "Athletics",
-                date: "March–April 2026",
-                title: "North Creek JV Tennis Captain",
-                description:
-                    "Served as team captain and competed as Singles No. 1.",
-                links: [
-                    ["Official Biography ↗", istartProfile]
-                ]
-            },
-
-            {
-                category: "Academics",
-                date: "June 27, 2026",
-                title: "AP Scholar Award",
-                description:
-                    "Received College Board recognition for college-level academic achievement.",
-                links: [
-                    ["View Award Certificate ↗", "Awards.pdf"]
-                ]
-            }
+      {
+        id:"unfiltrd-start",
+        category:"Entrepreneurship",
+        date:"Summer 2025",
+        title:"Co-Developed UNFILTRD",
+        description:"Helped develop a Gen Z fashion discovery concept using AI-powered personalized styling.",
+        details:"My contributions include branding, marketing strategy, user experience, research and business development.",
+        photos:[
+          ["assets/projects/unfiltrd-onboarding.jpg","UNFILTRD onboarding concept"]
         ]
-    },
+      },
 
-    {
-        period: "Summer 2026",
-        title: "Expanding My Horizons",
+      {
+        category:"Entrepreneurship",
+        date:"Summer 2025",
+        title:"Second Place — Startup Competition",
+        description:"Earned second place with UNFILTRD and a $300 team prize at the internship competition."
+      },
 
-        items: [
-
-            {
-                category: "Certifications",
-                date: "June 2026",
-                title: "Google AI Professional Certificate",
-                description:
-                    "Practical AI applications, productivity and content creation.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.udemy.com/certificate/UC-f8099451-b694-4879-a632-57fcaf947586/"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "June 2026",
-                title: "AI for Content Creation",
-                description:
-                    "AI-assisted brainstorming and creative content.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.udemy.com/certificate/UC-611754c7-22ff-4ae9-bc81-9f3a71b98305/"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "June 2026",
-                title: "AI for Research and Insights",
-                description:
-                    "AI-supported research and synthesis.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.udemy.com/certificate/UC-fbf35a4f-5c5e-4eac-b154-541b34a21eda/"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "June 2026",
-                title: "AI for Writing and Communicating",
-                description:
-                    "AI-assisted drafting and editing.",
-                logo: [googleLogo, "Google"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.udemy.com/certificate/UC-8f0eb151-6978-44bc-8ec9-35a278b728d1/"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "July 2026",
-                title: "IBM — Prompt Engineering for Generative AI",
-                description:
-                    "Prompt engineering techniques and strategies.",
-                logo: [ibmLogo, "IBM"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.coursera.org/account/accomplishments/verify/1BERGEVXMY95"]
-                ]
-            },
-
-            {
-                category: "Certifications",
-                date: "July 2026",
-                title: "SkillUp — Generative AI: Elevate Your Business Intelligence Career",
-                description:
-                    "Generative AI applications for business intelligence and analysis.",
-                logo: [skillupLogo, "SkillUp"],
-                links: [
-                    ["View Credential ↗",
-                     "https://www.coursera.org/account/accomplishments/verify/9TYG8UIPU9TY"]
-                ]
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "Summer 2026–Present",
-                title: "Y Combinator Startup School",
-                description:
-                    "Exploring startup fundamentals, product-market fit, growth and fundraising.",
-                links: [
-                    ["Startup School ↗",
-                     "https://www.startupschool.org/"]
-                ]
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "Summer 2026",
-                title: "Initial AbleBuddy Concept",
-                description:
-                    "Conceived a screen-free smart accessibility companion for students with additional learning needs."
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "August 2026",
-                title: "STIMULUS Business Consulting Internship",
-                description:
-                    "Completed a four-week business consulting internship investigating U.S. market feasibility, consumer demand, competitive positioning and strategic recommendations."
-            },
-
-            {
-                category: "Athletics",
-                date: "August 16, 2026",
-                title: "North Creek Open — Champion",
-                description:
-                    "Won Tier 2 Girls' Singles. The official tournament bracket records the championship and final score of 6–0, 6–1.",
-                details:
-                    "View the tournament's Instagram announcement below.",
-                instagram: true,
-                links: [
-                    ["Official Tournament Results ↗",
-                     "https://docs.google.com/spreadsheets/d/18fsq1jf3T74YNkzuLs-aXdkyb3qjUm0J/edit"],
-                    ["Instagram Announcement ↗",
-                     "https://www.instagram.com/northcreekopen/p/DcIMloOFNBd/"]
-                ]
-            }
+      {
+        category:"Certifications",
+        date:"Summer 2025",
+        title:"Google Project Management Professional Certificate",
+        description:"Developed project planning, scheduling, risk management and agile skills.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.credly.com/badges/86b231fc-64ee-44c3-b80a-fe15b1aa5857/print"]
         ]
-    },
+      },
 
-    {
-        period: "Sophomore Year · 2026–Present",
-        title: "Leading With Purpose",
-
-        items: [
-
-            {
-                category: "Leadership",
-                date: "September 2026–Present",
-                title: "Youth For Innocence",
-                description:
-                    "Treasurer and Social Media Manager for my high school chapter, supporting chapter operations and awareness initiatives.",
-                links: [
-                    ["Chapter Instagram ↗",
-                     "https://www.instagram.com/youthforinnocence.nchs/"]
-                ]
-            },
-
-            {
-                category: "Leadership",
-                date: "October 2026–Present",
-                title: "Indian Student Association",
-                description:
-                    "Executive Board Member helping organize cultural events and promote community engagement."
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "2026–Present",
-                title: "DECA, FBLA and TSA",
-                description:
-                    "Participating in business, entrepreneurship and technology activities."
-            },
-
-            {
-                category: "Entrepreneurship",
-                date: "Sophomore Year · 2026",
-                title: "AbleBuddy — Prototype and DECA Pitch",
-                description:
-                    "Developed a physical demonstration model and pitched a screen-free AI-enabled accessibility companion concept.",
-                details:
-                    "Proposed features include push-to-talk, help and communication buttons, feelings check-ins, calming prompts, teacher alerts and a removable smart module. These photos show a demonstration model; electronics and software are proposed features.",
-                photos: [
-                    ["assets/images/ablebuddy-presentation.webp", "AbleBuddy at DECA"],
-                    ["assets/images/ablebuddy-prototype.webp", "AbleBuddy prototype and design boards"]
-                ]
-            },
-
-            {
-                category: "Service",
-                date: "Ongoing",
-                title: "Community Service and Leadership",
-                description:
-                    "Volunteering through Canyon Creek and Ruby Bridges elementary schools, my local Hindu temple and I-Start Valley.",
-                details:
-                    "My official I-Start Valley biography reports 900+ lifetime volunteer hours. School-year totals are not added again.",
-                links: [
-                    ["Official Biography ↗", istartProfile]
-                ]
-            }
+      {
+        category:"Certifications",
+        date:"August 22, 2025",
+        title:"Google Prompting Essentials",
+        description:"Developed effective prompting skills across creative and analytical tasks.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.coursera.org/account/accomplishments/specialization/LW52H7W2NAJ3"]
         ]
-    },
+      }
 
-    {
-        period: "2027–2029 and Beyond",
-        title: "Building the Future",
+    ]
+  },
 
-        items: [
+  {
+    period:"Freshman Year · 2025–2026",
+    title:"Turning Ideas Into Achievements",
 
-            {
-                category: "Future",
-                date: "Planned",
-                title: "Blue Ocean Entrepreneurship Competition",
-                description:
-                    "Plan to pitch AbleBuddy to a wider entrepreneurship audience."
-            },
+    items:[
 
-            {
-                category: "Future",
-                date: "Planned",
-                title: "Technovation Girls",
-                description:
-                    "Plan to collaborate on a technology-based solution to a real-world problem."
-            },
+      {
+        category:"Academics",
+        date:"September 2025",
+        title:"Started High School",
+        description:"Entered North Creek High School and took AP World History, AP Environmental Science and AP Computer Science Principles."
+      },
 
-            {
-                category: "Future",
-                date: "Future Goal",
-                title: "AbleBuddy Product Development",
-                description:
-                    "Explore prototyping, user testing and real-world implementation."
-            },
-
-            {
-                category: "Future",
-                date: "Expected · June 2029",
-                title: "High School Graduation",
-                description:
-                    "Class of 2029."
-            }
+      {
+        category:"Service",
+        date:"November 28, 2025",
+        title:"Gold President's Volunteer Service Award",
+        description:"Received Gold-level recognition for community service.",
+        details:"My service includes I-Start Valley, local elementary schools and temple volunteering.",
+        links:[
+          ["Official Biography ↗",istartProfile]
         ]
-    }
+      },
+
+      {
+        id:"money-made-simple",
+        category:"Entrepreneurship",
+        date:"December 2025",
+        title:"Money Made Simple for Teens",
+        description:"Founded a financial literacy blog for teenagers covering budgeting, saving, spending and money habits.",
+        links:[
+          ["Visit My Substack ↗","https://tanishkayella.substack.com/"]
+        ]
+      },
+
+      {
+        category:"Leadership",
+        date:"January 2026",
+        title:"I-Start Valley Project Management Director",
+        description:"Transitioned from intern to Director, supporting youth entrepreneurship programs, schedules and competitions.",
+        links:[
+          ["Official Profile ↗",istartProfile]
+        ]
+      },
+
+      {
+        id:"unfiltrd-finals",
+        category:"Entrepreneurship",
+        date:"February 2026",
+        title:"UNFILTRD — Global Startup Finals",
+        description:"Won first place with my team, earning a $1,000 team prize.",
+        details:"Our pitch explored inclusive styling, personalized onboarding and an early virtual try-on concept. Selected material from our deck illustrates our vision; the full product has not been represented as launched.",
+        photos:[
+          ["assets/projects/unfiltrd-onboarding.jpg","UNFILTRD onboarding"],
+          ["assets/projects/unfiltrd-concept.png","UNFILTRD concept"]
+        ],
+        links:[
+          ["Official Profile ↗",istartProfile]
+        ]
+      },
+
+      {
+        category:"Entrepreneurship",
+        date:"Freshman Year",
+        title:"DECA — Buying and Merchandising Team Event",
+        description:"Developed business analysis, marketing, teamwork and presentation skills."
+      },
+
+      {
+        id:"smartbudget",
+        category:"Entrepreneurship",
+        date:"Freshman Year",
+        title:"FBLA — SmartBudget",
+        description:"Developed a startup business plan focused on financial literacy and budgeting for teenagers."
+      },
+
+      {
+        category:"Athletics",
+        date:"Freshman Year",
+        title:"A New Tennis Racket",
+        description:"A personal memory from my continuing tennis journey.",
+        photos:[
+          ["assets/images/tennis-racket.webp","My new tennis racket"]
+        ]
+      },
+
+      {
+        category:"Athletics",
+        date:"March–April 2026",
+        title:"North Creek JV Tennis Captain",
+        description:"Served as team captain and competed as Singles No. 1.",
+        links:[
+          ["Official Biography ↗",istartProfile]
+        ]
+      },
+
+      {
+        category:"Academics",
+        date:"June 27, 2026",
+        title:"AP Scholar Award",
+        description:"Received College Board recognition for college-level academic achievement.",
+        links:[
+          ["View Award Certificate ↗","Awards.pdf"]
+        ]
+      }
+
+    ]
+  },
+
+  {
+    period:"Summer 2026",
+    title:"Expanding My Horizons",
+
+    items:[
+
+      {
+        category:"Certifications",
+        date:"June 2026",
+        title:"Google AI Professional Certificate",
+        description:"Practical AI applications, productivity and content creation.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.udemy.com/certificate/UC-f8099451-b694-4879-a632-57fcaf947586/"]
+        ]
+      },
+
+      {
+        category:"Certifications",
+        date:"June 2026",
+        title:"AI for Content Creation",
+        description:"AI-assisted brainstorming and creative content.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.udemy.com/certificate/UC-611754c7-22ff-4ae9-bc81-9f3a71b98305/"]
+        ]
+      },
+
+      {
+        category:"Certifications",
+        date:"June 2026",
+        title:"AI for Research and Insights",
+        description:"AI-supported research and synthesis.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.udemy.com/certificate/UC-fbf35a4f-5c5e-4eac-b154-541b34a21eda/"]
+        ]
+      },
+
+      {
+        category:"Certifications",
+        date:"June 2026",
+        title:"AI for Writing and Communicating",
+        description:"AI-assisted drafting and editing.",
+        logo:[googleLogo,"Google"],
+        links:[
+          ["View Credential ↗","https://www.udemy.com/certificate/UC-8f0eb151-6978-44bc-8ec9-35a278b728d1/"]
+        ]
+      },
+
+      {
+        category:"Certifications",
+        date:"July 2026",
+        title:"IBM — Prompt Engineering for Generative AI",
+        description:"Prompt engineering techniques and strategies.",
+        logo:[ibmLogo,"IBM"],
+        links:[
+          ["View Credential ↗","https://www.coursera.org/account/accomplishments/verify/1BERGEVXMY95"]
+        ]
+      },
+
+      {
+        category:"Certifications",
+        date:"July 2026",
+        title:"SkillUp — Generative AI: Elevate Your Business Intelligence Career",
+        description:"Generative AI applications for business intelligence and analysis.",
+        logo:[skillupLogo,"SkillUp"],
+        links:[
+          ["View Credential ↗","https://www.coursera.org/account/accomplishments/verify/9TYG8UIPU9TY"]
+        ]
+      },
+
+      {
+        category:"Entrepreneurship",
+        date:"Summer 2026–Present",
+        title:"Y Combinator Startup School",
+        description:"Exploring startup fundamentals, product-market fit, growth and fundraising.",
+        links:[
+          ["Startup School ↗","https://www.startupschool.org/"]
+        ]
+      },
+
+      {
+        category:"Entrepreneurship",
+        date:"Summer 2026",
+        title:"Initial AbleBuddy Concept",
+        description:"Conceived a screen-free smart accessibility companion for students with additional learning needs."
+      },
+
+      {
+        category:"Entrepreneurship",
+        date:"August 2026",
+        title:"STIMULUS Business Consulting Internship",
+        description:"Completed a four-week business consulting internship investigating U.S. market feasibility, consumer demand, competitive positioning and strategic recommendations."
+      },
+
+      {
+        category:"Athletics",
+        date:"August 16, 2026",
+        title:"North Creek Open — Champion",
+        description:"Won Tier 2 Girls' Singles. The official tournament bracket records the championship and final score of 6–0, 6–1.",
+        details:"View the tournament's Instagram announcement below.",
+        instagram:true,
+        links:[
+          ["Official Tournament Results ↗","https://docs.google.com/spreadsheets/d/18fsq1jf3T74YNkzuLs-aXdkyb3qjUm0J/edit"],
+          ["Instagram Announcement ↗","https://www.instagram.com/northcreekopen/p/DcIMloOFNBd/"]
+        ]
+      }
+
+    ]
+  },
+
+  {
+    period:"Sophomore Year · 2026–Present",
+    title:"Leading With Purpose",
+
+    items:[
+
+      {
+        category:"Leadership",
+        date:"September 2026–Present",
+        title:"Youth For Innocence",
+        description:"Treasurer and Social Media Manager for my high school chapter, supporting chapter operations and awareness initiatives.",
+        links:[
+          ["Chapter Instagram ↗","https://www.instagram.com/youthforinnocence.nchs/"]
+        ]
+      },
+
+      {
+        category:"Leadership",
+        date:"October 2026–Present",
+        title:"Indian Student Association",
+        description:"Executive Board Member helping organize cultural events and promote community engagement."
+      },
+
+      {
+        category:"Entrepreneurship",
+        date:"2026–Present",
+        title:"DECA, FBLA and TSA",
+        description:"Participating in business, entrepreneurship and technology activities."
+      },
+
+      {
+        id:"ablebuddy",
+        category:"Entrepreneurship",
+        date:"Sophomore Year · 2026",
+        title:"AbleBuddy — Prototype and DECA Pitch",
+        description:"Developed a physical demonstration model and pitched a screen-free AI-enabled accessibility companion concept.",
+        details:"Proposed features include push-to-talk, help and communication buttons, feelings check-ins, calming prompts, teacher alerts and a removable smart module. These photos show a demonstration model; electronics and software are proposed features.",
+        photos:[
+          ["assets/images/ablebuddy-presentation.webp","AbleBuddy at DECA"],
+          ["assets/images/ablebuddy-prototype.webp","AbleBuddy prototype and design boards"]
+        ]
+      },
+
+      {
+        category:"Service",
+        date:"Ongoing",
+        title:"Community Service and Leadership",
+        description:"Volunteering through Canyon Creek and Ruby Bridges elementary schools, my local Hindu temple and I-Start Valley.",
+        details:"My official I-Start Valley biography reports 900+ lifetime volunteer hours. School-year totals are not added again.",
+        links:[
+          ["Official Biography ↗",istartProfile]
+        ]
+      }
+
+    ]
+  },
+
+  {
+    period:"2027–2029 and Beyond",
+    title:"Building the Future",
+
+    items:[
+
+      {
+        category:"Future",
+        date:"Planned",
+        title:"Blue Ocean Entrepreneurship Competition",
+        description:"Plan to pitch AbleBuddy to a wider entrepreneurship audience."
+      },
+
+      {
+        category:"Future",
+        date:"Planned",
+        title:"Technovation Girls",
+        description:"Plan to collaborate on a technology-based solution to a real-world problem."
+      },
+
+      {
+        category:"Future",
+        date:"Future Goal",
+        title:"AbleBuddy Product Development",
+        description:"Explore prototyping, user testing and real-world implementation."
+      },
+
+      {
+        category:"Future",
+        date:"Expected · June 2029",
+        title:"High School Graduation",
+        description:"Class of 2029."
+      }
+
+    ]
+  }
+
 ];
 
 /* =====================================================
-   PHOTO LIGHTBOX
+   PHOTO VIEWER
    ===================================================== */
 
-function createPhoto(path, caption) {
+function createPhoto(path, caption){
 
-    const button = element("button", "photo");
-    const img = element("img");
+  const button = element("button","photo");
+  const img = element("img");
 
-    img.src = path;
-    img.alt = caption;
-    img.loading = "lazy";
+  img.src = path;
+  img.alt = caption;
+  img.loading = "lazy";
 
-    button.append(
-        img,
-        element("span", "", "Enlarge photo ＋")
-    );
+  button.append(
+    img,
+    element("span","","Enlarge photo ＋")
+  );
 
-    button.addEventListener("click", () => {
+  button.addEventListener("click",()=>{
 
-        if (!/^assets\/(images|projects)\/[a-z0-9-]+\.(webp|jpg|png)$/.test(path)) {
-            return;
-        }
+    if(!/^assets\/(images|projects)\/[a-z0-9-]+\.(webp|jpg|png)$/.test(path)){
+      return;
+    }
 
-        $("lightbox-image").src = path;
-        $("lightbox-image").alt = caption;
-        $("photo-caption").textContent = caption;
+    $("lightbox-image").src = path;
+    $("lightbox-image").alt = caption;
+    $("photo-caption").textContent = caption;
 
-        if (typeof $("lightbox").showModal === "function") {
-            $("lightbox").showModal();
-        } else {
-            window.location.assign(path);
-        }
-    });
+    if(typeof $("lightbox").showModal === "function"){
+      $("lightbox").showModal();
+    }else{
+      window.location.assign(path);
+    }
 
-    return button;
+  });
+
+  return button;
 }
 
-$("close-lightbox").addEventListener("click", () => {
+$("close-lightbox").addEventListener("click",()=>{
+  $("lightbox").close();
+});
+
+$("lightbox").addEventListener("click",event=>{
+  if(event.target === $("lightbox")){
     $("lightbox").close();
+  }
 });
 
-$("lightbox").addEventListener("click", event => {
-    if (event.target === $("lightbox")) {
-        $("lightbox").close();
-    }
-});
-
-$("lightbox").addEventListener("close", () => {
-    $("lightbox-image").removeAttribute("src");
+$("lightbox").addEventListener("close",()=>{
+  $("lightbox-image").removeAttribute("src");
 });
 
 /* =====================================================
-   RENDER TIMELINE
+   TIMELINE FILTERS AND RENDERING
    ===================================================== */
 
 const categories = [
-    "All",
-    "Academics",
-    "Entrepreneurship",
-    "Leadership",
-    "Service",
-    "Athletics",
-    "Certifications",
-    "Future"
+  "All",
+  "Academics",
+  "Entrepreneurship",
+  "Leadership",
+  "Service",
+  "Athletics",
+  "Certifications",
+  "Future"
 ];
 
-function renderTimeline(filter = "All") {
+function renderTimeline(filter = "All"){
 
-    const container = $("timeline-content");
-    container.replaceChildren();
+  const container = $("timeline-content");
 
-    let count = 0;
+  container.replaceChildren();
 
-    chapters.forEach(chapter => {
+  let count = 0;
 
-        const items = chapter.items.filter(item =>
-            filter === "All" || item.category === filter
-        );
+  chapters.forEach(chapter=>{
 
-        if (!items.length) return;
-
-        const section = element("section", "chapter");
-        const header = element("header", "chapter-head");
-
-        header.append(
-            element("span", "", chapter.period),
-            element("h2", "", chapter.title)
-        );
-
-        const track = element("div", "track");
-
-        items.forEach((item, index) => {
-
-            count++;
-
-            const article = element(
-                "article",
-                "milestone" + (index % 2 ? " right" : "")
-            );
-
-            const dot = element("div", "dot");
-            dot.setAttribute("aria-hidden", "true");
-
-            const card = element("div", "milestone-card");
-
-            const meta = element("div", "meta");
-
-            meta.append(
-                element("span", "category", item.category),
-                element("span", "when", item.date)
-            );
-
-            card.append(
-                meta,
-                element("h3", "", item.title)
-            );
-
-            if (item.logo) {
-                const logo = element("img", "credential-logo");
-                logo.src = item.logo[0];
-                logo.alt = item.logo[1];
-                logo.loading = "lazy";
-                card.append(logo);
-            }
-
-            card.append(
-                element("p", "", item.description)
-            );
-
-            if (item.photos) {
-
-                card.append(
-                    createPhoto(
-                        item.photos[0][0],
-                        item.photos[0][1]
-                    )
-                );
-            }
-
-            if (item.details || item.instagram ||
-                (item.photos && item.photos.length > 1)) {
-
-                const details = element("details");
-
-                details.append(
-                    element("summary", "", "Explore More")
-                );
-
-                if (item.details) {
-                    details.append(
-                        element("p", "", item.details)
-                    );
-                }
-
-                if (item.photos) {
-                    item.photos.slice(1).forEach(photo => {
-                        details.append(
-                            createPhoto(photo[0], photo[1])
-                        );
-                    });
-                }
-
-                if (item.instagram) {
-
-                    const load = element(
-                        "button",
-                        "btn outline",
-                        "Load Instagram Post"
-                    );
-
-                    const frameBox = element(
-                        "div",
-                        "instagram-frame"
-                    );
-
-                    load.addEventListener("click", () => {
-
-                        if (frameBox.querySelector("iframe")) return;
-
-                        const frame = element("iframe");
-
-                        frame.src =
-                            "https://www.instagram.com/p/DcIMloOFNBd/embed/";
-
-                        frame.title = "North Creek Open announcement";
-
-                        frame.loading = "lazy";
-
-                        frame.referrerPolicy = "no-referrer";
-
-                        frame.setAttribute(
-                            "sandbox",
-                            "allow-scripts allow-same-origin allow-popups"
-                        );
-
-                        frameBox.append(frame);
-
-                        load.hidden = true;
-                    });
-
-                    details.append(load, frameBox);
-                }
-
-                card.append(details);
-            }
-
-            if (item.links) {
-
-                const links = element("div", "card-links");
-
-                item.links.forEach(link => {
-                    links.append(
-                        externalLink(link[0], link[1])
-                    );
-                });
-
-                card.append(links);
-            }
-
-            article.append(dot, card);
-            track.append(article);
-        });
-
-        section.append(header, track);
-        container.append(section);
-    });
-
-    $("milestone-count").textContent =
-        count + " milestones shown";
-
-    document.querySelectorAll(".filter").forEach(button => {
-        button.setAttribute(
-            "aria-pressed",
-            String(button.dataset.filter === filter)
-        );
-    });
-
-    if (!reducedMotion && "IntersectionObserver" in window) {
-
-        const observer = new IntersectionObserver(entries => {
-
-            entries.forEach(entry => {
-
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("reveal");
-                    observer.unobserve(entry.target);
-                }
-            });
-
-        }, { threshold: 0.08 });
-
-        container.querySelectorAll(".milestone-card")
-            .forEach(card => observer.observe(card));
-    }
-}
-
-categories.forEach(category => {
-
-    const button = element("button", "filter", category);
-
-    button.dataset.filter = category;
-
-    button.setAttribute(
-        "aria-pressed",
-        String(category === "All")
+    const items = chapter.items.filter(
+      item=>filter === "All" || item.category === filter
     );
 
-    button.addEventListener("click", () => {
-        renderTimeline(category);
+    if(!items.length) return;
+
+    const section = element("section","chapter");
+    const header = element("header","chapter-head");
+
+    header.append(
+      element("span","",chapter.period),
+      element("h2","",chapter.title)
+    );
+
+    const track = element("div","track");
+
+    items.forEach((item,index)=>{
+
+      count++;
+
+      const article = element(
+        "article",
+        "milestone" + (index % 2 ? " right" : "")
+      );
+
+      /* PROJECT ANCHORS */
+
+      if(item.id){
+        article.id = item.id;
+      }
+
+      const dot = element("div","dot");
+
+      dot.setAttribute("aria-hidden","true");
+
+      const card = element("div","milestone-card");
+
+      const meta = element("div","meta");
+
+      meta.append(
+        element("span","category",item.category),
+        element("span","when",item.date)
+      );
+
+      card.append(
+        meta,
+        element("h3","",item.title)
+      );
+
+      if(item.logo){
+
+        const logo = element("img","credential-logo");
+
+        logo.src = item.logo[0];
+        logo.alt = item.logo[1];
+        logo.loading = "lazy";
+
+        card.append(logo);
+      }
+
+      card.append(
+        element("p","",item.description)
+      );
+
+      if(item.photos){
+
+        card.append(
+          createPhoto(item.photos[0][0],item.photos[0][1])
+        );
+      }
+
+      if(item.details || item.instagram ||
+         (item.photos && item.photos.length > 1)){
+
+        const details = element("details");
+
+        details.append(
+          element("summary","","Explore More")
+        );
+
+        if(item.details){
+          details.append(
+            element("p","",item.details)
+          );
+        }
+
+        if(item.photos){
+
+          item.photos.slice(1).forEach(photo=>{
+            details.append(createPhoto(photo[0],photo[1]));
+          });
+        }
+
+        if(item.instagram){
+
+          const load = element(
+            "button",
+            "btn outline",
+            "Load Instagram Post"
+          );
+
+          const frameBox = element("div","instagram-frame");
+
+          load.addEventListener("click",()=>{
+
+            if(frameBox.querySelector("iframe")) return;
+
+            const frame = element("iframe");
+
+            frame.src =
+              "https://www.instagram.com/p/DcIMloOFNBd/embed/";
+
+            frame.title = "North Creek Open announcement";
+            frame.loading = "lazy";
+            frame.referrerPolicy = "no-referrer";
+
+            frame.setAttribute(
+              "sandbox",
+              "allow-scripts allow-same-origin allow-popups"
+            );
+
+            frameBox.append(frame);
+
+            load.hidden = true;
+
+          });
+
+          details.append(load,frameBox);
+        }
+
+        card.append(details);
+      }
+
+      if(item.links){
+
+        const links = element("div","card-links");
+
+        item.links.forEach(link=>{
+          links.append(externalLink(link[0],link[1]));
+        });
+
+        card.append(links);
+      }
+
+      article.append(dot,card);
+
+      track.append(article);
+
     });
 
-    $("milestone-filters").append(button);
+    section.append(header,track);
+
+    container.append(section);
+
+  });
+
+  $("milestone-count").textContent = count + " milestones shown";
+
+  document.querySelectorAll(".filter").forEach(button=>{
+
+    button.setAttribute(
+      "aria-pressed",
+      String(button.dataset.filter === filter)
+    );
+
+  });
+
+  if(!reducedMotion && "IntersectionObserver" in window){
+
+    const observer = new IntersectionObserver(entries=>{
+
+      entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+
+          entry.target.classList.add("reveal");
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },{threshold:.08});
+
+    container.querySelectorAll(".milestone-card")
+      .forEach(card=>observer.observe(card));
+  }
+}
+
+categories.forEach(category=>{
+
+  const button = element("button","filter",category);
+
+  button.dataset.filter = category;
+
+  button.setAttribute(
+    "aria-pressed",
+    String(category === "All")
+  );
+
+  button.addEventListener("click",()=>{
+    renderTimeline(category);
+  });
+
+  $("milestone-filters").append(button);
+
 });
 
 renderTimeline();
 
 /* =====================================================
    TRAVEL DESTINATIONS
-
-   name, latitude, longitude, favorite,
-   description, image, alt, filename, credit
    ===================================================== */
 
 const destinations = [
 
-    {
-        name: "India 🇮🇳",
-        lat: 22.5,
-        lon: 79,
-        favorite: false,
-        description:
-            "A place I return to on family visits.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/960px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
-        alt: "The Taj Mahal in India",
-        filename: "Taj_Mahal,_Agra,_India_edit2.jpg",
-        credit: "Yann Forget / Wikimedia Commons; edit by King of Hearts · CC BY-SA 4.0"
-    },
+  {
+    name:"India 🇮🇳",
+    lat:22.5,
+    lon:79,
+    favorite:false,
+    description:"A place I return to on family visits.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/960px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+    alt:"The Taj Mahal in India",
+    filename:"Taj_Mahal,_Agra,_India_edit2.jpg",
+    credit:"Yann Forget / Wikimedia Commons; edit by King of Hearts · CC BY-SA 4.0"
+  },
 
-    {
-        name: "Banff, Canada 🇨🇦",
-        lat: 51.18,
-        lon: -115.57,
-        favorite: true,
-        description:
-            "One of my favorite destinations because I love nature, beautiful lakes and mountain scenery.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Moraine_lake%2C_Banff%2C_Alberta%2C_Canada.jpg/960px-Moraine_lake%2C_Banff%2C_Alberta%2C_Canada.jpg",
-        alt: "Moraine Lake surrounded by the Canadian Rockies",
-        filename: "Moraine_lake,_Banff,_Alberta,_Canada.jpg",
-        credit: "Alexa Zet · CC BY-SA 4.0"
-    },
+  {
+    name:"Banff, Canada 🇨🇦",
+    lat:51.18,
+    lon:-115.57,
+    favorite:true,
+    description:"One of my favorite destinations because I love nature, beautiful lakes and mountain scenery.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Moraine_lake%2C_Banff%2C_Alberta%2C_Canada.jpg/960px-Moraine_lake%2C_Banff%2C_Alberta%2C_Canada.jpg",
+    alt:"Moraine Lake surrounded by the Canadian Rockies",
+    filename:"Moraine_lake,_Banff,_Alberta,_Canada.jpg",
+    credit:"Alexa Zet · CC BY-SA 4.0"
+  },
 
-    {
-        name: "Hawaii 🇺🇸",
-        lat: 20.8,
-        lon: -156.3,
-        favorite: true,
-        description:
-            "One of my most memorable trips, especially because of my love of nature.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/f/f4/NaPaliCoast.jpg",
-        alt: "Nā Pali Coast in Hawaii",
-        filename: "NaPaliCoast.jpg",
-        credit: "Michael Oswald · Public domain"
-    },
+  {
+    name:"Hawaii 🇺🇸",
+    lat:20.8,
+    lon:-156.3,
+    favorite:true,
+    description:"One of my most memorable trips, especially because of my love of nature.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/f/f4/NaPaliCoast.jpg",
+    alt:"Nā Pali Coast in Hawaii",
+    filename:"NaPaliCoast.jpg",
+    credit:"Michael Oswald · Public domain"
+  },
 
-    {
-        name: "Alaska Cruise 🇺🇸",
-        lat: 58.3,
-        lon: -134.4,
-        favorite: false,
-        description:
-            "A memorable cruise exploring the natural beauty of Alaska.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Glacier_Bay_Alaska_Glacier.jpg/960px-Glacier_Bay_Alaska_Glacier.jpg",
-        alt: "A glacier in Glacier Bay, Alaska",
-        filename: "Glacier_Bay_Alaska_Glacier.jpg",
-        credit: "BSnyder11 · CC BY-SA 4.0"
-    },
+  {
+    name:"Alaska Cruise 🇺🇸",
+    lat:58.3,
+    lon:-134.4,
+    favorite:false,
+    description:"A memorable cruise exploring the natural beauty of Alaska.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Glacier_Bay_Alaska_Glacier.jpg/960px-Glacier_Bay_Alaska_Glacier.jpg",
+    alt:"A glacier in Glacier Bay, Alaska",
+    filename:"Glacier_Bay_Alaska_Glacier.jpg",
+    credit:"BSnyder11 · CC BY-SA 4.0"
+  },
 
-    {
-        name: "New York 🇺🇸",
-        lat: 40.71,
-        lon: -74,
-        favorite: false,
-        description:
-            "A destination I explored in the northeastern United States.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NYC_Manhattan_Skyline.JPG/960px-NYC_Manhattan_Skyline.JPG",
-        alt: "Manhattan skyline",
-        filename: "NYC_Manhattan_Skyline.JPG",
-        credit: "Lesekreis · CC0 1.0"
-    },
+  {
+    name:"New York 🇺🇸",
+    lat:40.71,
+    lon:-74,
+    favorite:false,
+    description:"A destination I explored in the northeastern United States.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NYC_Manhattan_Skyline.JPG/960px-NYC_Manhattan_Skyline.JPG",
+    alt:"Manhattan skyline",
+    filename:"NYC_Manhattan_Skyline.JPG",
+    credit:"Lesekreis · CC0 1.0"
+  },
 
-    {
-        name: "Maryland 🇺🇸",
-        lat: 39,
-        lon: -76.7,
-        favorite: false,
-        description:
-            "Part of my travels in the eastern United States.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Annapolis_Harbor_%287315900886%29.jpg/960px-Annapolis_Harbor_%287315900886%29.jpg",
-        alt: "Annapolis Harbor in Maryland",
-        filename: "Annapolis_Harbor_(7315900886).jpg",
-        credit: "Peretz Partensky · CC BY 2.0"
-    },
+  {
+    name:"Maryland 🇺🇸",
+    lat:39,
+    lon:-76.7,
+    favorite:false,
+    description:"Part of my travels in the eastern United States.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Annapolis_Harbor_%287315900886%29.jpg/960px-Annapolis_Harbor_%287315900886%29.jpg",
+    alt:"Annapolis Harbor in Maryland",
+    filename:"Annapolis_Harbor_(7315900886).jpg",
+    credit:"Peretz Partensky · CC BY 2.0"
+  },
 
-    {
-        name: "Washington, DC 🇺🇸",
-        lat: 38.91,
-        lon: -77.04,
-        favorite: false,
-        description:
-            "A visit to the United States capital.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Capitol_washington_dc.jpg/960px-Capitol_washington_dc.jpg",
-        alt: "United States Capitol",
-        filename: "Capitol_washington_dc.jpg",
-        credit: "Mathieu Landretti · CC BY-SA 4.0"
-    },
+  {
+    name:"Washington, DC 🇺🇸",
+    lat:38.91,
+    lon:-77.04,
+    favorite:false,
+    description:"A visit to the United States capital.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Capitol_washington_dc.jpg/960px-Capitol_washington_dc.jpg",
+    alt:"United States Capitol",
+    filename:"Capitol_washington_dc.jpg",
+    credit:"Mathieu Landretti · CC BY-SA 4.0"
+  },
 
-    {
-        name: "Texas 🇺🇸",
-        lat: 31.5,
-        lon: -99.3,
-        favorite: false,
-        description:
-            "A place I have visited in the southern United States.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Austin_skyline.JPG/960px-Austin_skyline.JPG",
-        alt: "The Austin skyline in Texas",
-        filename: "Austin_skyline.JPG",
-        credit: "Sahmeditor · CC BY-SA 3.0"
-    },
+  {
+    name:"Texas 🇺🇸",
+    lat:31.5,
+    lon:-99.3,
+    favorite:false,
+    description:"A place I have visited in the southern United States.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Austin_skyline.JPG/960px-Austin_skyline.JPG",
+    alt:"The Austin skyline in Texas",
+    filename:"Austin_skyline.JPG",
+    credit:"Sahmeditor · CC BY-SA 3.0"
+  },
 
-    {
-        name: "Mount Rainier 🇺🇸",
-        lat: 46.85,
-        lon: -121.76,
-        favorite: true,
-        description:
-            "A favorite destination because I love hiking and being surrounded by nature.",
-        image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mount_Rainier%27s_wildflowers_%286851616406%29.jpg/960px-Mount_Rainier%27s_wildflowers_%286851616406%29.jpg",
-        alt: "Wildflowers in Mount Rainier National Park",
-        filename: "Mount_Rainier's_wildflowers_(6851616406).jpg",
-        credit: "Jasmine Horn / NPS · CC BY 2.0"
-    }
+  {
+    name:"Mount Rainier 🇺🇸",
+    lat:46.85,
+    lon:-121.76,
+    favorite:true,
+    description:"A favorite destination because I love hiking and being surrounded by nature.",
+    image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mount_Rainier%27s_wildflowers_%286851616406%29.jpg/960px-Mount_Rainier%27s_wildflowers_%286851616406%29.jpg",
+    alt:"Wildflowers in Mount Rainier National Park",
+    filename:"Mount_Rainier's_wildflowers_(6851616406).jpg",
+    credit:"Jasmine Horn / NPS · CC BY 2.0"
+  }
+
 ];
 
-function photoSource(destination) {
-    return "https://commons.wikimedia.org/wiki/File:" +
-        encodeURIComponent(destination.filename);
+function photoSource(destination){
+
+  return "https://commons.wikimedia.org/wiki/File:" +
+    encodeURIComponent(destination.filename);
 }
 
 /* =====================================================
-   CREATE TRAVEL CARDS AND MAP PINS
+   CREATE TRAVEL CARDS AND PINS
    ===================================================== */
 
 const pinButtons = [];
 const cardButtons = [];
 const cardArticles = [];
 
-destinations.forEach((destination, index) => {
+destinations.forEach((destination,index)=>{
 
-    const pin = element(
-        "button",
-        "atlas-pin" + (destination.favorite ? " favorite" : ""),
-        destination.favorite ? "★" : "•"
+  const pin = element(
+    "button",
+    "atlas-pin" + (destination.favorite ? " favorite" : ""),
+    destination.favorite ? "★" : "•"
+  );
+
+  pin.title = destination.name;
+
+  pin.setAttribute("aria-label",destination.name);
+  pin.setAttribute("aria-pressed","false");
+
+  pin.addEventListener("click",()=>{
+    selectDestination(index,true);
+  });
+
+  $("pin-layer").append(pin);
+
+  pinButtons.push(pin);
+
+  const article = element("article","travel-card");
+  const button = element("button");
+
+  button.setAttribute(
+    "aria-label",
+    "Show " + destination.name + " on the globe"
+  );
+
+  const picture = element("div","card-picture");
+
+  const image = element("img");
+
+  image.src = destination.image;
+  image.alt = destination.alt;
+  image.loading = "lazy";
+
+  picture.append(image);
+
+  if(destination.favorite){
+
+    picture.append(
+      element("span","card-favorite","★ Favorite")
     );
+  }
 
-    pin.title = destination.name;
+  const body = element("div","travel-card-body");
 
-    pin.setAttribute("aria-label", destination.name);
-    pin.setAttribute("aria-pressed", "false");
+  body.append(
+    element("span","travel-card-title",destination.name),
+    element("span","travel-card-description",destination.description),
+    element("span","card-map-link","View on Globe ↗")
+  );
 
-    pin.addEventListener("click", () => {
-        selectDestination(index, true);
+  button.append(picture,body);
+
+  const credit = externalLink(
+    destination.credit + " ↗",
+    photoSource(destination),
+    "atlas-credit"
+  );
+
+  article.append(button,credit);
+
+  $("travel-cards").append(article);
+
+  button.addEventListener("click",()=>{
+
+    selectDestination(index,true);
+
+    $("globe-shell").scrollIntoView({
+      behavior:reducedMotion ? "instant" : "smooth",
+      block:"start"
     });
 
-    $("pin-layer").append(pin);
-    pinButtons.push(pin);
+  });
 
-    const article = element("article", "travel-card");
+  cardButtons.push(button);
 
-    const button = element("button");
+  cardArticles.push(article);
 
-    button.setAttribute(
-        "aria-label",
-        "Show " + destination.name + " on the globe"
-    );
-
-    const picture = element("div", "card-picture");
-
-    const image = element("img");
-
-    image.src = destination.image;
-    image.alt = destination.alt;
-    image.loading = "lazy";
-
-    picture.append(image);
-
-    if (destination.favorite) {
-        picture.append(
-            element("span", "card-favorite", "★ Favorite")
-        );
-    }
-
-    const body = element("div", "travel-card-body");
-
-    body.append(
-
-        element(
-            "span",
-            "travel-card-title",
-            destination.name
-        ),
-
-        element(
-            "span",
-            "travel-card-description",
-            destination.description
-        ),
-
-        element(
-            "span",
-            "card-map-link",
-            "View on Globe ↗"
-        )
-    );
-
-    button.append(picture, body);
-
-    const credit = externalLink(
-        destination.credit + " ↗",
-        photoSource(destination),
-        "atlas-credit"
-    );
-
-    article.append(button, credit);
-
-    $("travel-cards").append(article);
-
-    button.addEventListener("click", () => {
-
-        selectDestination(index, true);
-
-        $("globe-shell").scrollIntoView({
-            behavior: reducedMotion ? "instant" : "smooth",
-            block: "start"
-        });
-    });
-
-    cardButtons.push(button);
-    cardArticles.push(article);
 });
 
 /* =====================================================
-   INTERACTIVE 3D-STYLE GLOBE
+   INTERACTIVE GLOBE
    ===================================================== */
 
 const canvas = $("map-canvas");
@@ -2551,15 +1723,15 @@ let rotationFrame = 0;
 
 const RAD = Math.PI / 180;
 
-function clamp(number, min, max) {
-    return Math.max(min, Math.min(max, number));
+function clamp(number,min,max){
+  return Math.max(min,Math.min(max,number));
 }
 
-function wrapLongitude(number) {
-    return ((number + 180) % 360 + 360) % 360 - 180;
+function wrapLongitude(number){
+  return ((number + 180) % 360 + 360) % 360 - 180;
 }
 
-/* Globe texture canvas */
+/* Globe texture */
 
 const texture = document.createElement("canvas");
 
@@ -2567,188 +1739,195 @@ texture.width = 1080;
 texture.height = 540;
 
 const textureContext = texture.getContext(
-    "2d",
-    { willReadFrequently: true }
+  "2d",
+  {willReadFrequently:true}
 );
 
 let texturePixels;
 
-/* Simplified fallback coastlines */
+/* Simplified backup coastlines */
 
 const fallbackLand = [
 
-    [[-168,67],[-157,72],[-135,69],[-112,72],
-     [-95,75],[-78,73],[-62,62],[-59,53],
-     [-75,44],[-81,25],[-91,19],[-86,16],
-     [-83,9],[-78,8],[-81,15],[-95,18],
-     [-104,23],[-115,32],[-124,42],[-131,50],
-     [-142,57],[-155,58],[-166,54]],
+  [[-168,67],[-157,72],[-135,69],[-112,72],
+   [-95,75],[-78,73],[-62,62],[-59,53],
+   [-75,44],[-81,25],[-91,19],[-86,16],
+   [-83,9],[-78,8],[-81,15],[-95,18],
+   [-104,23],[-115,32],[-124,42],[-131,50],
+   [-142,57],[-155,58],[-166,54]],
 
-    [[-81,12],[-74,12],[-60,7],[-50,1],
-     [-35,-6],[-40,-18],[-49,-28],[-54,-38],
-     [-67,-55],[-75,-51],[-72,-35],[-79,-19],[-80,-5]],
+  [[-81,12],[-74,12],[-60,7],[-50,1],
+   [-35,-6],[-40,-18],[-49,-28],[-54,-38],
+   [-67,-55],[-75,-51],[-72,-35],[-79,-19],[-80,-5]],
 
-    [[-73,60],[-60,79],[-40,83],[-22,77],
-     [-26,65],[-45,60]],
+  [[-73,60],[-60,79],[-40,83],[-22,77],
+   [-26,65],[-45,60]],
 
-    [[-10,36],[-9,44],[-5,48],[-10,55],
-     [-4,58],[5,55],[10,58],[5,65],[15,71],
-     [27,70],[33,64],[43,69],[61,72],[84,75],
-     [104,77],[130,72],[153,70],[180,65],[180,54],
-     [165,57],[153,51],[144,46],[137,39],[128,35],
-     [123,24],[108,20],[103,10],[100,1],[97,5],
-     [95,18],[87,22],[88,10],[79,7],[73,22],
-     [65,26],[58,24],[51,12],[44,12],[40,29],
-     [32,31],[27,40],[20,37],[13,43],[8,43],[2,44]],
+  [[-10,36],[-9,44],[-5,48],[-10,55],[-4,58],
+   [5,55],[10,58],[5,65],[15,71],[27,70],
+   [33,64],[43,69],[61,72],[84,75],[104,77],
+   [130,72],[153,70],[180,65],[180,54],
+   [165,57],[153,51],[144,46],[137,39],
+   [128,35],[123,24],[108,20],[103,10],
+   [100,1],[97,5],[95,18],[87,22],[88,10],
+   [79,7],[73,22],[65,26],[58,24],[51,12],
+   [44,12],[40,29],[32,31],[27,40],[20,37],
+   [13,43],[8,43],[2,44]],
 
-    [[-17,35],[-5,36],[11,37],[25,32],
-     [32,31],[34,20],[44,12],[51,11],[42,-4],
-     [36,-17],[31,-29],[19,-35],[12,-29],
-     [10,-17],[5,4],[-4,5],[-14,13],[-17,23]],
+  [[-17,35],[-5,36],[11,37],[25,32],
+   [32,31],[34,20],[44,12],[51,11],
+   [42,-4],[36,-17],[31,-29],[19,-35],
+   [12,-29],[10,-17],[5,4],[-4,5],[-14,13],[-17,23]],
 
-    [[112,-11],[129,-12],[140,-18],
-     [153,-26],[151,-38],[145,-43],
-     [133,-35],[116,-35],[113,-25]],
+  [[112,-11],[129,-12],[140,-18],
+   [153,-26],[151,-38],[145,-43],
+   [133,-35],[116,-35],[113,-25]],
 
-    [[47,-12],[51,-16],[49,-26],[44,-24]],
+  [[47,-12],[51,-16],[49,-26],[44,-24]],
 
-    [[167,-35],[179,-38],[172,-47],[166,-46]],
+  [[167,-35],[179,-38],[172,-47],[166,-46]],
 
-    [[130,31],[142,42],[145,45],[143,37],[135,34]],
+  [[130,31],[142,42],[145,45],[143,37],[135,34]],
 
-    [[95,5],[105,-5],[119,-8],[128,-3],
-     [141,-8],[150,-6],[145,2],[120,4],[112,0]],
+  [[95,5],[105,-5],[119,-8],[128,-3],
+   [141,-8],[150,-6],[145,2],[120,4],[112,0]],
 
-    [[-180,-73],[-140,-75],[-100,-70],[-60,-76],
-     [-20,-72],[20,-70],[60,-72],[100,-68],[140,-72],
-     [180,-73],[180,-88],[-180,-88]]
+  [[-180,-73],[-140,-75],[-100,-70],[-60,-76],
+   [-20,-72],[20,-70],[60,-72],[100,-68],
+   [140,-72],[180,-73],[180,-88],[-180,-88]]
+
 ];
 
-/* Build the globe texture */
+/* Build the map texture */
 
-function buildTexture(polygons) {
+function buildTexture(polygons){
 
-    textureContext.fillStyle = "#153b55";
+  textureContext.fillStyle = "#153b55";
 
-    textureContext.fillRect(
-        0, 0, texture.width, texture.height
-    );
+  textureContext.fillRect(
+    0,0,texture.width,texture.height
+  );
 
-    textureContext.fillStyle = "#718e78";
-    textureContext.strokeStyle = "#92aa8c";
-    textureContext.lineWidth = 0.4;
+  textureContext.fillStyle = "#718e78";
+  textureContext.strokeStyle = "#92aa8c";
+  textureContext.lineWidth = .4;
 
-    polygons.forEach(polygon => {
+  polygons.forEach(polygon=>{
 
-        textureContext.beginPath();
+    textureContext.beginPath();
 
-        polygon.forEach(ring => {
+    polygon.forEach(ring=>{
 
-            ring.forEach(([lon, lat], index) => {
-
-                const x = (lon + 180) * 3;
-                const y = (90 - lat) * 3;
-
-                if (index === 0) {
-                    textureContext.moveTo(x, y);
-                } else {
-                    textureContext.lineTo(x, y);
-                }
-            });
-
-            textureContext.closePath();
-        });
-
-        textureContext.fill("evenodd");
-        textureContext.stroke();
-    });
-
-    /* Geographic grid lines */
-
-    textureContext.strokeStyle = "#c2d3d52a";
-    textureContext.lineWidth = 0.65;
-
-    for (let lon = -180; lon <= 180; lon += 30) {
+      ring.forEach(([lon,lat],index)=>{
 
         const x = (lon + 180) * 3;
-
-        textureContext.beginPath();
-        textureContext.moveTo(x, 0);
-        textureContext.lineTo(x, 540);
-        textureContext.stroke();
-    }
-
-    for (let lat = -60; lat <= 60; lat += 30) {
-
         const y = (90 - lat) * 3;
 
-        textureContext.beginPath();
-        textureContext.moveTo(0, y);
-        textureContext.lineTo(1080, y);
-        textureContext.stroke();
-    }
-
-    texturePixels = textureContext.getImageData(
-        0, 0, 1080, 540
-    ).data;
-}
-
-buildTexture(
-    fallbackLand.map(ring => [ring])
-);
-
-/* Load detailed, public-domain geographic outlines.
-   The simplified map remains available if loading fails. */
-
-fetch(
-    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
-    {
-        credentials: "omit",
-        referrerPolicy: "no-referrer"
-    }
-)
-
-.then(response => {
-
-    if (!response.ok) {
-        throw new Error("Map data unavailable");
-    }
-
-    return response.json();
-})
-
-.then(data => {
-
-    const polygons = [];
-
-    if (!Array.isArray(data.features)) return;
-
-    data.features.forEach(feature => {
-
-        const geometry = feature.geometry;
-
-        if (!geometry) return;
-
-        if (geometry.type === "Polygon") {
-            polygons.push(geometry.coordinates);
+        if(index === 0){
+          textureContext.moveTo(x,y);
+        }else{
+          textureContext.lineTo(x,y);
         }
 
-        if (geometry.type === "MultiPolygon") {
-            polygons.push(...geometry.coordinates);
-        }
+      });
+
+      textureContext.closePath();
+
     });
 
-    if (polygons.length) {
-        buildTexture(polygons);
-        scheduleDraw();
-    }
+    textureContext.fill("evenodd");
+    textureContext.stroke();
+
+  });
+
+  textureContext.strokeStyle = "#c2d3d52a";
+  textureContext.lineWidth = .65;
+
+  for(let lon = -180; lon <= 180; lon += 30){
+
+    const x = (lon + 180) * 3;
+
+    textureContext.beginPath();
+    textureContext.moveTo(x,0);
+    textureContext.lineTo(x,540);
+    textureContext.stroke();
+
+  }
+
+  for(let lat = -60; lat <= 60; lat += 30){
+
+    const y = (90 - lat) * 3;
+
+    textureContext.beginPath();
+    textureContext.moveTo(0,y);
+    textureContext.lineTo(1080,y);
+    textureContext.stroke();
+
+  }
+
+  texturePixels =
+    textureContext.getImageData(0,0,1080,540).data;
+}
+
+buildTexture(fallbackLand.map(ring=>[ring]));
+
+/* Load detailed Natural Earth map */
+
+fetch(
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+  {
+    credentials:"omit",
+    referrerPolicy:"no-referrer"
+  }
+)
+
+.then(response=>{
+
+  if(!response.ok){
+    throw new Error("Map data unavailable");
+  }
+
+  return response.json();
+
 })
 
-.catch(() => {
-    /* Continue displaying the simplified map. */
+.then(data=>{
+
+  const polygons = [];
+
+  if(!Array.isArray(data.features)) return;
+
+  data.features.forEach(feature=>{
+
+    const geometry = feature.geometry;
+
+    if(!geometry) return;
+
+    if(geometry.type === "Polygon"){
+      polygons.push(geometry.coordinates);
+    }
+
+    if(geometry.type === "MultiPolygon"){
+      polygons.push(...geometry.coordinates);
+    }
+
+  });
+
+  if(polygons.length){
+
+    buildTexture(polygons);
+
+    scheduleDraw();
+
+  }
+
+})
+
+.catch(()=>{
+  /* Continue using the backup map if necessary. */
 });
 
-/* Precompute globe pixel positions */
+/* Globe raster */
 
 const raster = document.createElement("canvas");
 
@@ -2759,671 +1938,848 @@ raster.height = rasterSize;
 
 const rasterContext = raster.getContext("2d");
 
-const globeImage = rasterContext.createImageData(
-    rasterSize, rasterSize
-);
+const globeImage =
+  rasterContext.createImageData(rasterSize,rasterSize);
 
 const spherePixels = [];
 
-for (let y = 0; y < rasterSize; y++) {
+for(let y = 0; y < rasterSize; y++){
 
-    for (let x = 0; x < rasterSize; x++) {
+  for(let x = 0; x < rasterSize; x++){
 
-        const u =
-            (x + .5 - rasterSize / 2) / (rasterSize / 2);
+    const u =
+      (x + .5 - rasterSize / 2) / (rasterSize / 2);
 
-        const v =
-            (rasterSize / 2 - y - .5) / (rasterSize / 2);
+    const v =
+      (rasterSize / 2 - y - .5) / (rasterSize / 2);
 
-        const q = u * u + v * v;
+    const q = u * u + v * v;
 
-        if (q <= 1) {
+    if(q <= 1){
 
-            spherePixels.push([
-                4 * (y * rasterSize + x),
-                u,
-                v,
-                Math.sqrt(1 - q)
-            ]);
-        }
+      spherePixels.push([
+        4 * (y * rasterSize + x),
+        u,
+        v,
+        Math.sqrt(1 - q)
+      ]);
+
     }
+
+  }
+
 }
 
-/* Geographic coordinates to globe positions */
+/* Geographic projection */
 
-function project(lon, lat) {
+function project(lon,lat){
 
-    const p = lat * RAD;
-    const l = (lon - longitude) * RAD;
-    const c = latitude * RAD;
+  const p = lat * RAD;
+  const l = (lon - longitude) * RAD;
+  const c = latitude * RAD;
 
-    const cosP = Math.cos(p);
-    const sinP = Math.sin(p);
-    const cosL = Math.cos(l);
+  const cosP = Math.cos(p);
+  const sinP = Math.sin(p);
+  const cosL = Math.cos(l);
 
-    return [
+  return [
 
-        width / 2 +
-            radius * cosP * Math.sin(l),
+    width / 2 + radius * cosP * Math.sin(l),
 
-        height / 2 -
-            radius * (
-                Math.cos(c) * sinP -
-                Math.sin(c) * cosP * cosL
-            ),
+    height / 2 - radius * (
+      Math.cos(c) * sinP -
+      Math.sin(c) * cosP * cosL
+    ),
 
-        Math.sin(c) * sinP +
-            Math.cos(c) * cosP * cosL
-    ];
+    Math.sin(c) * sinP +
+      Math.cos(c) * cosP * cosL
+
+  ];
+
 }
 
-/* Draw globe */
+/* Draw the globe */
 
-function paintGlobe() {
+function paintGlobe(){
 
-    drawFrame = 0;
+  drawFrame = 0;
 
-    width = viewport.clientWidth;
-    height = viewport.clientHeight;
+  width = viewport.clientWidth;
+  height = viewport.clientHeight;
 
-    if (!width || !height) return;
+  if(!width || !height) return;
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const dpr = Math.min(window.devicePixelRatio || 1,2);
 
-    const pixelWidth = Math.round(width * dpr);
-    const pixelHeight = Math.round(height * dpr);
+  const pixelWidth = Math.round(width * dpr);
+  const pixelHeight = Math.round(height * dpr);
 
-    if (canvas.width !== pixelWidth ||
-        canvas.height !== pixelHeight) {
+  if(canvas.width !== pixelWidth ||
+     canvas.height !== pixelHeight){
 
-        canvas.width = pixelWidth;
-        canvas.height = pixelHeight;
-    }
+    canvas.width = pixelWidth;
+    canvas.height = pixelHeight;
 
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
 
-    radius = Math.min(width, height) * 0.43 * zoom;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
 
-    /* Space background */
+  radius = Math.min(width,height) * .43 * zoom;
 
-    const background = ctx.createLinearGradient(
-        0, 0, 0, height
+  /* Space background */
+
+  const background = ctx.createLinearGradient(0,0,0,height);
+
+  background.addColorStop(0,"#101f31");
+  background.addColorStop(1,"#08131e");
+
+  ctx.fillStyle = background;
+
+  ctx.fillRect(0,0,width,height);
+
+  /* Stars */
+
+  for(let i = 0; i < 150; i++){
+
+    const x = ((i * 127.93 + 17) % 997) / 997 * width;
+    const y = ((i * 59.67 + 6) % 991) / 991 * height;
+
+    ctx.fillStyle =
+      i % 5 === 0 ? "#afc6e67d" : "#96b2cc42";
+
+    const size = i % 7 === 0 ? 1.4 : .8;
+
+    ctx.fillRect(x,y,size,size);
+
+  }
+
+  /* Globe surface */
+
+  const c = latitude * RAD;
+  const l = longitude * RAD;
+
+  const sc = Math.sin(c);
+  const cc = Math.cos(c);
+  const sl = Math.sin(l);
+  const cl = Math.cos(l);
+
+  const pixels = globeImage.data;
+
+  for(const [index,u,v,z] of spherePixels){
+
+    const sy = v * cc + z * sc;
+
+    const ax = z * cc - v * sc;
+
+    const worldLon = Math.atan2(
+      ax * sl + u * cl,
+      ax * cl - u * sl
     );
 
-    background.addColorStop(0, "#101f31");
-    background.addColorStop(1, "#08131e");
-
-    ctx.fillStyle = background;
-    ctx.fillRect(0, 0, width, height);
-
-    /* Stars */
-
-    for (let i = 0; i < 150; i++) {
-
-        const x =
-            ((i * 127.93 + 17) % 997) / 997 * width;
-
-        const y =
-            ((i * 59.67 + 6) % 991) / 991 * height;
-
-        ctx.fillStyle =
-            i % 5 === 0 ? "#afc6e67d" : "#96b2cc42";
-
-        const size = i % 7 === 0 ? 1.4 : 0.8;
-
-        ctx.fillRect(x, y, size, size);
-    }
-
-    /* Spherical map projection */
-
-    const c = latitude * RAD;
-    const l = longitude * RAD;
-
-    const sc = Math.sin(c);
-    const cc = Math.cos(c);
-    const sl = Math.sin(l);
-    const cl = Math.cos(l);
-
-    const pixels = globeImage.data;
-
-    for (const [index, u, v, z] of spherePixels) {
-
-        const sy = v * cc + z * sc;
-
-        const ax = z * cc - v * sc;
-
-        const worldLon = Math.atan2(
-            ax * sl + u * cl,
-            ax * cl - u * sl
-        );
-
-        const worldLat = Math.asin(
-            clamp(sy, -1, 1)
-        );
-
-        const tx =
-            ((Math.floor((worldLon / Math.PI + 1) * 540)
-              % 1080) + 1080) % 1080;
-
-        const ty = clamp(
-            Math.floor((.5 - worldLat / Math.PI) * 540),
-            0,
-            539
-        );
-
-        const textureIndex = (ty * 1080 + tx) * 4;
-
-        const light =
-            .55 + .45 * Math.max(
-                0,
-                z * .73 - u * .33 + v * .44
-            );
-
-        const rim = Math.pow(1 - z, 3);
-
-        pixels[index] =
-            texturePixels[textureIndex] * light + rim * 29;
-
-        pixels[index + 1] =
-            texturePixels[textureIndex + 1] * light + rim * 45;
-
-        pixels[index + 2] =
-            texturePixels[textureIndex + 2] * light + rim * 68;
-
-        pixels[index + 3] = 255;
-    }
-
-    rasterContext.putImageData(globeImage, 0, 0);
-
-    /* Atmospheric glow */
-
-    const halo = ctx.createRadialGradient(
-
-        width / 2,
-        height / 2,
-        radius * .87,
-
-        width / 2,
-        height / 2,
-        radius * 1.10
+    const worldLat = Math.asin(
+      clamp(sy,-1,1)
     );
 
-    halo.addColorStop(0, "#82b7e400");
-    halo.addColorStop(.57, "#83b8e340");
-    halo.addColorStop(1, "#83b8e300");
+    const tx =
+      ((Math.floor((worldLon / Math.PI + 1) * 540)
+      % 1080) + 1080) % 1080;
 
-    ctx.fillStyle = halo;
-
-    ctx.fillRect(
-        width / 2 - radius * 1.11,
-        height / 2 - radius * 1.11,
-        radius * 2.22,
-        radius * 2.22
+    const ty = clamp(
+      Math.floor((.5 - worldLat / Math.PI) * 540),
+      0,539
     );
 
-    ctx.drawImage(
-        raster,
-        width / 2 - radius,
-        height / 2 - radius,
-        radius * 2,
-        radius * 2
-    );
+    const textureIndex = (ty * 1080 + tx) * 4;
 
-    ctx.beginPath();
-
-    ctx.arc(
-        width / 2,
-        height / 2,
-        radius,
+    const light =
+      .55 + .45 * Math.max(
         0,
-        Math.PI * 2
+        z * .73 - u * .33 + v * .44
+      );
+
+    const rim = Math.pow(1-z,3);
+
+    pixels[index] =
+      texturePixels[textureIndex] * light + rim * 29;
+
+    pixels[index+1] =
+      texturePixels[textureIndex+1] * light + rim * 45;
+
+    pixels[index+2] =
+      texturePixels[textureIndex+2] * light + rim * 68;
+
+    pixels[index+3] = 255;
+
+  }
+
+  rasterContext.putImageData(globeImage,0,0);
+
+  /* Atmospheric glow */
+
+  const halo = ctx.createRadialGradient(
+    width/2,height/2,radius*.87,
+    width/2,height/2,radius*1.10
+  );
+
+  halo.addColorStop(0,"#82b7e400");
+  halo.addColorStop(.57,"#83b8e340");
+  halo.addColorStop(1,"#83b8e300");
+
+  ctx.fillStyle = halo;
+
+  ctx.fillRect(
+    width/2-radius*1.11,
+    height/2-radius*1.11,
+    radius*2.22,
+    radius*2.22
+  );
+
+  ctx.drawImage(
+    raster,
+    width/2-radius,
+    height/2-radius,
+    radius*2,
+    radius*2
+  );
+
+  ctx.beginPath();
+
+  ctx.arc(
+    width/2,
+    height/2,
+    radius,
+    0,
+    Math.PI*2
+  );
+
+  ctx.strokeStyle = "#a4cbea88";
+  ctx.lineWidth = 1;
+  ctx.stroke();
+
+  /* Position destination pins */
+
+  const visible = [];
+
+  destinations.forEach((destination,index)=>{
+
+    const [x,y,z] = project(
+      destination.lon,
+      destination.lat
     );
 
-    ctx.strokeStyle = "#a4cbea88";
-    ctx.lineWidth = 1;
-    ctx.stroke();
+    const pin = pinButtons[index];
 
-    /* Destination pin placement */
+    pin.hidden =
+      z < .02 ||
+      x < 15 ||
+      x > width-15 ||
+      y < 15 ||
+      y > height-15;
 
-    const visible = [];
+    if(!pin.hidden){
 
-    destinations.forEach((destination, index) => {
+      visible.push({
+        index,x,y,px:x,py:y
+      });
 
-        const [x, y, z] = project(
-            destination.lon,
-            destination.lat
-        );
-
-        const pin = pinButtons[index];
-
-        pin.hidden =
-            z < .02 ||
-            x < 15 ||
-            x > width - 15 ||
-            y < 15 ||
-            y > height - 15;
-
-        if (!pin.hidden) {
-
-            visible.push({
-                index,
-                x,
-                y,
-                px: x,
-                py: y
-            });
-        }
-    });
-
-    /* Separate pins that overlap */
-
-    for (let k = 0; k < 12; k++) {
-
-        for (let a = 0; a < visible.length; a++) {
-
-            for (let b = a + 1; b < visible.length; b++) {
-
-                const first = visible[a];
-                const second = visible[b];
-
-                const dx = second.px - first.px;
-                const dy = second.py - first.py;
-
-                const distance = Math.hypot(dx, dy);
-
-                if (distance < 34) {
-
-                    const angle = distance < .001
-                        ? (a + b) * 2.1
-                        : Math.atan2(dy, dx);
-
-                    const shift = (34 - distance) / 2;
-
-                    first.px -= Math.cos(angle) * shift;
-                    first.py -= Math.sin(angle) * shift;
-
-                    second.px += Math.cos(angle) * shift;
-                    second.py += Math.sin(angle) * shift;
-                }
-            }
-        }
     }
 
-    visible.forEach(point => {
+  });
 
-        point.px = clamp(point.px, 15, width - 15);
-        point.py = clamp(point.py, 15, height - 15);
+  /* Separate nearby markers */
 
-        const pin = pinButtons[point.index];
+  for(let k = 0; k < 12; k++){
 
-        pin.style.left = point.px + "px";
-        pin.style.top = point.py + "px";
+    for(let a = 0; a < visible.length; a++){
 
-        if (Math.hypot(
-            point.px - point.x,
-            point.py - point.y
-        ) > 3) {
+      for(let b = a+1; b < visible.length; b++){
 
-            ctx.strokeStyle = "#e0d7c69c";
+        const first = visible[a];
+        const second = visible[b];
 
-            ctx.beginPath();
-            ctx.moveTo(point.x, point.y);
-            ctx.lineTo(point.px, point.py);
-            ctx.stroke();
+        const dx = second.px - first.px;
+        const dy = second.py - first.py;
+
+        const distance = Math.hypot(dx,dy);
+
+        if(distance < 34){
+
+          const angle =
+            distance < .001
+            ? (a+b)*2.1
+            : Math.atan2(dy,dx);
+
+          const shift = (34-distance)/2;
+
+          first.px -= Math.cos(angle)*shift;
+          first.py -= Math.sin(angle)*shift;
+
+          second.px += Math.cos(angle)*shift;
+          second.py += Math.sin(angle)*shift;
+
         }
-    });
 
-    $("zoom-status").textContent =
-        Math.round(zoom * 100) + "%";
+      }
+
+    }
+
+  }
+
+  visible.forEach(point=>{
+
+    point.px = clamp(point.px,15,width-15);
+    point.py = clamp(point.py,15,height-15);
+
+    const pin = pinButtons[point.index];
+
+    pin.style.left = point.px + "px";
+    pin.style.top = point.py + "px";
+
+    if(Math.hypot(
+      point.px-point.x,
+      point.py-point.y
+    ) > 3){
+
+      ctx.strokeStyle = "#e0d7c69c";
+
+      ctx.beginPath();
+      ctx.moveTo(point.x,point.y);
+      ctx.lineTo(point.px,point.py);
+      ctx.stroke();
+
+    }
+
+  });
+
+  $("zoom-status").textContent =
+    Math.round(zoom*100) + "%";
+
 }
 
-function scheduleDraw() {
+function scheduleDraw(){
 
-    if (!drawFrame) {
-        drawFrame = requestAnimationFrame(paintGlobe);
-    }
+  if(!drawFrame){
+
+    drawFrame = requestAnimationFrame(paintGlobe);
+
+  }
+
 }
 
-/* Smooth rotation to selected destination */
+/* Animate globe rotation */
 
-function rotateTo(lon, lat) {
+function rotateTo(lon,lat){
 
-    cancelAnimationFrame(rotationFrame);
+  cancelAnimationFrame(rotationFrame);
 
-    const startLon = longitude;
-    const startLat = latitude;
+  const startLon = longitude;
+  const startLat = latitude;
 
-    const difference = wrapLongitude(lon - startLon);
+  const difference =
+    wrapLongitude(lon-startLon);
 
-    const targetLat = clamp(lat, -80, 80);
+  const targetLat = clamp(lat,-80,80);
 
-    if (reducedMotion) {
+  if(reducedMotion){
 
-        longitude = wrapLongitude(lon);
-        latitude = targetLat;
+    longitude = wrapLongitude(lon);
+    latitude = targetLat;
 
-        scheduleDraw();
+    scheduleDraw();
 
-        return;
+    return;
+
+  }
+
+  const start = performance.now();
+
+  function animate(now){
+
+    const t = clamp((now-start)/650,0,1);
+
+    const ease = 1-Math.pow(1-t,3);
+
+    longitude =
+      wrapLongitude(startLon+difference*ease);
+
+    latitude =
+      startLat+(targetLat-startLat)*ease;
+
+    scheduleDraw();
+
+    if(t < 1){
+      rotationFrame = requestAnimationFrame(animate);
     }
 
-    const start = performance.now();
+  }
 
-    function animate(now) {
+  rotationFrame = requestAnimationFrame(animate);
 
-        const t = clamp((now - start) / 650, 0, 1);
-
-        const ease = 1 - Math.pow(1 - t, 3);
-
-        longitude = wrapLongitude(
-            startLon + difference * ease
-        );
-
-        latitude =
-            startLat + (targetLat - startLat) * ease;
-
-        scheduleDraw();
-
-        if (t < 1) {
-            rotationFrame = requestAnimationFrame(animate);
-        }
-    }
-
-    rotationFrame = requestAnimationFrame(animate);
 }
 
-/* Selected travel card */
+/* Select a travel destination */
 
-function selectDestination(index, rotate = false) {
+function selectDestination(index,rotate = false){
 
-    selected = index;
+  selected = index;
 
-    const destination = destinations[index];
+  const destination = destinations[index];
 
-    $("dest-title").textContent = destination.name;
+  $("dest-title").textContent = destination.name;
 
-    $("dest-description").textContent =
-        destination.description;
+  $("dest-description").textContent =
+    destination.description;
 
-    $("dest-photo").src = destination.image;
-    $("dest-photo").alt = destination.alt;
+  $("dest-photo").src = destination.image;
+  $("dest-photo").alt = destination.alt;
 
-    $("dest-label").textContent = destination.favorite
-        ? "★ Favorite Destination"
-        : "Visited Destination";
+  $("dest-label").textContent =
+    destination.favorite
+    ? "★ Favorite Destination"
+    : "Visited Destination";
 
-    $("dest-label").classList.toggle(
-        "visited",
-        !destination.favorite
+  $("dest-label").classList.toggle(
+    "visited",
+    !destination.favorite
+  );
+
+  $("dest-credit").textContent =
+    destination.credit + " ↗";
+
+  $("dest-credit").href =
+    photoSource(destination);
+
+  pinButtons.forEach((pin,i)=>{
+
+    pin.setAttribute(
+      "aria-pressed",
+      String(i === index)
     );
 
-    $("dest-credit").textContent =
-        destination.credit + " ↗";
+  });
 
-    $("dest-credit").href =
-        photoSource(destination);
+  cardButtons.forEach((button,i)=>{
 
-    pinButtons.forEach((pin, i) => {
+    button.setAttribute(
+      "aria-pressed",
+      String(i === index)
+    );
 
-        pin.setAttribute(
-            "aria-pressed",
-            String(i === index)
-        );
-    });
+  });
 
-    cardButtons.forEach((button, i) => {
+  if(rotate){
 
-        button.setAttribute(
-            "aria-pressed",
-            String(i === index)
-        );
-    });
+    rotateTo(destination.lon,destination.lat);
 
-    if (rotate) {
+  }else{
 
-        rotateTo(
-            destination.lon,
-            destination.lat
-        );
+    scheduleDraw();
 
-    } else {
+  }
 
-        scheduleDraw();
-    }
 }
 
 /* =====================================================
    GLOBE CONTROLS
    ===================================================== */
 
-function setZoom(value) {
+function setZoom(value){
 
-    zoom = clamp(value, 1, 1.85);
+  zoom = clamp(value,1,1.85);
 
-    scheduleDraw();
+  scheduleDraw();
+
 }
 
-$("zoom-in").addEventListener("click", () => {
-    setZoom(zoom + .2);
+$("zoom-in").addEventListener("click",()=>{
+  setZoom(zoom+.2);
 });
 
-$("zoom-out").addEventListener("click", () => {
-    setZoom(zoom - .2);
+$("zoom-out").addEventListener("click",()=>{
+  setZoom(zoom-.2);
 });
 
-$("map-reset").addEventListener("click", () => {
+$("map-reset").addEventListener("click",()=>{
 
-    zoom = 1;
+  zoom = 1;
 
-    rotateTo(-105, 31);
+  rotateTo(-105,31);
+
 });
 
-/* Drag with mouse or touch */
+/* Mouse and touchscreen rotation */
 
-canvas.addEventListener("pointerdown", event => {
+canvas.addEventListener("pointerdown",event=>{
 
-    if (event.button !== 0) return;
+  if(event.button !== 0) return;
 
-    cancelAnimationFrame(rotationFrame);
+  cancelAnimationFrame(rotationFrame);
 
-    dragging = {
-        id: event.pointerId,
-        x: event.clientX,
-        y: event.clientY,
-        lon: longitude,
-        lat: latitude
-    };
+  dragging = {
+    id:event.pointerId,
+    x:event.clientX,
+    y:event.clientY,
+    lon:longitude,
+    lat:latitude
+  };
 
-    canvas.setPointerCapture(event.pointerId);
+  canvas.setPointerCapture(event.pointerId);
+
 });
 
-canvas.addEventListener("pointermove", event => {
+canvas.addEventListener("pointermove",event=>{
 
-    if (!dragging ||
-        dragging.id !== event.pointerId) return;
+  if(!dragging || dragging.id !== event.pointerId) return;
 
-    const sensitivity = 75 / Math.max(radius, 1);
+  const sensitivity = 75/Math.max(radius,1);
 
-    longitude = wrapLongitude(
+  longitude = wrapLongitude(
+    dragging.lon -
+    (event.clientX-dragging.x)*sensitivity
+  );
 
-        dragging.lon -
-        (event.clientX - dragging.x) * sensitivity
-    );
+  latitude = clamp(
+    dragging.lat +
+    (event.clientY-dragging.y)*sensitivity,
+    -80,80
+  );
 
-    latitude = clamp(
+  scheduleDraw();
 
-        dragging.lat +
-        (event.clientY - dragging.y) * sensitivity,
-
-        -80,
-        80
-    );
-
-    scheduleDraw();
 });
 
 [
-    "pointerup",
-    "pointercancel",
-    "lostpointercapture"
+  "pointerup",
+  "pointercancel",
+  "lostpointercapture"
 
-].forEach(event => {
+].forEach(event=>{
 
-    canvas.addEventListener(event, () => {
-        dragging = null;
-    });
+  canvas.addEventListener(event,()=>{
+    dragging = null;
+  });
+
 });
 
-/* Keyboard accessibility */
+/* Keyboard navigation */
 
-canvas.addEventListener("keydown", event => {
+canvas.addEventListener("keydown",event=>{
 
-    const key = event.key;
+  const key = event.key;
 
-    if (![
-        "ArrowLeft", "ArrowRight",
-        "ArrowUp", "ArrowDown",
-        "+", "=", "-", "Home"
-    ].includes(key)) return;
+  if(![
+    "ArrowLeft","ArrowRight",
+    "ArrowUp","ArrowDown",
+    "+","=","-","Home"
+  ].includes(key)) return;
 
-    event.preventDefault();
+  event.preventDefault();
 
-    cancelAnimationFrame(rotationFrame);
+  cancelAnimationFrame(rotationFrame);
 
-    if (key === "ArrowLeft") {
-        longitude = wrapLongitude(longitude - 12);
-    }
+  if(key === "ArrowLeft"){
+    longitude = wrapLongitude(longitude-12);
+  }
 
-    if (key === "ArrowRight") {
-        longitude = wrapLongitude(longitude + 12);
-    }
+  if(key === "ArrowRight"){
+    longitude = wrapLongitude(longitude+12);
+  }
 
-    if (key === "ArrowUp") {
-        latitude = clamp(latitude + 10, -80, 80);
-    }
+  if(key === "ArrowUp"){
+    latitude = clamp(latitude+10,-80,80);
+  }
 
-    if (key === "ArrowDown") {
-        latitude = clamp(latitude - 10, -80, 80);
-    }
+  if(key === "ArrowDown"){
+    latitude = clamp(latitude-10,-80,80);
+  }
 
-    if (key === "+" || key === "=") {
-        setZoom(zoom + .2);
-    }
+  if(key === "+" || key === "="){
+    setZoom(zoom+.2);
+  }
 
-    if (key === "-") {
-        setZoom(zoom - .2);
-    }
+  if(key === "-"){
+    setZoom(zoom-.2);
+  }
 
-    if (key === "Home") {
-        zoom = 1;
-        rotateTo(-105, 31);
-    }
+  if(key === "Home"){
 
-    scheduleDraw();
+    zoom = 1;
+
+    rotateTo(-105,31);
+
+  }
+
+  scheduleDraw();
+
 });
 
-/* Fullscreen */
+/* Fullscreen map */
 
 const globeShell = $("globe-shell");
 
-function updateFullscreenButton() {
+function updateFullscreenButton(){
 
-    const expanded =
-        document.fullscreenElement === globeShell ||
-        globeShell.classList.contains("expanded");
+  const expanded =
+    document.fullscreenElement === globeShell ||
+    globeShell.classList.contains("expanded");
 
-    $("map-expand").setAttribute(
-        "aria-label",
-        expanded ? "Collapse globe" : "Expand globe"
-    );
+  $("map-expand").setAttribute(
+    "aria-label",
+    expanded ? "Collapse globe" : "Expand globe"
+  );
 
-    $("map-expand").title =
-        expanded ? "Collapse globe" : "Expand globe";
+  $("map-expand").title =
+    expanded ? "Collapse globe" : "Expand globe";
 
-    scheduleDraw();
+  scheduleDraw();
+
 }
 
-$("map-expand").addEventListener("click", async () => {
+$("map-expand").addEventListener("click",async()=>{
 
-    if (document.fullscreenElement === globeShell) {
+  if(document.fullscreenElement === globeShell){
 
-        await document.exitFullscreen();
+    await document.exitFullscreen();
 
-    } else if (globeShell.classList.contains("expanded")) {
+  }else if(globeShell.classList.contains("expanded")){
 
-        globeShell.classList.remove("expanded");
+    globeShell.classList.remove("expanded");
 
-    } else if (globeShell.requestFullscreen) {
+  }else if(globeShell.requestFullscreen){
 
-        try {
+    try{
 
-            await globeShell.requestFullscreen();
+      await globeShell.requestFullscreen();
 
-        } catch {
+    }catch{
 
-            globeShell.classList.add("expanded");
-        }
+      globeShell.classList.add("expanded");
 
-    } else {
-
-        globeShell.classList.add("expanded");
     }
 
-    updateFullscreenButton();
+  }else{
+
+    globeShell.classList.add("expanded");
+
+  }
+
+  updateFullscreenButton();
+
 });
 
 document.addEventListener(
-    "fullscreenchange",
-    updateFullscreenButton
+  "fullscreenchange",
+  updateFullscreenButton
 );
 
-/* =====================================================
-   TRAVEL DESTINATION FILTERS
-   ===================================================== */
+/* Favorite destination filters */
 
-function filterDestinations(onlyFavorites) {
+function filterDestinations(onlyFavorites){
 
-    cardArticles.forEach((card, index) => {
+  cardArticles.forEach((card,index)=>{
 
-        card.hidden =
-            onlyFavorites && !destinations[index].favorite;
-    });
+    card.hidden =
+      onlyFavorites && !destinations[index].favorite;
 
-    $("show-all").setAttribute(
-        "aria-pressed",
-        String(!onlyFavorites)
-    );
+  });
 
-    $("show-favorites").setAttribute(
-        "aria-pressed",
-        String(onlyFavorites)
-    );
+  $("show-all").setAttribute(
+    "aria-pressed",
+    String(!onlyFavorites)
+  );
+
+  $("show-favorites").setAttribute(
+    "aria-pressed",
+    String(onlyFavorites)
+  );
+
 }
 
-$("show-all").addEventListener("click", () => {
-    filterDestinations(false);
+$("show-all").addEventListener("click",()=>{
+  filterDestinations(false);
 });
 
-$("show-favorites").addEventListener("click", () => {
-    filterDestinations(true);
+$("show-favorites").addEventListener("click",()=>{
+  filterDestinations(true);
 });
 
-/* =====================================================
-   INITIALIZE WORLD MAP
-   ===================================================== */
+/* Initialize map */
 
-if ("ResizeObserver" in window) {
+if("ResizeObserver" in window){
 
-    new ResizeObserver(scheduleDraw).observe(viewport);
+  new ResizeObserver(scheduleDraw).observe(viewport);
 
-} else {
+}else{
 
-    window.addEventListener("resize", scheduleDraw);
+  window.addEventListener("resize",scheduleDraw);
+
 }
 
 selectDestination(1);
 
 scheduleDraw();
+
+/* =====================================================
+   IMPROVED PROJECT NAVIGATION
+
+   This is the new section that makes homepage
+   project buttons scroll to the correct milestone.
+   ===================================================== */
+
+const projectIds = new Set([
+  "unfiltrd-start",
+  "unfiltrd-finals",
+  "ablebuddy",
+  "money-made-simple",
+  "smartbudget"
+]);
+
+let activeTarget = null;
+let pendingScrollFrame = 0;
+let stopScrollTimer = 0;
+
+/* Stop automatic scrolling when the visitor interacts. */
+
+function stopAutomaticScroll(){
+
+  activeTarget = null;
+
+  cancelAnimationFrame(pendingScrollFrame);
+
+  pendingScrollFrame = 0;
+
+  clearTimeout(stopScrollTimer);
+
+}
+
+/* Position the target below the navigation bar. */
+
+function alignTarget(){
+
+  pendingScrollFrame = 0;
+
+  if(!activeTarget || !activeTarget.isConnected) return;
+
+  const nav = $("navigation");
+
+  const offset = nav
+    ? nav.getBoundingClientRect().height + 18
+    : 100;
+
+  const top =
+    activeTarget.getBoundingClientRect().top +
+    window.scrollY -
+    offset;
+
+  window.scrollTo({
+    top:Math.max(0,top),
+    behavior:"instant"
+  });
+
+}
+
+function scheduleAlignment(){
+
+  if(activeTarget && !pendingScrollFrame){
+
+    pendingScrollFrame =
+      requestAnimationFrame(alignTarget);
+
+  }
+
+}
+
+/* Read the destination requested by the homepage. */
+
+function openProjectAnchor(){
+
+  stopAutomaticScroll();
+
+  let id;
+
+  try{
+
+    id = decodeURIComponent(
+      window.location.hash.slice(1)
+    );
+
+  }catch{
+
+    return;
+
+  }
+
+  if(!id) return;
+
+  let target = document.getElementById(id);
+
+  /* Restore all milestones if a filter hides the project. */
+
+  if(!target && projectIds.has(id)){
+
+    renderTimeline("All");
+
+    target = document.getElementById(id);
+
+  }
+
+  if(!target) return;
+
+  activeTarget = target;
+
+  scheduleAlignment();
+
+  stopScrollTimer =
+    setTimeout(stopAutomaticScroll,8000);
+
+}
+
+/* Realign when images and other page content load. */
+
+window.addEventListener("load",scheduleAlignment);
+
+window.addEventListener("hashchange",openProjectAnchor);
+
+if("ResizeObserver" in window){
+
+  const scrollObserver =
+    new ResizeObserver(scheduleAlignment);
+
+  [
+    $("timeline-content"),
+    document.querySelector(".intro"),
+    $("navigation")
+  ]
+
+  .filter(Boolean)
+
+  .forEach(node=>{
+    scrollObserver.observe(node);
+  });
+
+}
+
+/* Let the visitor scroll freely after navigation. */
+
+[
+  "wheel",
+  "touchstart",
+  "pointerdown",
+  "keydown"
+
+].forEach(event=>{
+
+  window.addEventListener(
+    event,
+    stopAutomaticScroll,
+    {passive:true}
+  );
+
+});
+
+/* Open the correct project when arriving from index.html. */
+
+openProjectAnchor();
 
 </script>
 
