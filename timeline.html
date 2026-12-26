@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0egrUKMWzl2j2SKuHxv/VWZ2iUGkoCDK/Dfal97+fBM='; style-src 'self' 'unsafe-inline'; img-src 'self' https://images.ctfassets.net https://d3njjcbhbojbot.cloudfront.net; frame-src https://www.instagram.com; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; font-src 'self';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Q8ccHQVf5fpIbE85QuOTmStSZR0f+Genxozh1uPTse8='; style-src 'self' 'unsafe-inline'; img-src 'self' https://images.ctfassets.net https://d3njjcbhbojbot.cloudfront.net; frame-src https://www.instagram.com; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; font-src 'self';">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Tanishka Yella’s journey through education, entrepreneurship, service, athletics and travel.">
@@ -10,7 +10,7 @@
 <title>My Journey | Tanishka Yella</title>
 
 <style>
-:root {
+:root{
   --paper:#f8f6f1;
   --surface:#eeebe3;
   --ink:#292820;
@@ -44,33 +44,12 @@ h3{font-size:clamp(22px,2.4vw,29px)}
 .navlinks a{text-decoration:none;font-size:11px;letter-spacing:1px;text-transform:uppercase}
 .navlinks a:hover,.navlinks a[aria-current]{color:var(--accent)}
 
-/* HERO SECTION */
+/* HERO */
 
-.eyebrow,.category,.chapter-head span{
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:2px;
-  color:#795c3c;
-  font-weight:600;
-}
-
-.intro{
-  padding:82px 0 63px;
-  border-bottom:1px solid var(--line);
-}
-
-.intro .wrap{
-  width:82%;
-  max-width:none;
-}
-
-.intro-grid{
-  display:grid;
-  grid-template-columns:1.15fr .85fr;
-  gap:65px;
-  align-items:center;
-}
-
+.eyebrow,.category,.chapter-head span{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#795c3c;font-weight:600}
+.intro{padding:82px 0 63px;border-bottom:1px solid var(--line)}
+.intro .wrap{width:82%;max-width:none}
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}
 .intro h1{margin:18px 0 20px}
 .intro h1 em{color:var(--accent);font-weight:400}
 .intro p,.section-intro{color:var(--muted);max-width:650px}
@@ -87,101 +66,33 @@ h3{font-size:clamp(22px,2.4vw,29px)}
 
 /* STATISTICS */
 
-.stats{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:14px;
-  margin-top:44px;
-}
-
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
 .stat{background:var(--surface);padding:20px;border:1px solid var(--line)}
 .stat strong{font:36px Georgia,serif;color:#795c3c;display:block}
 .stat small{font-size:13px;color:var(--muted)}
 
 /* BUTTONS */
 
-.btn{
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  border:1px solid var(--ink);
-  padding:12px 18px;
-  border-radius:3px;
-  background:var(--ink);
-  color:var(--white);
-  text-decoration:none;
-  font-size:11px;
-  letter-spacing:1px;
-  text-transform:uppercase;
-  cursor:pointer;
-  line-height:1.45;
-  gap:6px;
-}
-
+.btn{display:inline-flex;justify-content:center;align-items:center;border:1px solid var(--ink);padding:12px 18px;border-radius:3px;background:var(--ink);color:var(--white);text-decoration:none;font-size:11px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;line-height:1.45;gap:6px}
 .btn:hover{background:#715335;border-color:#715335}
 .btn.outline{background:transparent;color:var(--ink)}
 .btn.outline:hover{background:var(--surface)}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
-.btn:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{
-  outline:3px solid var(--gold);
-  outline-offset:3px;
-}
+.btn:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
 /* TIMELINE */
 
 #milestones{padding:70px 0}
-
-.filters{
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
-  margin:26px 0 10px;
-}
-
-.filter{
-  padding:10px 14px;
-  border:1px solid var(--line);
-  background:var(--surface);
-  border-radius:3px;
-  color:var(--ink);
-  cursor:pointer;
-  font-size:12px;
-}
-
-.filter[aria-pressed=true]{
-  background:var(--ink);
-  color:var(--white);
-  border-color:var(--ink);
-}
-
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 10px}
+.filter{padding:10px 14px;border:1px solid var(--line);background:var(--surface);border-radius:3px;color:var(--ink);cursor:pointer;font-size:12px}
+.filter[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
 .count{color:var(--muted);font-size:13px;margin-bottom:28px}
 .chapter{margin:0 0 60px}
 .chapter-head{text-align:center;margin:45px auto 32px;max-width:650px}
 .chapter-head h2{margin-top:8px;font-size:clamp(30px,4vw,43px)}
-
-.track{
-  position:relative;
-  display:grid;
-  grid-template-columns:1fr;
-  gap:20px;
-}
-
-.track:before{
-  content:"";
-  position:absolute;
-  left:50%;
-  top:0;
-  bottom:0;
-  width:1px;
-  background:#baa78c;
-}
-
-.milestone{
-  position:relative;
-  width:calc(50% - 28px);
-  justify-self:start;
-}
-
+.track{position:relative;display:grid;grid-template-columns:1fr;gap:20px}
+.track:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#baa78c}
+.milestone{position:relative;width:calc(50% - 28px);justify-self:start}
 .milestone.right{justify-self:end}
 
 .milestone .dot{
@@ -197,79 +108,34 @@ h3{font-size:clamp(22px,2.4vw,29px)}
 }
 
 .milestone.right .dot{right:auto;left:-34px}
-
-.milestone-card{
-  border:1px solid var(--line);
-  background:var(--surface);
-  padding:23px;
-  box-shadow:0 3px 12px #29282006;
-}
-
+.milestone-card{border:1px solid var(--line);background:var(--surface);padding:23px;box-shadow:0 3px 12px #29282006}
 .milestone-card h3{margin:10px 0}
 .milestone-card p{color:var(--muted);font-size:14px;margin:0}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
 .when{font-size:11px;color:var(--muted)}
 
-/* COMPANY LOGOS */
+/* LOGOS */
 
-.issuer{
-  width:78px;
-  height:36px;
-  object-fit:contain;
-  padding:5px 7px;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:3px;
-}
-
+.issuer{width:78px;height:36px;object-fit:contain;padding:5px 7px;background:white;border:1px solid var(--line);border-radius:3px}
 .issuer-text{font-weight:600}
 
-/* PHOTO GALLERY */
+/* PHOTOGRAPHS */
 
-.photo{
-  display:block;
-  padding:0;
-  margin:18px 0 0;
-  width:100%;
-  border:1px solid var(--line);
-  background:var(--white);
-  cursor:zoom-in;
-  text-align:left;
-  color:var(--muted);
-}
-
-.photo img{
-  width:100%;
-  max-height:290px;
-  object-fit:contain;
-  background:#e6e1d8;
-}
-
+.photo{display:block;padding:0;margin:18px 0 0;width:100%;border:1px solid var(--line);background:var(--white);cursor:zoom-in;text-align:left;color:var(--muted)}
+.photo img{width:100%;max-height:290px;object-fit:contain;background:#e6e1d8}
 .photo span{display:block;padding:7px 11px;font-size:11px}
 .photo:hover{border-color:var(--accent)}
-
 details{margin-top:15px;border-top:1px solid var(--line)}
-
-summary{
-  padding:12px 0 0;
-  font-size:12px;
-  cursor:pointer;
-  text-transform:uppercase;
-  letter-spacing:.8px;
-  color:#795c3c;
-  font-weight:600;
-}
-
+summary{padding:12px 0 0;font-size:12px;cursor:pointer;text-transform:uppercase;letter-spacing:.8px;color:#795c3c;font-weight:600}
 .details-body{padding-top:12px;display:flex;gap:10px;flex-wrap:wrap}
 .details-body p,.details-body .gallery,.social-embed{width:100%}
 .gallery .photo{margin:0}
 .social-embed p{margin-bottom:10px}
 .social-embed iframe{width:100%;height:570px;border:0;margin-top:12px;background:var(--white)}
 
-[hidden]{display:none!important}
-
 /* ANIMATIONS */
 
+[hidden]{display:none!important}
 .reveal{transition:opacity .45s,transform .45s}
 .reveal.waiting{opacity:0;transform:translateY(12px)}
 .reveal.visible{opacity:1;transform:none}
@@ -283,42 +149,12 @@ summary{
 
 /* WORLD MAP */
 
-.map-layout{
-  display:grid;
-  grid-template-columns:1.9fr 1fr;
-  gap:24px;
-  align-items:start;
-  margin-top:28px;
-}
-
-.map-shell{
-  border:1px solid var(--line);
-  background:var(--surface);
-  padding:12px;
-}
-
+.map-layout{display:grid;grid-template-columns:1.9fr 1fr;gap:24px;align-items:start;margin-top:28px}
+.map-shell{border:1px solid var(--line);background:var(--surface);padding:12px}
 .map-toolbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
-
-.map-toolbar button{
-  background:var(--white);
-  border:1px solid var(--line);
-  padding:8px 12px;
-  cursor:pointer;
-  border-radius:3px;
-}
-
+.map-toolbar button{background:var(--white);border:1px solid var(--line);padding:8px 12px;cursor:pointer;border-radius:3px}
 .map-toolbar .zoom-status{margin-left:auto;font-size:12px;color:var(--muted)}
-
-.map-viewport{
-  position:relative;
-  overflow:hidden;
-  width:100%;
-  height:clamp(285px,37vw,465px);
-  background:#e6e7e1;
-  border:1px solid var(--line);
-  touch-action:none;
-}
-
+.map-viewport{position:relative;overflow:hidden;width:100%;height:clamp(285px,37vw,465px);background:#e6e7e1;border:1px solid var(--line);touch-action:none}
 .map-viewport canvas{display:block;width:100%;height:100%;cursor:grab}
 .map-viewport canvas:active{cursor:grabbing}
 .pin-layer{position:absolute;inset:0;pointer-events:none}
@@ -345,63 +181,29 @@ summary{
 .pin.favorite{background:#a57b39}
 .pin[aria-pressed=true]{outline:3px solid #b18a52;outline-offset:2px;z-index:5}
 .pin:focus-visible{z-index:9}
-
 .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--muted)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ink);margin-right:4px}
 .legend i.gold{background:#a57b39}
 .map-note{font-size:11px;color:var(--muted);margin:7px 0 0}
-
-.destination-panel{
-  padding:25px;
-  background:var(--surface);
-  border:1px solid var(--line);
-  min-height:224px;
-}
-
+.destination-panel{padding:25px;background:var(--surface);border:1px solid var(--line);min-height:224px}
 .destination-panel h3{margin:4px 0 12px}
 .destination-panel p{color:var(--muted)}
 .dest-list{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
-
-.dest-list button{
-  border:1px solid var(--line);
-  background:var(--white);
-  color:var(--ink);
-  font-size:12px;
-  padding:8px 11px;
-  border-radius:3px;
-  cursor:pointer;
-}
-
+.dest-list button{border:1px solid var(--line);background:var(--white);color:var(--ink);font-size:12px;padding:8px 11px;border-radius:3px;cursor:pointer}
 .dest-list button[aria-pressed=true]{background:var(--ink);color:var(--white)}
 .dest-list button.favorite:before{content:"★ ";color:var(--gold)}
 .dest-photo{width:100%;max-height:220px;object-fit:cover;margin-bottom:15px}
 .map-tip{font-size:12px;color:var(--muted);margin-top:10px}
 
-/* PHOTO LIGHTBOX */
+/* LIGHTBOX */
 
-dialog{
-  border:0;
-  padding:0;
-  background:var(--paper);
-  max-width:min(92vw,980px);
-  max-height:92vh;
-  color:var(--ink);
-  box-shadow:0 12px 60px #0005;
-}
-
+dialog{border:0;padding:0;background:var(--paper);max-width:min(92vw,980px);max-height:92vh;color:var(--ink);box-shadow:0 12px 60px #0005}
 dialog::backdrop{background:#161711d9}
 .lightbox-inner{padding:15px}
 .lightbox-inner img{max-height:75vh;max-width:85vw;object-fit:contain;margin:auto}
 .lightbox-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:10px}
 .lightbox-top p{margin:0;font-size:13px}
-
-.close{
-  font-size:20px;
-  border:1px solid var(--line);
-  background:var(--surface);
-  padding:3px 12px;
-  cursor:pointer;
-}
+.close{font-size:20px;border:1px solid var(--line);background:var(--surface);padding:3px 12px;cursor:pointer}
 
 /* FOOTER */
 
@@ -409,20 +211,14 @@ dialog::backdrop{background:#161711d9}
 .foot .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .foot a{color:var(--white)}
 
-/* MOBILE RESPONSIVE DESIGN */
+/* MOBILE */
 
 @media(max-width:800px){
   .wrap{width:90%}
   .intro{padding:45px 0}
   .intro-grid,.map-layout{grid-template-columns:1fr;gap:24px}
   .intro .wrap{width:84%}
-
-  .intro-image{
-    height:430px;
-    max-width:380px;
-    margin:auto;
-  }
-
+  .intro-image{height:430px;max-width:380px;margin:auto}
   .stats{grid-template-columns:1fr 1fr;gap:8px}
   .stat{padding:14px}
   .stat strong{font-size:29px}
@@ -447,6 +243,14 @@ dialog::backdrop{background:#161711d9}
   .reveal.waiting{opacity:1;transform:none}
 }
 
+/* IMPROVED SCROLL POSITIONING */
+
+html{scroll-padding-top:var(--nav-offset,100px)}
+section[id]{scroll-margin-top:-70px}
+#travel{min-height:100svh}
+.milestone[id]{scroll-margin-top:0}
+.photo img{height:auto}
+
 </style>
 </head>
 
@@ -467,15 +271,15 @@ dialog::backdrop{background:#161711d9}
   </div>
 </nav>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <header class="intro">
   <div class="wrap">
+
     <div class="intro-grid">
 
       <div>
         <div class="eyebrow">My journey</div>
-
         <h1>From curiosity<br>to <em>impact.</em></h1>
 
         <p>A journey through learning, leadership, entrepreneurship, athletics and community service. Every chapter has shaped the person I am becoming.</p>
@@ -519,12 +323,13 @@ dialog::backdrop{background:#161711d9}
       </div>
 
     </div>
+
   </div>
 </header>
 
 <main>
 
-<!-- TIMELINE FILTERS -->
+<!-- TIMELINE AND FILTERS -->
 
 <section id="milestones">
   <div class="wrap">
@@ -537,7 +342,6 @@ dialog::backdrop{background:#161711d9}
     </p>
 
     <div class="filters" role="group" aria-label="Filter milestones">
-
       <button class="filter" data-filter="All" aria-pressed="true">All</button>
       <button class="filter" data-filter="Academics" aria-pressed="false">Academics</button>
       <button class="filter" data-filter="Entrepreneurship" aria-pressed="false">Entrepreneurship</button>
@@ -546,7 +350,6 @@ dialog::backdrop{background:#161711d9}
       <button class="filter" data-filter="Athletics" aria-pressed="false">Athletics</button>
       <button class="filter" data-filter="Certifications" aria-pressed="false">Certifications</button>
       <button class="filter" data-filter="Future" aria-pressed="false">Future</button>
-
     </div>
 
     <p class="count" id="milestone-count" aria-live="polite">All milestones</p>
@@ -593,6 +396,7 @@ dialog::backdrop{background:#161711d9}
           <span class="category">Athletics</span>
           <span class="when">2019–2020 · Grade 3</span>
         </div>
+
         <h3>First-degree black belt</h3>
         <p>Earned my first-degree taekwondo black belt after beginning training in kindergarten.</p>
 
@@ -602,7 +406,7 @@ dialog::backdrop{background:#161711d9}
                 aria-label="Enlarge Childhood martial arts group photograph">
           <img src="assets/images/taekwondo.webp"
                alt="Childhood martial arts group photograph"
-               loading="lazy">
+               loading="lazy" width="2048" height="1536">
           <span>Enlarge photo ＋</span>
         </button>
 
@@ -717,11 +521,9 @@ dialog::backdrop{background:#161711d9}
                 data-photo="assets/images/middle-school-tennis.webp"
                 data-caption="Middle school tennis players competing outdoors"
                 aria-label="Enlarge Middle school tennis players competing outdoors">
-
           <img src="assets/images/middle-school-tennis.webp"
                alt="Middle school tennis players competing outdoors"
-               loading="lazy">
-
+               loading="lazy" width="2048" height="1536">
           <span>Enlarge photo ＋</span>
         </button>
 
@@ -776,18 +578,21 @@ dialog::backdrop{background:#161711d9}
     <article class="milestone" data-category="Entrepreneurship">
       <div class="dot" aria-hidden="true"></div>
       <div class="milestone-card">
+
         <div class="meta">
           <span class="category">Entrepreneurship</span>
           <span class="when">Summer 2025</span>
         </div>
+
         <h3>I-Start Valley internship</h3>
         <p>Explored business strategy, product development and startup pitching.</p>
+
         <div class="actions">
           <a class="btn"
              href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-             target="_blank"
-             rel="noopener noreferrer">Official profile ↗</a>
+             target="_blank" rel="noopener noreferrer">Official profile ↗</a>
         </div>
+
       </div>
     </article>
 
@@ -807,11 +612,9 @@ dialog::backdrop{background:#161711d9}
                 data-photo="assets/projects/unfiltrd-onboarding.jpg"
                 data-caption="Onboarding screen from the UNFILTRD pitch deck"
                 aria-label="Enlarge Onboarding screen from the UNFILTRD pitch deck">
-
           <img src="assets/projects/unfiltrd-onboarding.jpg"
                alt="Onboarding screen from the UNFILTRD pitch deck"
-               loading="lazy">
-
+               loading="lazy" width="1280" height="720">
           <span>Enlarge photo ＋</span>
         </button>
 
@@ -842,8 +645,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -856,38 +658,31 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.credly.com/badges/86b231fc-64ee-44c3-b80a-fe15b1aa5857/print"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
     </article>
-
-    <!-- UPDATED GOOGLE PROMPTING ESSENTIALS DATE -->
 
     <article class="milestone" data-category="Certifications">
       <div class="dot" aria-hidden="true"></div>
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
-
           <span class="category">Certifications</span>
           <span class="when">August 22, 2025</span>
         </div>
 
         <h3>Google Prompting Essentials</h3>
-
         <p>Developed effective prompting skills across creative and analytical tasks.</p>
 
         <div class="actions">
           <a class="btn"
              href="https://www.coursera.org/account/accomplishments/specialization/LW52H7W2NAJ3"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -934,14 +729,10 @@ dialog::backdrop{background:#161711d9}
         <details>
           <summary>Explore more</summary>
           <div class="details-body">
-
             <p>My service includes I-Start Valley, local elementary schools and temple volunteering.</p>
-
             <a class="btn"
                href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-               target="_blank"
-               rel="noopener noreferrer">Official biography ↗</a>
-
+               target="_blank" rel="noopener noreferrer">Official biography ↗</a>
           </div>
         </details>
 
@@ -951,17 +742,20 @@ dialog::backdrop{background:#161711d9}
     <article class="milestone" data-category="Entrepreneurship">
       <div class="dot" aria-hidden="true"></div>
       <div class="milestone-card">
+
         <div class="meta">
           <span class="category">Entrepreneurship</span>
           <span class="when">December 2025</span>
         </div>
+
         <h3>Money Made Simple for Teens</h3>
         <p>Founded a financial literacy blog for teenagers covering budgeting, saving, spending and money habits.</p>
+
         <div class="actions">
           <a class="btn" href="https://tanishkayella.substack.com/"
-             target="_blank"
-             rel="noopener noreferrer">Visit my Substack ↗</a>
+             target="_blank" rel="noopener noreferrer">Visit my Substack ↗</a>
         </div>
+
       </div>
     </article>
 
@@ -980,8 +774,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-             target="_blank"
-             rel="noopener noreferrer">Official profile ↗</a>
+             target="_blank" rel="noopener noreferrer">Official profile ↗</a>
         </div>
 
       </div>
@@ -1003,14 +796,19 @@ dialog::backdrop{background:#161711d9}
                 data-photo="assets/projects/unfiltrd-onboarding.jpg"
                 data-caption="UNFILTRD onboarding concept from the pitch deck"
                 aria-label="Enlarge UNFILTRD onboarding concept from the pitch deck">
+
           <img src="assets/projects/unfiltrd-onboarding.jpg"
                alt="UNFILTRD onboarding concept from the pitch deck"
-               loading="lazy">
+               loading="lazy" width="1280" height="720">
+
           <span>Enlarge photo ＋</span>
+
         </button>
 
         <details>
+
           <summary>Explore more</summary>
+
           <div class="details-body">
 
             <p>Our pitch explored inclusive styling, personalized onboarding and an early virtual try-on concept. Selected material from our deck illustrates our vision; it is not a claim that the full product is launched.</p>
@@ -1024,19 +822,20 @@ dialog::backdrop{background:#161711d9}
 
                 <img src="assets/projects/unfiltrd-concept.png"
                      alt="Selected UNFILTRD concept graphic from the pitch deck"
-                     loading="lazy">
+                     loading="lazy" width="922" height="1383">
 
                 <span>Enlarge photo ＋</span>
+
               </button>
 
             </div>
 
             <a class="btn"
                href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-               target="_blank"
-               rel="noopener noreferrer">Official profile ↗</a>
+               target="_blank" rel="noopener noreferrer">Official profile ↗</a>
 
           </div>
+
         </details>
 
       </div>
@@ -1082,11 +881,9 @@ dialog::backdrop{background:#161711d9}
                 data-photo="assets/images/tennis-racket.webp"
                 data-caption="A new tennis racket received during freshman year"
                 aria-label="Enlarge A new tennis racket received during freshman year">
-
           <img src="assets/images/tennis-racket.webp"
                alt="A new tennis racket received during freshman year"
-               loading="lazy">
-
+               loading="lazy" width="1536" height="2048">
           <span>Enlarge photo ＋</span>
         </button>
 
@@ -1108,8 +905,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-             target="_blank"
-             rel="noopener noreferrer">Official biography ↗</a>
+             target="_blank" rel="noopener noreferrer">Official biography ↗</a>
         </div>
 
       </div>
@@ -1153,8 +949,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1167,8 +962,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.udemy.com/certificate/UC-f8099451-b694-4879-a632-57fcaf947586/"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1179,8 +973,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1193,8 +986,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.udemy.com/certificate/UC-611754c7-22ff-4ae9-bc81-9f3a71b98305/"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1205,8 +997,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1219,8 +1010,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.udemy.com/certificate/UC-fbf35a4f-5c5e-4eac-b154-541b34a21eda/"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1231,8 +1021,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="Google logo"
+          <img class="issuer" alt="Google logo"
                src="https://images.ctfassets.net/2pudprfttvy6/4qYMwvVRcZT2GMGTQW2JaA/39e16660cd2a22d690541010bb09531c/logo-google.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1245,8 +1034,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.udemy.com/certificate/UC-8f0eb151-6978-44bc-8ec9-35a278b728d1/"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1257,8 +1045,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="IBM logo"
+          <img class="issuer" alt="IBM logo"
                src="https://images.ctfassets.net/2pudprfttvy6/28tKIzmup5jFZhtjTb3Qzp/5fe71e58f8c9b6263908b999d46f93cb/ibm_logo2.svg"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1271,8 +1058,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.coursera.org/account/accomplishments/verify/1BERGEVXMY95"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1283,8 +1069,7 @@ dialog::backdrop{background:#161711d9}
       <div class="milestone-card">
 
         <div class="meta">
-          <img class="issuer"
-               alt="SkillUp logo"
+          <img class="issuer" alt="SkillUp logo"
                src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/76/d1d1d11d24421cbdf919d276978e10/SkillUp-Logo-200X48.png?auto=format%2Ccompress&amp;dpr=1&amp;h=45"
                loading="lazy">
           <span class="category">Certifications</span>
@@ -1297,8 +1082,7 @@ dialog::backdrop{background:#161711d9}
         <div class="actions">
           <a class="btn"
              href="https://www.coursera.org/account/accomplishments/verify/9TYG8UIPU9TY"
-             target="_blank"
-             rel="noopener noreferrer">View credential ↗</a>
+             target="_blank" rel="noopener noreferrer">View credential ↗</a>
         </div>
 
       </div>
@@ -1317,10 +1101,8 @@ dialog::backdrop{background:#161711d9}
         <p>Exploring startup fundamentals, product-market fit, growth and fundraising.</p>
 
         <div class="actions">
-          <a class="btn"
-             href="https://www.startupschool.org/"
-             target="_blank"
-             rel="noopener noreferrer">Startup School ↗</a>
+          <a class="btn" href="https://www.startupschool.org/"
+             target="_blank" rel="noopener noreferrer">Startup School ↗</a>
         </div>
 
       </div>
@@ -1361,35 +1143,30 @@ dialog::backdrop{background:#161711d9}
         </div>
 
         <h3>North Creek Open — champion</h3>
-
         <p>Won Tier 2 Girls’ Singles. The official tournament bracket records the championship and final score of 6–0, 6–1.</p>
 
         <details>
+
           <summary>Explore more</summary>
 
           <div class="details-body">
 
             <div class="social-embed">
               <p>View the tournament’s Instagram announcement. The embedded post loads only when requested.</p>
-
-              <button type="button"
-                      id="load-instagram"
-                      class="btn outline">Load Instagram post</button>
-
+              <button type="button" id="load-instagram" class="btn outline">Load Instagram post</button>
               <div id="instagram-frame"></div>
             </div>
 
             <a class="btn"
                href="https://docs.google.com/spreadsheets/d/18fsq1jf3T74YNkzuLs-aXdkyb3qjUm0J/edit"
-               target="_blank"
-               rel="noopener noreferrer">Official tournament results ↗</a>
+               target="_blank" rel="noopener noreferrer">Official tournament results ↗</a>
 
             <a class="btn"
                href="https://www.instagram.com/northcreekopen/p/DcIMloOFNBd/"
-               target="_blank"
-               rel="noopener noreferrer">Instagram announcement ↗</a>
+               target="_blank" rel="noopener noreferrer">Instagram announcement ↗</a>
 
           </div>
+
         </details>
 
       </div>
@@ -1419,13 +1196,13 @@ dialog::backdrop{background:#161711d9}
         </div>
 
         <h3>Youth For Innocence</h3>
+
         <p>Treasurer and Social Media Manager for my high school chapter, supporting chapter operations and awareness initiatives.</p>
 
         <div class="actions">
           <a class="btn"
              href="https://www.instagram.com/youthforinnocence.nchs/"
-             target="_blank"
-             rel="noopener noreferrer">Chapter Instagram ↗</a>
+             target="_blank" rel="noopener noreferrer">Chapter Instagram ↗</a>
         </div>
 
       </div>
@@ -1478,12 +1255,14 @@ dialog::backdrop{background:#161711d9}
 
           <img src="assets/images/ablebuddy-presentation.webp"
                alt="AbleBuddy demonstration model at a competition"
-               loading="lazy">
+               loading="lazy" width="1536" height="2048">
 
           <span>Enlarge photo ＋</span>
+
         </button>
 
         <details>
+
           <summary>Explore more</summary>
 
           <div class="details-body">
@@ -1499,22 +1278,24 @@ dialog::backdrop{background:#161711d9}
 
                 <img src="assets/images/ablebuddy-prototype.webp"
                      alt="AbleBuddy physical models and annotated design boards"
-                     loading="lazy">
+                     loading="lazy" width="2048" height="1536">
 
                 <span>Enlarge photo ＋</span>
 
               </button>
 
             </div>
+
           </div>
+
         </details>
 
       </div>
+
     </article>
 
     <article class="milestone" data-category="Service">
       <div class="dot" aria-hidden="true"></div>
-
       <div class="milestone-card">
 
         <div class="meta">
@@ -1527,6 +1308,7 @@ dialog::backdrop{background:#161711d9}
         <p>Volunteering through Canyon Creek and Ruby Bridges elementary schools, the local Hindu temple and I-Start Valley.</p>
 
         <details>
+
           <summary>Explore more</summary>
 
           <div class="details-body">
@@ -1535,16 +1317,18 @@ dialog::backdrop{background:#161711d9}
 
             <a class="btn"
                href="https://www.istartvalley.org/about-us/leadership/youth-executive-committee/tanishka-yella"
-               target="_blank"
-               rel="noopener noreferrer">Official biography ↗</a>
+               target="_blank" rel="noopener noreferrer">Official biography ↗</a>
 
           </div>
+
         </details>
 
       </div>
+
     </article>
 
   </div>
+
 </section>
 
 <!-- FUTURE GOALS -->
@@ -1607,6 +1391,7 @@ dialog::backdrop{background:#161711d9}
     </article>
 
   </div>
+
 </section>
 
   </div>
@@ -1627,26 +1412,26 @@ dialog::backdrop{background:#161711d9}
     </p>
 
     <div class="hobbies" aria-label="Personal interests">
-
       <span class="hobby">Tennis</span>
       <span class="hobby">Hiking</span>
       <span class="hobby">Swimming</span>
       <span class="hobby">Volleyball</span>
       <span class="hobby">Taekwondo</span>
       <span class="hobby">Travel</span>
-
     </div>
 
     <a class="btn"
        href="https://www.instagram.com/tanishkayella/"
        target="_blank"
-       rel="noopener noreferrer">Instagram · @tanishkayella ↗</a>
+       rel="noopener noreferrer">
+      Instagram · @tanishkayella ↗
+    </a>
 
   </div>
 
 </section>
 
-<!-- INTERACTIVE WORLD MAP -->
+<!-- WORLD MAP -->
 
 <section id="travel">
 
@@ -1667,8 +1452,11 @@ dialog::backdrop{background:#161711d9}
         <div class="map-toolbar" role="group" aria-label="Map controls">
 
           <button id="zoom-in" type="button" aria-label="Zoom in">＋</button>
+
           <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+
           <button id="map-reset" type="button">Reset view</button>
+
           <span class="zoom-status" id="zoom-status">100%</span>
 
         </div>
@@ -1683,8 +1471,11 @@ dialog::backdrop{background:#161711d9}
         </div>
 
         <div class="legend">
+
           <span><i class="gold"></i> Favorite destination</span>
+
           <span><i></i> Other visited destination</span>
+
         </div>
 
         <p class="map-note">
@@ -1704,10 +1495,7 @@ dialog::backdrop{background:#161711d9}
 
         <h3 id="dest-title">Banff, Canada</h3>
 
-        <img id="dest-photo"
-             class="dest-photo"
-             alt=""
-             hidden>
+        <img id="dest-photo" class="dest-photo" alt="" hidden>
 
         <p id="dest-description">
           Banff is one of my most memorable destinations because I love nature.
@@ -1717,7 +1505,9 @@ dialog::backdrop{background:#161711d9}
            class="btn outline"
            href="https://www.instagram.com/tanishkayella/"
            target="_blank"
-           rel="noopener noreferrer">My Instagram ↗</a>
+           rel="noopener noreferrer">
+          My Instagram ↗
+        </a>
 
       </aside>
 
@@ -1757,9 +1547,7 @@ dialog::backdrop{background:#161711d9}
 
       <p id="photo-caption">Photo</p>
 
-      <button class="close"
-              id="close-lightbox"
-              aria-label="Close photo">×</button>
+      <button class="close" id="close-lightbox" aria-label="Close photo">×</button>
 
     </div>
 
@@ -1871,6 +1659,28 @@ canvas.addEventListener('pointermove',e=>{if(!drag)return;offsetX=drag.ox+e.clie
 ['pointerup','pointercancel','lostpointercapture'].forEach(event=>canvas.addEventListener(event,()=>drag=null));
 if('ResizeObserver' in window)new ResizeObserver(draw).observe(viewport);else window.addEventListener('resize',draw);
 draw();selectDestination(1);
+
+;(()=>{
+ const nav=document.querySelector('nav');
+ if(!nav)return;
+ const root=document.documentElement;
+ const syncOffset=()=>root.style.setProperty('--nav-offset',Math.ceil(nav.getBoundingClientRect().height+18)+'px');
+ syncOffset();
+ if('ResizeObserver' in window)new ResizeObserver(syncOffset).observe(nav);
+ else window.addEventListener('resize',syncOffset);
+ let interacted=false;
+ for(const event of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(event,()=>{interacted=true;},{once:true,passive:true});
+ const initialHash=location.hash;
+ window.addEventListener('load',()=>{
+  if(interacted||!initialHash||location.hash!==initialHash)return;
+  let id;
+  try{id=decodeURIComponent(initialHash.slice(1));}catch{return;}
+  const target=document.getElementById(id);
+  if(!target)return;
+  syncOffset();
+  requestAnimationFrame(()=>{if(!interacted&&location.hash===initialHash)target.scrollIntoView({block:'start',behavior:'instant'});});
+ },{once:true});
+})();
 </script>
 
 </body>
